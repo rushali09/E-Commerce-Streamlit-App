@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Customer_Name,Customer_Age,Customer_State,Order_Date,Category,Product,Price,Quantity,Revenue,Shipping_Method,Customer_Satisfaction,Marketing_Channel,Month,Year,Weekday,Quarter
+ORD_000055,CUST_00131,Donald Thompson,41,AZ,2023-09-17 11:31:25.058680,Beauty,Hair Care,24.47,5,122.35,Express,2,Email,9,2023,Sunday,3
+ORD_000508,CUST_00059,Steven Rodriguez,71,MI,2023-09-18 11:31:25.058680,Food,Snacks,36.75,3,110.25,Overnight,5,Referral,9,2023,Monday,3
+ORD_000032,CUST_00463,Lisa Anderson,77,MA,2023-09-18 11:31:25.058680,Clothing,Jacket,168.32,4,673.28,Overnight,4,Search Engine,9,2023,Monday,3
+ORD_000365,CUST_00487,Steven Rodriguez,58,VA,2023-09-18 11:31:25.058680,Home & Garden,Bedding,120.77,1,120.77,Free,3,Email,9,2023,Monday,3
+ORD_000150,CUST_00169,Betty Martin,26,MO,2023-09-18 11:31:25.058680,Clothing,Shoes,130.23,3,390.69,Express,2,Search Engine,9,2023,Monday,3
+ORD_000017,CUST_00151,Donald Thompson,50,FL,2023-09-19 11:31:25.058680,Clothing,Jacket,27.03,3,81.09,Express,5,Search Engine,9,2023,Tuesday,3
+ORD_000549,CUST_00414,Patricia Hernandez,68,GA,2023-09-20 11:31:25.058680,Books,Non-Fiction,21.02,3,63.06,Express,3,Direct,9,2023,Wednesday,3
+ORD_000992,CUST_00435,Sarah Davis,39,MI,2023-09-22 11:31:25.058680,Books,Biography,32.91,2,65.82,Free,4,Referral,9,2023,Friday,3
+ORD_000724,CUST_00154,Mary Rodriguez,39,WA,2023-09-22 11:31:25.058680,Sports,Dumbbells,213.94,1,213.94,Overnight,5,Referral,9,2023,Friday,3
+ORD_000172,CUST_00113,Michael Brown,78,OH,2023-09-23 11:31:25.058680,Sports,Running Shoes,68.5,2,137.0,Overnight,4,Social Media,9,2023,Saturday,3
+ORD_000633,CUST_00138,Daniel Martinez,27,CA,2023-09-24 11:31:25.058680,Beauty,Hair Care,8.84,2,17.68,Standard,2,Direct,9,2023,Sunday,3
+ORD_000998,CUST_00370,Lisa Anderson,62,WA,2023-09-24 11:31:25.058680,Home & Garden,Garden Tools,381.9,3,1145.7,Express,5,Direct,9,2023,Sunday,3
+ORD_000039,CUST_00162,John Smith,22,MO,2023-09-25 11:31:25.058680,Food,Organic Fruits,39.71,4,158.84,Standard,2,Social Media,9,2023,Monday,3
+ORD_000493,CUST_00379,Mary Rodriguez,39,VA,2023-09-25 11:31:25.058680,Electronics,Smartphone,1105.87,2,2211.74,Express,4,Direct,9,2023,Monday,3
+ORD_000627,CUST_00485,Patricia Hernandez,56,GA,2023-09-25 11:31:25.058680,Books,Textbook,15.87,4,63.48,Overnight,3,Email,9,2023,Monday,3
+ORD_000641,CUST_00062,Michael Brown,62,WI,2023-09-25 11:31:25.058680,Food,Snacks,32.82,1,32.82,Free,5,Social Media,9,2023,Monday,3
+ORD_000372,CUST_00304,Barbara Wilson,70,FL,2023-09-25 11:31:25.058680,Sports,Tennis Racket,229.33,1,229.33,Overnight,4,Direct,9,2023,Monday,3
+ORD_000995,CUST_00484,Barbara Wilson,23,NJ,2023-09-26 11:31:25.058680,Books,Non-Fiction,31.84,5,159.2,Standard,5,Search Engine,9,2023,Tuesday,3
+ORD_000669,CUST_00383,Mary Rodriguez,37,IN,2023-09-27 11:31:25.058680,Food,Dairy Products,13.98,4,55.92,Standard,5,Email,9,2023,Wednesday,3
+ORD_000723,CUST_00180,Patricia Hernandez,34,TX,2023-09-27 11:31:25.058680,Food,Snacks,44.07,2,88.14,Overnight,3,Search Engine,9,2023,Wednesday,3
+ORD_000387,CUST_00007,Christopher Lee,78,VA,2023-09-27 11:31:25.058680,Clothing,Hat,38.59,2,77.18,Free,4,Referral,9,2023,Wednesday,3
+ORD_000016,CUST_00240,Mark Harris,67,NJ,2023-09-27 11:31:25.058680,Home & Garden,Bedding,313.58,1,313.58,Overnight,3,Email,9,2023,Wednesday,3
+ORD_000408,CUST_00412,Robert Taylor,26,OH,2023-09-28 11:31:25.058680,Clothing,T-Shirt,175.93,1,175.93,Express,4,Direct,9,2023,Thursday,3
+ORD_000778,CUST_00135,Steven Rodriguez,42,NJ,2023-09-28 11:31:25.058680,Sports,Tennis Racket,83.86,3,251.58,Free,3,Referral,9,2023,Thursday,3
+ORD_000826,CUST_00254,Helen Garcia,26,VA,2023-09-28 11:31:25.058680,Electronics,Smart Watch,102.43,4,409.72,Express,4,Search Engine,9,2023,Thursday,3
+ORD_000499,CUST_00024,Jennifer Martinez,80,NJ,2023-09-28 11:31:25.058680,Home & Garden,Garden Tools,460.72,5,2303.6,Express,3,Referral,9,2023,Thursday,3
+ORD_000710,CUST_00002,Anthony Jackson,72,TN,2023-09-28 11:31:25.058680,Food,Beverages,25.35,4,101.4,Free,5,Referral,9,2023,Thursday,3
+ORD_000679,CUST_00445,Emma Johnson,37,MA,2023-09-30 11:31:25.058680,Food,Beverages,45.53,3,136.59,Standard,4,Direct,9,2023,Saturday,3
+ORD_000115,CUST_00364,Robert Taylor,23,GA,2023-09-30 11:31:25.058680,Home & Garden,Bedding,448.72,5,2243.6,Free,5,Email,9,2023,Saturday,3
+ORD_000761,CUST_00069,Lisa Anderson,60,AZ,2023-10-02 11:31:25.058680,Electronics,Camera,137.39,2,274.78,Free,5,Social Media,10,2023,Monday,4
+ORD_000208,CUST_00326,Helen Garcia,40,GA,2023-10-02 11:31:25.058680,Home & Garden,Garden Tools,325.12,3,975.36,Standard,4,Email,10,2023,Monday,4
+ORD_000368,CUST_00051,Mark Harris,46,MA,2023-10-02 11:31:25.058680,Food,Frozen Foods,21.15,1,21.15,Express,5,Email,10,2023,Monday,4
+ORD_000863,CUST_00192,Christopher Lee,55,NY,2023-10-03 11:31:25.058680,Beauty,Nail Polish,57.84,3,173.52,Express,2,Social Media,10,2023,Tuesday,4
+ORD_000801,CUST_00377,Donald Thompson,33,IL,2023-10-05 11:31:25.058680,Books,Cookbook,19.59,4,78.36,Standard,4,Email,10,2023,Thursday,4
+ORD_000482,CUST_00486,Daniel Martinez,64,IL,2023-10-05 11:31:25.058680,Food,Frozen Foods,16.04,2,32.08,Express,4,Social Media,10,2023,Thursday,4
+ORD_000421,CUST_00029,Nancy White,18,NJ,2023-10-06 11:31:25.058680,Sports,Yoga Mat,23.67,5,118.35,Free,5,Referral,10,2023,Friday,4
+ORD_000612,CUST_00478,Daniel Martinez,40,WI,2023-10-06 11:31:25.058680,Home & Garden,Garden Tools,230.36,4,921.44,Standard,5,Social Media,10,2023,Friday,4
+ORD_000416,CUST_00165,Helen Garcia,19,NC,2023-10-12 11:31:25.058680,Home & Garden,Kitchen Appliance,131.69,3,395.07,Express,4,Email,10,2023,Thursday,4
+ORD_000151,CUST_00409,Daniel Martinez,40,GA,2023-10-12 11:31:25.058680,Electronics,Camera,124.94,2,249.88,Standard,4,Referral,10,2023,Thursday,4
+ORD_000107,CUST_00377,Barbara Wilson,79,MD,2023-10-12 11:31:25.058680,Sports,Dumbbells,202.55,1,202.55,Express,3,Referral,10,2023,Thursday,4
+ORD_000861,CUST_00092,Emma Johnson,49,TX,2023-10-15 11:31:25.058680,Beauty,Makeup,18.24,1,18.24,Overnight,3,Referral,10,2023,Sunday,4
+ORD_000086,CUST_00313,Susan Thomas,29,TN,2023-10-15 11:31:25.058680,Books,Textbook,43.88,4,175.52,Overnight,1,Social Media,10,2023,Sunday,4
+ORD_000002,CUST_00045,Michael Brown,32,IN,2023-10-16 11:31:25.058680,Books,Fiction Novel,46.6,1,46.6,Express,4,Referral,10,2023,Monday,4
+ORD_000282,CUST_00031,Sarah Davis,29,IL,2023-10-18 11:31:25.058680,Electronics,Headphones,247.74,3,743.22,Free,1,Direct,10,2023,Wednesday,4
+ORD_000986,CUST_00347,Robert Taylor,45,FL,2023-10-18 11:31:25.058680,Clothing,Shoes,19.48,1,19.48,Overnight,5,Referral,10,2023,Wednesday,4
+ORD_000637,CUST_00395,Steven Rodriguez,65,FL,2023-10-20 11:31:25.058680,Books,Non-Fiction,48.99,2,97.98,Free,1,Referral,10,2023,Friday,4
+ORD_000825,CUST_00241,John Smith,48,FL,2023-10-20 11:31:25.058680,Food,Dairy Products,40.19,4,160.76,Free,5,Direct,10,2023,Friday,4
+ORD_000219,CUST_00074,Mary Rodriguez,33,VA,2023-10-21 11:31:25.058680,Sports,Tennis Racket,40.37,2,80.74,Standard,5,Search Engine,10,2023,Saturday,4
+ORD_000662,CUST_00492,Sarah Davis,51,IL,2023-10-21 11:31:25.058680,Electronics,Camera,1314.09,3,3942.27,Standard,3,Search Engine,10,2023,Saturday,4
+ORD_000111,CUST_00340,William Garcia,38,NC,2023-10-23 11:31:25.058680,Books,Self-Help,42.88,4,171.52,Standard,4,Search Engine,10,2023,Monday,4
+ORD_000492,CUST_00238,John Smith,69,NJ,2023-10-26 11:31:25.058680,Electronics,Laptop,204.57,3,613.71,Overnight,2,Direct,10,2023,Thursday,4
+ORD_000685,CUST_00495,Mary Rodriguez,39,TN,2023-10-26 11:31:25.058680,Sports,Running Shoes,70.31,2,140.62,Overnight,3,Direct,10,2023,Thursday,4
+ORD_000701,CUST_00266,John Smith,51,NY,2023-10-26 11:31:25.058680,Books,Cookbook,18.35,5,91.75,Free,3,Social Media,10,2023,Thursday,4
+ORD_000082,CUST_00413,Patricia Hernandez,60,VA,2023-10-28 11:31:25.058680,Food,Dairy Products,33.51,3,100.53,Free,4,Email,10,2023,Saturday,4
+ORD_000558,CUST_00033,James Lopez,42,TN,2023-10-29 11:31:25.058680,Home & Garden,Kitchen Appliance,306.65,2,613.3,Overnight,4,Direct,10,2023,Sunday,4
+ORD_000799,CUST_00019,Helen Garcia,31,IN,2023-10-29 11:31:25.058680,Electronics,Tablet,447.53,4,1790.12,Standard,2,Direct,10,2023,Sunday,4
+ORD_000094,CUST_00363,Helen Garcia,62,IL,2023-11-01 11:31:25.058680,Clothing,Dress,166.19,1,166.19,Overnight,4,Direct,11,2023,Wednesday,4
+ORD_000509,CUST_00268,Matthew Anderson,26,AZ,2023-11-01 11:31:25.058680,Beauty,Skincare,21.0,2,42.0,Free,4,Email,11,2023,Wednesday,4
+ORD_000281,CUST_00382,Patricia Hernandez,62,TX,2023-11-01 11:31:25.058680,Sports,Running Shoes,217.14,4,868.56,Overnight,3,Referral,11,2023,Wednesday,4
+ORD_000234,CUST_00423,Susan Thomas,59,OH,2023-11-01 11:31:25.058680,Electronics,Smartphone,464.28,5,2321.4,Overnight,5,Referral,11,2023,Wednesday,4
+ORD_000736,CUST_00447,Nancy White,19,MD,2023-11-02 11:31:25.058680,Home & Garden,Home Decor,294.33,1,294.33,Overnight,5,Search Engine,11,2023,Thursday,4
+ORD_000985,CUST_00156,Mark Harris,74,NC,2023-11-03 11:31:25.058680,Clothing,Shoes,76.88,1,76.88,Overnight,1,Search Engine,11,2023,Friday,4
+ORD_000965,CUST_00268,Anthony Jackson,76,NY,2023-11-03 11:31:25.058680,Home & Garden,Bedding,330.1,5,1650.5,Standard,2,Referral,11,2023,Friday,4
+ORD_000632,CUST_00097,Daniel Martinez,29,FL,2023-11-05 11:31:25.058680,Electronics,Laptop,500.02,5,2500.1,Standard,4,Search Engine,11,2023,Sunday,4
+ORD_000934,CUST_00102,Mary Rodriguez,56,NC,2023-11-05 11:31:25.058680,Beauty,Makeup,11.11,4,44.44,Free,3,Social Media,11,2023,Sunday,4
+ORD_000741,CUST_00457,Helen Garcia,48,NY,2023-11-06 11:31:25.058680,Sports,Tennis Racket,248.99,2,497.98,Standard,3,Email,11,2023,Monday,4
+ORD_000152,CUST_00166,William Garcia,51,FL,2023-11-08 11:31:25.058680,Clothing,Dress,115.02,2,230.04,Free,5,Email,11,2023,Wednesday,4
+ORD_000948,CUST_00285,Patricia Hernandez,21,GA,2023-11-09 11:31:25.058680,Beauty,Hair Care,47.97,2,95.94,Express,5,Social Media,11,2023,Thursday,4
+ORD_000776,CUST_00108,Mark Harris,21,PA,2023-11-10 11:31:25.058680,Beauty,Perfume,76.5,3,229.5,Standard,5,Direct,11,2023,Friday,4
+ORD_000279,CUST_00251,Betty Martin,50,AZ,2023-11-11 11:31:25.058680,Sports,Tennis Racket,57.52,4,230.08,Express,1,Direct,11,2023,Saturday,4
+ORD_000390,CUST_00255,William Garcia,41,PA,2023-11-11 11:31:25.058680,Sports,Dumbbells,221.61,4,886.44,Express,5,Search Engine,11,2023,Saturday,4
+ORD_000727,CUST_00237,Emma Johnson,54,NJ,2023-11-12 11:31:25.058680,Food,Frozen Foods,44.1,5,220.5,Overnight,4,Referral,11,2023,Sunday,4
+ORD_000635,CUST_00042,Robert Taylor,22,MO,2023-11-12 11:31:25.058680,Food,Snacks,32.0,3,96.0,Free,4,Direct,11,2023,Sunday,4
+ORD_000457,CUST_00015,Linda Gonzalez,47,NY,2023-11-14 11:31:25.058680,Clothing,Jeans,130.47,2,260.94,Standard,4,Search Engine,11,2023,Tuesday,4
+ORD_000643,CUST_00477,Betty Martin,62,MO,2023-11-16 11:31:25.058680,Food,Organic Fruits,19.69,3,59.07,Express,4,Email,11,2023,Thursday,4
+ORD_000996,CUST_00206,Mark Harris,60,IL,2023-11-17 11:31:25.058680,Clothing,Jacket,156.62,4,626.48,Standard,3,Referral,11,2023,Friday,4
+ORD_000034,CUST_00496,David Wilson,21,MD,2023-11-17 11:31:25.058680,Sports,Basketball,59.46,3,178.38,Standard,5,Direct,11,2023,Friday,4
+ORD_000028,CUST_00345,Mary Rodriguez,69,FL,2023-11-17 11:31:25.058680,Beauty,Skincare,51.05,4,204.2,Overnight,5,Social Media,11,2023,Friday,4
+ORD_000770,CUST_00373,Emma Johnson,54,NY,2023-11-17 11:31:25.058680,Sports,Dumbbells,70.8,4,283.2,Express,4,Search Engine,11,2023,Friday,4
+ORD_000255,CUST_00257,Betty Martin,53,NJ,2023-11-18 11:31:25.058680,Sports,Tennis Racket,285.94,2,571.88,Express,5,Direct,11,2023,Saturday,4
+ORD_000787,CUST_00083,Steven Rodriguez,39,NY,2023-11-18 11:31:25.058680,Electronics,Tablet,1118.47,4,4473.88,Free,5,Search Engine,11,2023,Saturday,4
+ORD_000070,CUST_00170,Michael Brown,42,MD,2023-11-18 11:31:25.058680,Books,Biography,28.18,2,56.36,Free,5,Email,11,2023,Saturday,4
+ORD_000539,CUST_00274,Sarah Davis,62,TX,2023-11-19 11:31:25.058680,Beauty,Nail Polish,35.67,5,178.35,Standard,5,Search Engine,11,2023,Sunday,4
+ORD_000717,CUST_00389,Anthony Jackson,26,FL,2023-11-21 11:31:25.058680,Food,Dairy Products,27.0,3,81.0,Free,5,Search Engine,11,2023,Tuesday,4
+ORD_000040,CUST_00260,James Lopez,36,PA,2023-11-25 11:31:25.058680,Clothing,Dress,81.32,2,162.64,Overnight,3,Direct,11,2023,Saturday,4
+ORD_000149,CUST_00065,Michael Brown,55,OH,2023-11-25 11:31:25.058680,Sports,Yoga Mat,235.6,5,1178.0,Express,3,Social Media,11,2023,Saturday,4
+ORD_000829,CUST_00361,Steven Rodriguez,51,NY,2023-11-27 11:31:25.058680,Electronics,Camera,853.01,4,3412.04,Overnight,4,Search Engine,11,2023,Monday,4
+ORD_000025,CUST_00118,Mary Rodriguez,35,TN,2023-11-27 11:31:25.058680,Electronics,Tablet,842.73,5,4213.65,Express,3,Social Media,11,2023,Monday,4
+ORD_000380,CUST_00124,Lisa Anderson,41,NJ,2023-11-27 11:31:25.058680,Beauty,Nail Polish,72.36,5,361.8,Standard,5,Social Media,11,2023,Monday,4
+ORD_000104,CUST_00332,Emma Johnson,68,MI,2023-11-28 11:31:25.058680,Home & Garden,Kitchen Appliance,73.2,1,73.2,Express,5,Referral,11,2023,Tuesday,4
+ORD_000218,CUST_00223,Barbara Wilson,50,PA,2023-12-01 11:31:25.058680,Beauty,Skincare,14.06,4,56.24,Overnight,5,Email,12,2023,Friday,4
+ORD_000837,CUST_00042,John Smith,35,FL,2023-12-03 11:31:25.058680,Clothing,Dress,175.59,1,175.59,Express,5,Social Media,12,2023,Sunday,4
+ORD_000873,CUST_00041,Susan Thomas,66,AZ,2023-12-04 11:31:25.058680,Beauty,Skincare,37.96,1,37.96,Free,4,Email,12,2023,Monday,4
+ORD_000666,CUST_00292,Nancy White,29,TN,2023-12-04 11:31:25.058680,Clothing,Hat,117.74,3,353.22,Free,5,Referral,12,2023,Monday,4
+ORD_000277,CUST_00270,Sarah Davis,21,MO,2023-12-04 11:31:25.058680,Sports,Dumbbells,174.53,5,872.65,Standard,4,Referral,12,2023,Monday,4
+ORD_000216,CUST_00280,John Smith,37,MA,2023-12-06 11:31:25.058680,Home & Garden,Furniture,92.92,3,278.76,Overnight,5,Referral,12,2023,Wednesday,4
+ORD_000629,CUST_00425,Anthony Jackson,51,WI,2023-12-06 11:31:25.058680,Clothing,Dress,52.1,4,208.4,Express,4,Search Engine,12,2023,Wednesday,4
+ORD_000008,CUST_00339,Matthew Anderson,42,NC,2023-12-06 11:31:25.058680,Food,Beverages,13.18,2,26.36,Standard,3,Direct,12,2023,Wednesday,4
+ORD_000438,CUST_00106,Christopher Lee,37,WA,2023-12-08 11:31:25.058680,Beauty,Perfume,9.83,4,39.32,Standard,3,Direct,12,2023,Friday,4
+ORD_000215,CUST_00474,William Garcia,45,WI,2023-12-09 11:31:25.058680,Sports,Dumbbells,118.26,4,473.04,Standard,3,Social Media,12,2023,Saturday,4
+ORD_000900,CUST_00121,Robert Taylor,25,NJ,2023-12-11 11:31:25.058680,Home & Garden,Bedding,58.85,1,58.85,Overnight,1,Social Media,12,2023,Monday,4
+ORD_000678,CUST_00351,Matthew Anderson,33,WI,2023-12-12 11:31:25.058680,Clothing,Hat,105.03,1,105.03,Standard,5,Social Media,12,2023,Tuesday,4
+ORD_000856,CUST_00072,Michael Brown,37,TN,2023-12-13 11:31:25.058680,Sports,Basketball,62.57,2,125.14,Express,2,Referral,12,2023,Wednesday,4
+ORD_000085,CUST_00138,Barbara Wilson,33,MA,2023-12-13 11:31:25.058680,Food,Snacks,6.83,3,20.49,Free,4,Referral,12,2023,Wednesday,4
+ORD_000376,CUST_00316,Emma Johnson,66,FL,2023-12-13 11:31:25.058680,Books,Non-Fiction,15.84,1,15.84,Express,5,Referral,12,2023,Wednesday,4
+ORD_000714,CUST_00430,William Garcia,44,PA,2023-12-14 11:31:25.058680,Home & Garden,Garden Tools,27.35,1,27.35,Standard,5,Social Media,12,2023,Thursday,4
+ORD_000857,CUST_00172,William Garcia,58,NC,2023-12-15 11:31:25.058680,Sports,Tennis Racket,238.61,1,238.61,Free,4,Direct,12,2023,Friday,4
+ORD_000583,CUST_00242,Steven Rodriguez,32,VA,2023-12-15 11:31:25.058680,Sports,Tennis Racket,65.01,1,65.01,Overnight,5,Email,12,2023,Friday,4
+ORD_000958,CUST_00092,Donald Thompson,28,WA,2023-12-16 11:31:25.058680,Food,Frozen Foods,25.19,1,25.19,Express,5,Direct,12,2023,Saturday,4
+ORD_000137,CUST_00297,Patricia Hernandez,65,AZ,2023-12-17 11:31:25.058680,Beauty,Makeup,70.43,3,211.29,Overnight,5,Social Media,12,2023,Sunday,4
+ORD_000439,CUST_00251,William Garcia,29,VA,2023-12-18 11:31:25.058680,Beauty,Perfume,59.55,5,297.75,Free,5,Direct,12,2023,Monday,4
+ORD_000148,CUST_00098,Mark Harris,21,NJ,2023-12-18 11:31:25.058680,Electronics,Headphones,234.24,2,468.48,Standard,4,Social Media,12,2023,Monday,4
+ORD_000044,CUST_00464,Daniel Martinez,20,CA,2023-12-19 11:31:25.058680,Food,Organic Fruits,37.83,4,151.32,Overnight,5,Search Engine,12,2023,Tuesday,4
+ORD_000005,CUST_00491,Barbara Wilson,40,VA,2023-12-19 11:31:25.058680,Home & Garden,Furniture,310.53,4,1242.12,Standard,5,Referral,12,2023,Tuesday,4
+ORD_000664,CUST_00285,Susan Thomas,40,IL,2023-12-21 11:31:25.058680,Sports,Yoga Mat,70.99,1,70.99,Free,5,Social Media,12,2023,Thursday,4
+ORD_000966,CUST_00056,Patricia Hernandez,40,NC,2023-12-21 11:31:25.058680,Books,Biography,39.0,4,156.0,Overnight,4,Referral,12,2023,Thursday,4
+ORD_000271,CUST_00168,Nancy White,48,NJ,2023-12-22 11:31:25.058680,Books,Cookbook,57.7,2,115.4,Express,5,Social Media,12,2023,Friday,4
+ORD_000313,CUST_00331,Emma Johnson,32,OH,2023-12-22 11:31:25.058680,Home & Garden,Bedding,318.67,5,1593.35,Standard,4,Referral,12,2023,Friday,4
+ORD_000500,CUST_00268,Michael Brown,48,VA,2023-12-22 11:31:25.058680,Beauty,Nail Polish,76.42,4,305.68,Express,4,Direct,12,2023,Friday,4
+ORD_000371,CUST_00220,James Lopez,48,TX,2023-12-22 11:31:25.058680,Electronics,Camera,720.89,1,720.89,Express,4,Social Media,12,2023,Friday,4
+ORD_000941,CUST_00377,Lisa Anderson,21,NJ,2023-12-22 11:31:25.058680,Home & Garden,Furniture,352.22,5,1761.1,Standard,5,Social Media,12,2023,Friday,4
+ORD_000651,CUST_00210,Sarah Davis,20,IL,2023-12-23 11:31:25.058680,Home & Garden,Furniture,40.0,5,200.0,Standard,5,Social Media,12,2023,Saturday,4
+ORD_000867,CUST_00351,Jennifer Martinez,70,IL,2023-12-23 11:31:25.058680,Beauty,Perfume,45.95,5,229.75,Overnight,4,Email,12,2023,Saturday,4
+ORD_000309,CUST_00413,Robert Taylor,33,OH,2023-12-23 11:31:25.058680,Clothing,T-Shirt,26.3,5,131.5,Express,4,Referral,12,2023,Saturday,4
+ORD_000875,CUST_00023,William Garcia,55,OH,2023-12-23 11:31:25.058680,Home & Garden,Furniture,386.14,1,386.14,Express,3,Social Media,12,2023,Saturday,4
+ORD_000802,CUST_00089,Helen Garcia,71,MD,2023-12-24 11:31:25.058680,Electronics,Tablet,378.65,4,1514.6,Express,4,Email,12,2023,Sunday,4
+ORD_000744,CUST_00068,Donald Thompson,61,MA,2023-12-24 11:31:25.058680,Food,Frozen Foods,22.83,4,91.32,Overnight,5,Direct,12,2023,Sunday,4
+ORD_000574,CUST_00180,Emma Johnson,34,TN,2023-12-25 11:31:25.058680,Food,Dairy Products,40.88,4,163.52,Express,5,Social Media,12,2023,Monday,4
+ORD_000300,CUST_00263,Emma Johnson,76,OH,2023-12-25 11:31:25.058680,Books,Biography,19.61,4,78.44,Overnight,1,Search Engine,12,2023,Monday,4
+ORD_000782,CUST_00426,Mary Rodriguez,61,MA,2023-12-25 11:31:25.058680,Electronics,Headphones,1181.76,5,5908.8,Standard,4,Search Engine,12,2023,Monday,4
+ORD_000317,CUST_00257,Robert Taylor,71,TX,2023-12-25 11:31:25.058680,Home & Garden,Furniture,268.05,4,1072.2,Express,4,Search Engine,12,2023,Monday,4
+ORD_000546,CUST_00149,Anthony Jackson,78,NJ,2023-12-25 11:31:25.058680,Electronics,Tablet,1416.96,2,2833.92,Free,5,Search Engine,12,2023,Monday,4
+ORD_000147,CUST_00487,Mark Harris,21,WA,2023-12-26 11:31:25.058680,Food,Beverages,42.02,3,126.06,Overnight,4,Search Engine,12,2023,Tuesday,4
+ORD_000201,CUST_00192,Daniel Martinez,26,NY,2023-12-26 11:31:25.058680,Electronics,Tablet,199.53,3,598.59,Express,5,Search Engine,12,2023,Tuesday,4
+ORD_000991,CUST_00391,Mary Rodriguez,39,IL,2023-12-26 11:31:25.058680,Books,Cookbook,19.31,2,38.62,Overnight,5,Email,12,2023,Tuesday,4
+ORD_000610,CUST_00440,Barbara Wilson,31,NC,2023-12-26 11:31:25.058680,Electronics,Headphones,999.04,2,1998.08,Standard,4,Direct,12,2023,Tuesday,4
+ORD_000581,CUST_00229,John Smith,68,NJ,2023-12-27 11:31:25.058680,Beauty,Makeup,67.46,2,134.92,Free,3,Referral,12,2023,Wednesday,4
+ORD_000123,CUST_00446,Emma Johnson,18,IL,2023-12-27 11:31:25.058680,Food,Frozen Foods,5.7,5,28.5,Free,5,Direct,12,2023,Wednesday,4
+ORD_000547,CUST_00066,Anthony Jackson,75,OH,2023-12-27 11:31:25.058680,Beauty,Makeup,51.76,3,155.28,Standard,4,Search Engine,12,2023,Wednesday,4
+ORD_000739,CUST_00491,Anthony Jackson,53,NJ,2023-12-29 11:31:25.058680,Sports,Basketball,246.2,2,492.4,Overnight,5,Search Engine,12,2023,Friday,4
+ORD_000186,CUST_00257,Michael Brown,50,PA,2023-12-30 11:31:25.058680,Electronics,Headphones,196.13,3,588.39,Standard,1,Email,12,2023,Saturday,4
+ORD_000790,CUST_00468,Emma Johnson,22,MD,2023-12-30 11:31:25.058680,Beauty,Perfume,51.71,1,51.71,Standard,4,Search Engine,12,2023,Saturday,4
+ORD_000505,CUST_00255,Robert Taylor,20,MO,2023-12-30 11:31:25.058680,Beauty,Skincare,25.98,4,103.92,Free,4,Referral,12,2023,Saturday,4
+ORD_000432,CUST_00151,James Lopez,28,WA,2024-01-01 11:31:25.058680,Home & Garden,Garden Tools,274.09,1,274.09,Overnight,4,Social Media,1,2024,Monday,1
+ORD_000989,CUST_00410,Mary Rodriguez,70,MO,2024-01-02 11:31:25.058680,Food,Organic Fruits,16.67,5,83.35,Standard,4,Email,1,2024,Tuesday,1
+ORD_000267,CUST_00005,Michael Brown,47,MO,2024-01-03 11:31:25.058680,Sports,Basketball,299.06,3,897.18,Overnight,4,Referral,1,2024,Wednesday,1
+ORD_000080,CUST_00399,Nancy White,77,MI,2024-01-04 11:31:25.058680,Clothing,Dress,58.96,5,294.8,Standard,5,Referral,1,2024,Thursday,1
+ORD_000551,CUST_00397,Robert Taylor,71,NC,2024-01-05 11:31:25.058680,Books,Self-Help,12.89,2,25.78,Standard,5,Social Media,1,2024,Friday,1
+ORD_000570,CUST_00118,Anthony Jackson,51,IN,2024-01-05 11:31:25.058680,Books,Non-Fiction,34.03,1,34.03,Express,4,Direct,1,2024,Friday,1
+ORD_000789,CUST_00202,Matthew Anderson,31,WI,2024-01-05 11:31:25.058680,Beauty,Hair Care,9.7,2,19.4,Free,5,Email,1,2024,Friday,1
+ORD_000758,CUST_00001,James Lopez,33,AZ,2024-01-06 11:31:25.058680,Sports,Dumbbells,74.82,3,224.46,Standard,1,Referral,1,2024,Saturday,1
+ORD_000967,CUST_00042,Anthony Jackson,68,PA,2024-01-10 11:31:25.058680,Sports,Running Shoes,176.98,4,707.92,Express,5,Direct,1,2024,Wednesday,1
+ORD_000096,CUST_00495,Emma Johnson,49,TX,2024-01-10 11:31:25.058680,Home & Garden,Home Decor,69.22,1,69.22,Free,5,Referral,1,2024,Wednesday,1
+ORD_000531,CUST_00244,Christopher Lee,33,WI,2024-01-11 11:31:25.058680,Food,Organic Fruits,44.32,3,132.96,Free,5,Referral,1,2024,Thursday,1
+ORD_000342,CUST_00035,Sarah Davis,59,FL,2024-01-11 11:31:25.058680,Electronics,Camera,297.79,1,297.79,Overnight,5,Social Media,1,2024,Thursday,1
+ORD_000340,CUST_00054,Emma Johnson,37,NJ,2024-01-12 11:31:25.058680,Books,Fiction Novel,58.47,2,116.94,Overnight,5,Direct,1,2024,Friday,1
+ORD_000144,CUST_00485,Nancy White,74,MO,2024-01-12 11:31:25.058680,Home & Garden,Home Decor,246.16,1,246.16,Express,4,Social Media,1,2024,Friday,1
+ORD_000735,CUST_00199,Barbara Wilson,77,NY,2024-01-12 11:31:25.058680,Food,Dairy Products,44.18,1,44.18,Overnight,5,Referral,1,2024,Friday,1
+ORD_000990,CUST_00260,Sarah Davis,28,MI,2024-01-14 11:31:25.058680,Clothing,Hat,176.46,2,352.92,Overnight,5,Direct,1,2024,Sunday,1
+ORD_000349,CUST_00044,Nancy White,25,PA,2024-01-14 11:31:25.058680,Clothing,Dress,68.4,2,136.8,Overnight,4,Search Engine,1,2024,Sunday,1
+ORD_000246,CUST_00144,Donald Thompson,43,VA,2024-01-15 11:31:25.058680,Sports,Basketball,147.58,2,295.16,Standard,5,Search Engine,1,2024,Monday,1
+ORD_000885,CUST_00203,Steven Rodriguez,43,MD,2024-01-16 11:31:25.058680,Sports,Running Shoes,125.25,2,250.5,Free,4,Email,1,2024,Tuesday,1
+ORD_000173,CUST_00392,Lisa Anderson,65,AZ,2024-01-16 11:31:25.058680,Home & Garden,Garden Tools,214.29,1,214.29,Free,5,Social Media,1,2024,Tuesday,1
+ORD_000805,CUST_00304,Linda Gonzalez,66,AZ,2024-01-17 11:31:25.058680,Home & Garden,Furniture,136.01,3,408.03,Express,4,Social Media,1,2024,Wednesday,1
+ORD_000510,CUST_00131,Christopher Lee,47,OH,2024-01-17 11:31:25.058680,Clothing,Jeans,184.37,4,737.48,Express,1,Search Engine,1,2024,Wednesday,1
+ORD_000959,CUST_00146,Robert Taylor,69,AZ,2024-01-17 11:31:25.058680,Food,Snacks,44.88,3,134.64,Free,4,Search Engine,1,2024,Wednesday,1
+ORD_000230,CUST_00258,Matthew Anderson,37,PA,2024-01-21 11:31:25.058680,Food,Organic Fruits,7.53,5,37.65,Express,3,Social Media,1,2024,Sunday,1
+ORD_000232,CUST_00101,John Smith,50,PA,2024-01-22 11:31:25.058680,Sports,Dumbbells,228.89,3,686.67,Standard,4,Referral,1,2024,Monday,1
+ORD_000445,CUST_00486,James Lopez,23,AZ,2024-01-23 11:31:25.058680,Clothing,Jeans,33.4,1,33.4,Free,3,Social Media,1,2024,Tuesday,1
+ORD_000191,CUST_00287,Susan Thomas,59,AZ,2024-01-24 11:31:25.058680,Beauty,Perfume,16.51,5,82.55,Standard,5,Referral,1,2024,Wednesday,1
+ORD_000470,CUST_00093,John Smith,78,NJ,2024-01-25 11:31:25.058680,Electronics,Headphones,220.74,3,662.22,Express,4,Email,1,2024,Thursday,1
+ORD_000410,CUST_00034,Emma Johnson,25,NY,2024-01-25 11:31:25.058680,Beauty,Hair Care,11.94,1,11.94,Overnight,4,Direct,1,2024,Thursday,1
+ORD_000601,CUST_00204,Linda Gonzalez,48,MO,2024-01-25 11:31:25.058680,Food,Dairy Products,39.12,1,39.12,Free,1,Email,1,2024,Thursday,1
+ORD_000720,CUST_00270,Nancy White,51,TN,2024-01-26 11:31:25.058680,Sports,Dumbbells,76.52,5,382.6,Free,5,Direct,1,2024,Friday,1
+ORD_000956,CUST_00487,Robert Taylor,69,MI,2024-01-26 11:31:25.058680,Home & Garden,Bedding,170.16,2,340.32,Standard,5,Search Engine,1,2024,Friday,1
+ORD_000227,CUST_00294,Linda Gonzalez,22,MI,2024-01-26 11:31:25.058680,Books,Self-Help,31.21,5,156.05,Standard,5,Direct,1,2024,Friday,1
+ORD_000479,CUST_00116,Lisa Anderson,50,MD,2024-01-26 11:31:25.058680,Home & Garden,Garden Tools,271.49,1,271.49,Free,1,Search Engine,1,2024,Friday,1
+ORD_000161,CUST_00222,Steven Rodriguez,55,MO,2024-01-27 11:31:25.058680,Beauty,Perfume,47.54,5,237.7,Standard,5,Referral,1,2024,Saturday,1
+ORD_000772,CUST_00436,Emma Johnson,35,NC,2024-01-29 11:31:25.058680,Home & Garden,Garden Tools,294.47,5,1472.35,Overnight,4,Email,1,2024,Monday,1
+ORD_000369,CUST_00491,Nancy White,73,NC,2024-01-29 11:31:25.058680,Clothing,Hat,87.6,3,262.8,Express,5,Email,1,2024,Monday,1
+ORD_000065,CUST_00470,Mary Rodriguez,78,MA,2024-01-30 11:31:25.058680,Electronics,Headphones,60.08,4,240.32,Overnight,4,Referral,1,2024,Tuesday,1
+ORD_000209,CUST_00396,Donald Thompson,52,NJ,2024-01-30 11:31:25.058680,Beauty,Perfume,29.11,1,29.11,Overnight,4,Social Media,1,2024,Tuesday,1
+ORD_000481,CUST_00269,Donald Thompson,40,OH,2024-01-31 11:31:25.058680,Books,Cookbook,14.14,3,42.42,Free,5,Social Media,1,2024,Wednesday,1
+ORD_000328,CUST_00316,John Smith,78,WA,2024-02-01 11:31:25.058680,Books,Fiction Novel,31.58,3,94.74,Standard,3,Search Engine,2,2024,Thursday,1
+ORD_000704,CUST_00093,Helen Garcia,38,MA,2024-02-01 11:31:25.058680,Sports,Basketball,256.37,4,1025.48,Free,5,Email,2,2024,Thursday,1
+ORD_000424,CUST_00052,Donald Thompson,68,TN,2024-02-02 11:31:25.058680,Home & Garden,Garden Tools,65.54,2,131.08,Free,5,Search Engine,2,2024,Friday,1
+ORD_000881,CUST_00064,Linda Gonzalez,63,MI,2024-02-02 11:31:25.058680,Electronics,Smart Watch,708.85,4,2835.4,Overnight,5,Referral,2,2024,Friday,1
+ORD_000221,CUST_00228,Barbara Wilson,43,NJ,2024-02-03 11:31:25.058680,Electronics,Smart Watch,173.01,5,865.05,Overnight,5,Search Engine,2,2024,Saturday,1
+ORD_000202,CUST_00470,Steven Rodriguez,57,CA,2024-02-05 11:31:25.058680,Books,Cookbook,35.26,4,141.04,Free,5,Email,2,2024,Monday,1
+ORD_000226,CUST_00261,Daniel Martinez,19,VA,2024-02-05 11:31:25.058680,Electronics,Laptop,1176.86,2,2353.72,Free,4,Referral,2,2024,Monday,1
+ORD_000289,CUST_00112,Patricia Hernandez,32,MD,2024-02-06 11:31:25.058680,Food,Organic Fruits,11.62,5,58.1,Overnight,5,Search Engine,2,2024,Tuesday,1
+ORD_000029,CUST_00099,Donald Thompson,35,MA,2024-02-06 11:31:25.058680,Sports,Tennis Racket,44.78,4,179.12,Express,3,Social Media,2,2024,Tuesday,1
+ORD_000239,CUST_00063,Patricia Hernandez,36,WA,2024-02-07 11:31:25.058680,Books,Non-Fiction,13.69,1,13.69,Standard,4,Referral,2,2024,Wednesday,1
+ORD_000703,CUST_00471,Michael Brown,23,IN,2024-02-08 11:31:25.058680,Beauty,Nail Polish,55.79,4,223.16,Free,4,Email,2,2024,Thursday,1
+ORD_000544,CUST_00109,Patricia Hernandez,32,WI,2024-02-08 11:31:25.058680,Beauty,Nail Polish,52.17,2,104.34,Express,3,Search Engine,2,2024,Thursday,1
+ORD_000130,CUST_00350,Helen Garcia,58,NC,2024-02-09 11:31:25.058680,Books,Self-Help,38.5,2,77.0,Free,2,Direct,2,2024,Friday,1
+ORD_000847,CUST_00472,Christopher Lee,27,CA,2024-02-11 11:31:25.058680,Books,Biography,29.93,4,119.72,Overnight,3,Referral,2,2024,Sunday,1
+ORD_000876,CUST_00344,David Wilson,40,PA,2024-02-12 11:31:25.058680,Electronics,Smartphone,826.2,3,2478.6,Overnight,3,Referral,2,2024,Monday,1
+ORD_000156,CUST_00461,Matthew Anderson,35,WI,2024-02-14 11:31:25.058680,Home & Garden,Bedding,233.51,1,233.51,Express,2,Referral,2,2024,Wednesday,1
+ORD_000800,CUST_00482,Donald Thompson,77,TX,2024-02-15 11:31:25.058680,Food,Dairy Products,8.85,5,44.25,Express,5,Email,2,2024,Thursday,1
+ORD_000097,CUST_00323,Emma Johnson,23,GA,2024-02-15 11:31:25.058680,Electronics,Laptop,1355.61,5,6778.05,Overnight,5,Email,2,2024,Thursday,1
+ORD_000791,CUST_00398,Sarah Davis,60,WA,2024-02-15 11:31:25.058680,Electronics,Headphones,386.32,1,386.32,Standard,4,Search Engine,2,2024,Thursday,1
+ORD_000392,CUST_00024,Matthew Anderson,53,AZ,2024-02-16 11:31:25.058680,Home & Garden,Home Decor,144.6,2,289.2,Standard,4,Social Media,2,2024,Friday,1
+ORD_000988,CUST_00395,Steven Rodriguez,63,NY,2024-02-17 11:31:25.058680,Sports,Dumbbells,103.64,5,518.2,Standard,5,Direct,2,2024,Saturday,1
+ORD_000302,CUST_00297,Anthony Jackson,32,WA,2024-02-19 11:31:25.058680,Books,Textbook,18.85,2,37.7,Overnight,2,Referral,2,2024,Monday,1
+ORD_000078,CUST_00103,David Wilson,48,FL,2024-02-19 11:31:25.058680,Electronics,Smart Watch,1479.19,2,2958.38,Express,3,Referral,2,2024,Monday,1
+ORD_000954,CUST_00192,Michael Brown,47,TN,2024-02-20 11:31:25.058680,Electronics,Tablet,1439.21,1,1439.21,Standard,4,Direct,2,2024,Tuesday,1
+ORD_000527,CUST_00364,David Wilson,67,WI,2024-02-20 11:31:25.058680,Clothing,T-Shirt,188.73,3,566.19,Standard,5,Search Engine,2,2024,Tuesday,1
+ORD_000116,CUST_00237,Mary Rodriguez,50,NC,2024-02-20 11:31:25.058680,Electronics,Camera,1202.48,4,4809.92,Overnight,4,Direct,2,2024,Tuesday,1
+ORD_000101,CUST_00123,Linda Gonzalez,46,WI,2024-02-23 11:31:25.058680,Sports,Running Shoes,199.77,1,199.77,Free,2,Direct,2,2024,Friday,1
+ORD_000896,CUST_00293,Barbara Wilson,43,NC,2024-02-23 11:31:25.058680,Books,Self-Help,17.51,5,87.55,Standard,5,Direct,2,2024,Friday,1
+ORD_000168,CUST_00193,Daniel Martinez,64,NJ,2024-02-24 11:31:25.058680,Books,Textbook,12.3,3,36.9,Overnight,1,Referral,2,2024,Saturday,1
+ORD_000642,CUST_00191,Nancy White,61,WI,2024-02-24 11:31:25.058680,Electronics,Laptop,861.49,4,3445.96,Standard,1,Search Engine,2,2024,Saturday,1
+ORD_000169,CUST_00306,Anthony Jackson,61,TX,2024-02-24 11:31:25.058680,Electronics,Laptop,1290.42,5,6452.1,Standard,5,Search Engine,2,2024,Saturday,1
+ORD_000930,CUST_00161,Nancy White,72,WI,2024-02-24 11:31:25.058680,Electronics,Smartphone,1270.9,2,2541.8,Express,5,Direct,2,2024,Saturday,1
+ORD_000587,CUST_00185,Donald Thompson,67,WA,2024-02-24 11:31:25.058680,Beauty,Skincare,53.49,1,53.49,Overnight,4,Search Engine,2,2024,Saturday,1
+ORD_000035,CUST_00258,Mark Harris,72,PA,2024-02-24 11:31:25.058680,Food,Dairy Products,8.35,1,8.35,Standard,5,Email,2,2024,Saturday,1
+ORD_000405,CUST_00136,Patricia Hernandez,31,NJ,2024-02-24 11:31:25.058680,Electronics,Smartphone,703.72,3,2111.16,Standard,3,Social Media,2,2024,Saturday,1
+ORD_000476,CUST_00390,Betty Martin,26,WI,2024-02-25 11:31:25.058680,Clothing,Shoes,126.1,4,504.4,Standard,5,Direct,2,2024,Sunday,1
+ORD_000529,CUST_00267,Mary Rodriguez,23,VA,2024-02-26 11:31:25.058680,Food,Dairy Products,39.52,4,158.08,Free,4,Social Media,2,2024,Monday,1
+ORD_000004,CUST_00143,Daniel Martinez,35,IL,2024-02-26 11:31:25.058680,Food,Organic Fruits,7.61,4,30.44,Overnight,5,Social Media,2,2024,Monday,1
+ORD_000496,CUST_00068,Robert Taylor,76,MD,2024-02-26 11:31:25.058680,Beauty,Skincare,65.56,1,65.56,Free,5,Direct,2,2024,Monday,1
+ORD_000526,CUST_00143,Mary Rodriguez,18,NJ,2024-02-27 11:31:25.058680,Home & Garden,Kitchen Appliance,440.48,5,2202.4,Overnight,4,Direct,2,2024,Tuesday,1
+ORD_000582,CUST_00315,Robert Taylor,69,TX,2024-02-27 11:31:25.058680,Beauty,Skincare,32.13,4,128.52,Standard,5,Social Media,2,2024,Tuesday,1
+ORD_000110,CUST_00171,Daniel Martinez,62,TN,2024-02-27 11:31:25.058680,Beauty,Skincare,54.77,3,164.31,Free,5,Search Engine,2,2024,Tuesday,1
+ORD_000520,CUST_00344,Sarah Davis,27,NY,2024-02-27 11:31:25.058680,Clothing,Dress,27.09,3,81.27,Overnight,4,Search Engine,2,2024,Tuesday,1
+ORD_000045,CUST_00395,Matthew Anderson,53,CA,2024-02-28 11:31:25.058680,Beauty,Perfume,71.88,4,287.52,Free,4,Email,2,2024,Wednesday,1
+ORD_000708,CUST_00290,Betty Martin,67,NY,2024-02-29 11:31:25.058680,Beauty,Makeup,46.24,2,92.48,Express,5,Direct,2,2024,Thursday,1
+ORD_000249,CUST_00072,Susan Thomas,55,NJ,2024-02-29 11:31:25.058680,Sports,Dumbbells,183.42,4,733.68,Overnight,2,Referral,2,2024,Thursday,1
+ORD_000194,CUST_00068,Lisa Anderson,64,MA,2024-02-29 11:31:25.058680,Books,Non-Fiction,24.1,2,48.2,Express,3,Email,2,2024,Thursday,1
+ORD_000278,CUST_00104,Anthony Jackson,25,OH,2024-03-02 11:31:25.058680,Sports,Yoga Mat,265.46,3,796.38,Free,4,Referral,3,2024,Saturday,1
+ORD_000359,CUST_00441,Linda Gonzalez,68,OH,2024-03-03 11:31:25.058680,Sports,Tennis Racket,252.57,5,1262.85,Express,5,Social Media,3,2024,Sunday,1
+ORD_000562,CUST_00004,Robert Taylor,50,NC,2024-03-03 11:31:25.058680,Clothing,Jacket,174.49,2,348.98,Standard,5,Social Media,3,2024,Sunday,1
+ORD_000502,CUST_00435,Barbara Wilson,38,GA,2024-03-03 11:31:25.058680,Food,Frozen Foods,44.28,1,44.28,Free,5,Search Engine,3,2024,Sunday,1
+ORD_000566,CUST_00457,Anthony Jackson,51,WA,2024-03-04 11:31:25.058680,Clothing,T-Shirt,148.83,3,446.49,Express,4,Referral,3,2024,Monday,1
+ORD_000031,CUST_00497,Donald Thompson,48,OH,2024-03-04 11:31:25.058680,Food,Snacks,22.49,4,89.96,Free,4,Direct,3,2024,Monday,1
+ORD_000388,CUST_00265,John Smith,65,NC,2024-03-04 11:31:25.058680,Food,Beverages,40.88,3,122.64,Express,3,Email,3,2024,Monday,1
+ORD_000975,CUST_00243,Matthew Anderson,79,TN,2024-03-04 11:31:25.058680,Electronics,Smartphone,525.88,2,1051.76,Free,4,Direct,3,2024,Monday,1
+ORD_000843,CUST_00076,Lisa Anderson,63,MO,2024-03-04 11:31:25.058680,Home & Garden,Home Decor,87.95,5,439.75,Express,5,Search Engine,3,2024,Monday,1
+ORD_000569,CUST_00320,Christopher Lee,56,MD,2024-03-05 11:31:25.058680,Sports,Dumbbells,258.34,3,775.02,Free,4,Email,3,2024,Tuesday,1
+ORD_000354,CUST_00364,Lisa Anderson,68,GA,2024-03-05 11:31:25.058680,Books,Biography,26.12,1,26.12,Standard,5,Search Engine,3,2024,Tuesday,1
+ORD_000304,CUST_00236,Patricia Hernandez,29,MO,2024-03-07 11:31:25.058680,Beauty,Perfume,22.86,2,45.72,Free,4,Email,3,2024,Thursday,1
+ORD_000483,CUST_00376,Patricia Hernandez,63,NY,2024-03-07 11:31:25.058680,Sports,Basketball,100.83,1,100.83,Overnight,4,Direct,3,2024,Thursday,1
+ORD_000129,CUST_00211,Daniel Martinez,57,WA,2024-03-08 11:31:25.058680,Beauty,Makeup,75.4,2,150.8,Standard,5,Referral,3,2024,Friday,1
+ORD_000751,CUST_00404,John Smith,25,MD,2024-03-11 11:31:25.058680,Sports,Yoga Mat,165.34,1,165.34,Free,4,Referral,3,2024,Monday,1
+ORD_000613,CUST_00296,Nancy White,38,IN,2024-03-12 11:31:25.058680,Beauty,Nail Polish,38.22,3,114.66,Overnight,5,Direct,3,2024,Tuesday,1
+ORD_000809,CUST_00268,Lisa Anderson,56,PA,2024-03-12 11:31:25.058680,Books,Non-Fiction,59.71,5,298.55,Standard,5,Direct,3,2024,Tuesday,1
+ORD_000343,CUST_00477,David Wilson,39,MO,2024-03-12 11:31:25.058680,Clothing,Shoes,186.93,5,934.65,Express,4,Direct,3,2024,Tuesday,1
+ORD_000602,CUST_00258,Michael Brown,62,IN,2024-03-12 11:31:25.058680,Books,Cookbook,11.11,4,44.44,Standard,4,Direct,3,2024,Tuesday,1
+ORD_000270,CUST_00291,Mark Harris,70,AZ,2024-03-13 11:31:25.058680,Food,Snacks,25.27,5,126.35,Free,3,Referral,3,2024,Wednesday,1
+ORD_000623,CUST_00497,James Lopez,58,MD,2024-03-15 11:31:25.058680,Beauty,Nail Polish,62.79,5,313.95,Free,5,Direct,3,2024,Friday,1
+ORD_000422,CUST_00104,Christopher Lee,19,IL,2024-03-15 11:31:25.058680,Clothing,Dress,47.94,3,143.82,Standard,5,Referral,3,2024,Friday,1
+ORD_000894,CUST_00227,James Lopez,74,PA,2024-03-15 11:31:25.058680,Electronics,Smartphone,973.17,5,4865.85,Overnight,5,Direct,3,2024,Friday,1
+ORD_000571,CUST_00424,Emma Johnson,74,MO,2024-03-15 11:31:25.058680,Sports,Running Shoes,250.91,4,1003.64,Standard,4,Referral,3,2024,Friday,1
+ORD_000537,CUST_00020,Nancy White,54,GA,2024-03-16 11:31:25.058680,Electronics,Smartphone,111.04,3,333.12,Standard,1,Search Engine,3,2024,Saturday,1
+ORD_000284,CUST_00335,Barbara Wilson,51,IL,2024-03-16 11:31:25.058680,Home & Garden,Furniture,211.32,5,1056.6,Free,4,Social Media,3,2024,Saturday,1
+ORD_000818,CUST_00111,John Smith,26,MA,2024-03-16 11:31:25.058680,Sports,Tennis Racket,279.61,4,1118.44,Overnight,3,Social Media,3,2024,Saturday,1
+ORD_000192,CUST_00186,Mary Rodriguez,78,TN,2024-03-18 11:31:25.058680,Home & Garden,Garden Tools,323.75,2,647.5,Overnight,5,Social Media,3,2024,Monday,1
+ORD_000951,CUST_00179,Donald Thompson,54,MD,2024-03-18 11:31:25.058680,Clothing,Dress,117.53,2,235.06,Overnight,1,Social Media,3,2024,Monday,1
+ORD_000774,CUST_00401,William Garcia,39,TX,2024-03-19 11:31:25.058680,Clothing,Jacket,164.11,5,820.55,Standard,4,Social Media,3,2024,Tuesday,1
+ORD_000497,CUST_00411,Matthew Anderson,67,VA,2024-03-19 11:31:25.058680,Beauty,Hair Care,27.59,5,137.95,Free,4,Referral,3,2024,Tuesday,1
+ORD_000605,CUST_00491,Linda Gonzalez,31,AZ,2024-03-22 11:31:25.058680,Home & Garden,Garden Tools,154.97,4,619.88,Free,5,Search Engine,3,2024,Friday,1
+ORD_000692,CUST_00273,James Lopez,64,CA,2024-03-22 11:31:25.058680,Beauty,Skincare,77.8,3,233.4,Express,4,Search Engine,3,2024,Friday,1
+ORD_000785,CUST_00193,Patricia Hernandez,34,MI,2024-03-23 11:31:25.058680,Food,Dairy Products,33.07,1,33.07,Express,4,Direct,3,2024,Saturday,1
+ORD_000222,CUST_00128,Matthew Anderson,76,MO,2024-03-24 11:31:25.058680,Electronics,Smartphone,592.69,4,2370.76,Free,4,Email,3,2024,Sunday,1
+ORD_000525,CUST_00230,Barbara Wilson,42,NY,2024-03-25 11:31:25.058680,Beauty,Skincare,70.65,2,141.3,Standard,1,Direct,3,2024,Monday,1
+ORD_000604,CUST_00186,Linda Gonzalez,33,NC,2024-03-25 11:31:25.058680,Food,Beverages,35.75,5,178.75,Overnight,4,Direct,3,2024,Monday,1
+ORD_000869,CUST_00112,David Wilson,44,MA,2024-03-26 11:31:25.058680,Sports,Yoga Mat,145.94,5,729.7,Standard,3,Email,3,2024,Tuesday,1
+ORD_000973,CUST_00058,Susan Thomas,48,IL,2024-03-26 11:31:25.058680,Electronics,Camera,1193.49,1,1193.49,Express,4,Social Media,3,2024,Tuesday,1
+ORD_000797,CUST_00044,Sarah Davis,30,CA,2024-03-28 11:31:25.058680,Beauty,Hair Care,17.24,2,34.48,Standard,3,Referral,3,2024,Thursday,1
+ORD_000646,CUST_00151,Michael Brown,52,VA,2024-03-28 11:31:25.058680,Beauty,Hair Care,36.58,5,182.9,Express,3,Search Engine,3,2024,Thursday,1
+ORD_000974,CUST_00224,Robert Taylor,67,MA,2024-03-29 11:31:25.058680,Beauty,Nail Polish,39.69,1,39.69,Overnight,3,Social Media,3,2024,Friday,1
+ORD_000913,CUST_00208,Donald Thompson,69,MI,2024-03-30 11:31:25.058680,Electronics,Laptop,983.66,1,983.66,Express,4,Direct,3,2024,Saturday,1
+ORD_000092,CUST_00062,Lisa Anderson,35,MD,2024-03-30 11:31:25.058680,Sports,Yoga Mat,278.91,2,557.82,Free,5,Referral,3,2024,Saturday,1
+ORD_000783,CUST_00113,Betty Martin,57,TX,2024-03-31 11:31:25.058680,Home & Garden,Garden Tools,415.74,1,415.74,Standard,4,Email,3,2024,Sunday,1
+ORD_000725,CUST_00316,Matthew Anderson,77,TN,2024-04-01 11:31:25.058680,Electronics,Laptop,1419.69,3,4259.07,Overnight,5,Direct,4,2024,Monday,2
+ORD_000196,CUST_00274,Donald Thompson,47,MI,2024-04-01 11:31:25.058680,Home & Garden,Home Decor,495.49,3,1486.47,Free,4,Direct,4,2024,Monday,2
+ORD_000081,CUST_00347,Daniel Martinez,24,MI,2024-04-06 11:31:25.058680,Books,Biography,28.39,1,28.39,Express,5,Referral,4,2024,Saturday,2
+ORD_000247,CUST_00286,Lisa Anderson,50,NY,2024-04-06 11:31:25.058680,Home & Garden,Kitchen Appliance,156.76,5,783.8,Free,3,Email,4,2024,Saturday,2
+ORD_000018,CUST_00431,Michael Brown,66,PA,2024-04-06 11:31:25.058680,Sports,Basketball,290.38,2,580.76,Overnight,5,Referral,4,2024,Saturday,2
+ORD_000197,CUST_00258,Mark Harris,73,NC,2024-04-07 11:31:25.058680,Books,Non-Fiction,28.6,5,143.0,Express,5,Email,4,2024,Sunday,2
+ORD_000682,CUST_00131,Christopher Lee,21,MA,2024-04-08 11:31:25.058680,Electronics,Tablet,953.3,5,4766.5,Overnight,5,Email,4,2024,Monday,2
+ORD_000588,CUST_00343,Michael Brown,65,TX,2024-04-08 11:31:25.058680,Books,Self-Help,41.7,5,208.5,Standard,4,Email,4,2024,Monday,2
+ORD_000737,CUST_00328,Robert Taylor,35,MO,2024-04-08 11:31:25.058680,Clothing,Dress,177.53,2,355.06,Overnight,4,Search Engine,4,2024,Monday,2
+ORD_000732,CUST_00058,Matthew Anderson,50,CA,2024-04-09 11:31:25.058680,Food,Organic Fruits,9.8,1,9.8,Free,5,Direct,4,2024,Tuesday,2
+ORD_000237,CUST_00226,Christopher Lee,38,NJ,2024-04-11 11:31:25.058680,Books,Biography,12.16,3,36.48,Express,5,Search Engine,4,2024,Thursday,2
+ORD_000690,CUST_00169,David Wilson,73,IL,2024-04-14 11:31:25.058680,Sports,Yoga Mat,120.59,2,241.18,Express,4,Search Engine,4,2024,Sunday,2
+ORD_000287,CUST_00393,David Wilson,56,NY,2024-04-14 11:31:25.058680,Electronics,Laptop,624.99,1,624.99,Standard,5,Direct,4,2024,Sunday,2
+ORD_000489,CUST_00083,Mark Harris,33,CA,2024-04-15 11:31:25.058680,Sports,Tennis Racket,186.62,4,746.48,Overnight,2,Email,4,2024,Monday,2
+ORD_000100,CUST_00313,Matthew Anderson,60,TX,2024-04-15 11:31:25.058680,Beauty,Skincare,71.87,2,143.74,Overnight,5,Social Media,4,2024,Monday,2
+ORD_000722,CUST_00239,Mark Harris,44,NY,2024-04-15 11:31:25.058680,Food,Organic Fruits,35.27,5,176.35,Free,4,Search Engine,4,2024,Monday,2
+ORD_000654,CUST_00311,Susan Thomas,47,NY,2024-04-16 11:31:25.058680,Electronics,Smartphone,1085.43,4,4341.72,Standard,5,Search Engine,4,2024,Tuesday,2
+ORD_000333,CUST_00488,Donald Thompson,71,TX,2024-04-17 11:31:25.058680,Books,Cookbook,15.09,4,60.36,Overnight,3,Direct,4,2024,Wednesday,2
+ORD_000813,CUST_00028,Lisa Anderson,39,WI,2024-04-17 11:31:25.058680,Home & Garden,Garden Tools,108.27,4,433.08,Overnight,5,Direct,4,2024,Wednesday,2
+ORD_000718,CUST_00169,Nancy White,24,MD,2024-04-17 11:31:25.058680,Books,Self-Help,16.98,2,33.96,Standard,1,Referral,4,2024,Wednesday,2
+ORD_000564,CUST_00247,Mark Harris,59,AZ,2024-04-18 11:31:25.058680,Books,Biography,14.35,5,71.75,Express,4,Email,4,2024,Thursday,2
+ORD_000969,CUST_00414,James Lopez,65,WI,2024-04-19 11:31:25.058680,Home & Garden,Kitchen Appliance,153.16,2,306.32,Standard,5,Search Engine,4,2024,Friday,2
+ORD_000012,CUST_00109,Susan Thomas,74,MA,2024-04-20 11:31:25.058680,Sports,Dumbbells,101.8,4,407.2,Free,4,Social Media,4,2024,Saturday,2
+ORD_000909,CUST_00442,Mark Harris,77,MO,2024-04-21 11:31:25.058680,Sports,Tennis Racket,102.72,4,410.88,Overnight,5,Referral,4,2024,Sunday,2
+ORD_000223,CUST_00135,Betty Martin,62,TN,2024-04-22 11:31:25.058680,Home & Garden,Home Decor,411.08,5,2055.4,Overnight,5,Social Media,4,2024,Monday,2
+ORD_000661,CUST_00312,Helen Garcia,41,MA,2024-04-22 11:31:25.058680,Sports,Basketball,89.19,4,356.76,Overnight,3,Direct,4,2024,Monday,2
+ORD_000880,CUST_00428,Robert Taylor,44,FL,2024-04-22 11:31:25.058680,Books,Biography,15.49,5,77.45,Express,4,Search Engine,4,2024,Monday,2
+ORD_000920,CUST_00112,Helen Garcia,44,NC,2024-04-22 11:31:25.058680,Electronics,Laptop,1395.72,3,4187.16,Free,3,Referral,4,2024,Monday,2
+ORD_000306,CUST_00035,Christopher Lee,41,NY,2024-04-26 11:31:25.058680,Clothing,T-Shirt,22.27,5,111.35,Free,5,Referral,4,2024,Friday,2
+ORD_000418,CUST_00137,Helen Garcia,40,PA,2024-04-27 11:31:25.058680,Food,Organic Fruits,27.43,5,137.15,Free,4,Social Media,4,2024,Saturday,2
+ORD_000014,CUST_00460,Helen Garcia,23,NY,2024-04-27 11:31:25.058680,Books,Textbook,19.98,2,39.96,Free,4,Email,4,2024,Saturday,2
+ORD_000568,CUST_00242,Nancy White,68,MD,2024-04-27 11:31:25.058680,Books,Non-Fiction,44.16,4,176.64,Express,2,Social Media,4,2024,Saturday,2
+ORD_000850,CUST_00158,Christopher Lee,23,NJ,2024-04-28 11:31:25.058680,Books,Self-Help,58.16,4,232.64,Overnight,4,Email,4,2024,Sunday,2
+ORD_000301,CUST_00161,Patricia Hernandez,34,MO,2024-04-29 11:31:25.058680,Electronics,Smart Watch,294.96,2,589.92,Standard,4,Referral,4,2024,Monday,2
+ORD_000427,CUST_00094,William Garcia,77,TN,2024-04-29 11:31:25.058680,Home & Garden,Bedding,124.71,5,623.55,Standard,5,Social Media,4,2024,Monday,2
+ORD_000461,CUST_00084,Christopher Lee,35,AZ,2024-04-29 11:31:25.058680,Sports,Yoga Mat,263.17,2,526.34,Express,4,Referral,4,2024,Monday,2
+ORD_000178,CUST_00446,William Garcia,22,IN,2024-04-29 11:31:25.058680,Beauty,Perfume,13.08,3,39.24,Express,5,Email,4,2024,Monday,2
+ORD_000050,CUST_00196,Betty Martin,40,MI,2024-04-30 11:31:25.058680,Electronics,Headphones,86.86,2,173.72,Free,3,Social Media,4,2024,Tuesday,2
+ORD_000394,CUST_00258,Nancy White,79,WA,2024-05-01 11:31:25.058680,Electronics,Laptop,895.92,5,4479.6,Standard,4,Email,5,2024,Wednesday,2
+ORD_000503,CUST_00497,Susan Thomas,43,GA,2024-05-01 11:31:25.058680,Electronics,Smart Watch,1219.51,5,6097.55,Free,5,Email,5,2024,Wednesday,2
+ORD_000524,CUST_00318,Nancy White,67,OH,2024-05-03 11:31:25.058680,Food,Frozen Foods,15.48,3,46.44,Express,1,Search Engine,5,2024,Friday,2
+ORD_000883,CUST_00377,Mary Rodriguez,36,AZ,2024-05-04 11:31:25.058680,Beauty,Hair Care,18.8,5,94.0,Free,4,Social Media,5,2024,Saturday,2
+ORD_000442,CUST_00212,Donald Thompson,71,WA,2024-05-05 11:31:25.058680,Food,Dairy Products,5.89,5,29.45,Standard,3,Referral,5,2024,Sunday,2
+ORD_000391,CUST_00396,Michael Brown,20,CA,2024-05-06 11:31:25.058680,Sports,Running Shoes,214.31,5,1071.55,Standard,4,Social Media,5,2024,Monday,2
+ORD_000816,CUST_00118,Helen Garcia,65,AZ,2024-05-06 11:31:25.058680,Electronics,Tablet,1146.44,1,1146.44,Express,4,Social Media,5,2024,Monday,2
+ORD_000373,CUST_00356,Susan Thomas,64,FL,2024-05-07 11:31:25.058680,Books,Fiction Novel,21.61,4,86.44,Standard,5,Email,5,2024,Tuesday,2
+ORD_000011,CUST_00113,John Smith,43,NC,2024-05-07 11:31:25.058680,Home & Garden,Furniture,315.63,1,315.63,Overnight,3,Email,5,2024,Tuesday,2
+ORD_000024,CUST_00174,James Lopez,18,TX,2024-05-08 11:31:25.058680,Sports,Basketball,107.28,5,536.4,Express,4,Email,5,2024,Wednesday,2
+ORD_000889,CUST_00063,Sarah Davis,24,NY,2024-05-09 11:31:25.058680,Books,Biography,44.41,2,88.82,Standard,4,Email,5,2024,Thursday,2
+ORD_000979,CUST_00479,Donald Thompson,45,MD,2024-05-10 11:31:25.058680,Food,Frozen Foods,33.92,1,33.92,Standard,4,Search Engine,5,2024,Friday,2
+ORD_000665,CUST_00136,Christopher Lee,23,MD,2024-05-11 11:31:25.058680,Sports,Yoga Mat,204.44,3,613.32,Overnight,4,Direct,5,2024,Saturday,2
+ORD_000121,CUST_00358,Donald Thompson,38,TN,2024-05-12 11:31:25.058680,Sports,Tennis Racket,283.33,4,1133.32,Standard,5,Direct,5,2024,Sunday,2
+ORD_000618,CUST_00438,Patricia Hernandez,31,PA,2024-05-13 11:31:25.058680,Clothing,Hat,135.56,3,406.68,Standard,4,Direct,5,2024,Monday,2
+ORD_000068,CUST_00226,Daniel Martinez,38,MO,2024-05-13 11:31:25.058680,Beauty,Perfume,75.89,3,227.67,Overnight,4,Email,5,2024,Monday,2
+ORD_000607,CUST_00417,Emma Johnson,72,WA,2024-05-14 11:31:25.058680,Beauty,Perfume,19.78,5,98.9,Free,5,Social Media,5,2024,Tuesday,2
+ORD_000290,CUST_00296,Robert Taylor,60,IN,2024-05-15 11:31:25.058680,Food,Beverages,27.15,3,81.45,Express,4,Social Media,5,2024,Wednesday,2
+ORD_000764,CUST_00004,Mark Harris,44,MO,2024-05-15 11:31:25.058680,Books,Cookbook,24.24,5,121.2,Overnight,4,Referral,5,2024,Wednesday,2
+ORD_000133,CUST_00197,Patricia Hernandez,54,MI,2024-05-15 11:31:25.058680,Books,Fiction Novel,53.87,4,215.48,Overnight,5,Search Engine,5,2024,Wednesday,2
+ORD_000522,CUST_00381,Robert Taylor,62,NY,2024-05-16 11:31:25.058680,Sports,Tennis Racket,109.25,5,546.25,Overnight,5,Direct,5,2024,Thursday,2
+ORD_000711,CUST_00414,Michael Brown,47,AZ,2024-05-16 11:31:25.058680,Sports,Tennis Racket,108.52,2,217.04,Free,4,Direct,5,2024,Thursday,2
+ORD_000749,CUST_00237,Lisa Anderson,53,PA,2024-05-17 11:31:25.058680,Sports,Tennis Racket,193.46,5,967.3,Express,4,Direct,5,2024,Friday,2
+ORD_000020,CUST_00450,John Smith,74,MD,2024-05-18 11:31:25.058680,Food,Beverages,35.79,1,35.79,Express,4,Email,5,2024,Saturday,2
+ORD_000206,CUST_00220,John Smith,29,TX,2024-05-19 11:31:25.058680,Sports,Dumbbells,109.41,5,547.05,Free,5,Referral,5,2024,Sunday,2
+ORD_000976,CUST_00011,Barbara Wilson,54,WA,2024-05-21 11:31:25.058680,Books,Self-Help,14.43,2,28.86,Overnight,3,Email,5,2024,Tuesday,2
+ORD_000010,CUST_00312,John Smith,42,NC,2024-05-23 11:31:25.058680,Clothing,Shoes,94.91,2,189.82,Free,4,Referral,5,2024,Thursday,2
+ORD_000288,CUST_00307,Nancy White,46,GA,2024-05-23 11:31:25.058680,Beauty,Skincare,70.09,1,70.09,Free,5,Referral,5,2024,Thursday,2
+ORD_000712,CUST_00041,Jennifer Martinez,57,MO,2024-05-23 11:31:25.058680,Sports,Running Shoes,31.64,5,158.2,Overnight,3,Social Media,5,2024,Thursday,2
+ORD_000823,CUST_00008,Helen Garcia,45,MD,2024-05-25 11:31:25.058680,Books,Cookbook,14.46,2,28.92,Overnight,5,Social Media,5,2024,Saturday,2
+ORD_000320,CUST_00044,Mark Harris,35,IL,2024-05-25 11:31:25.058680,Sports,Dumbbells,95.39,1,95.39,Standard,4,Direct,5,2024,Saturday,2
+ORD_000595,CUST_00275,David Wilson,43,NJ,2024-05-27 11:31:25.058680,Beauty,Perfume,29.67,3,89.01,Standard,5,Email,5,2024,Monday,2
+ORD_000429,CUST_00229,Lisa Anderson,34,FL,2024-05-28 11:31:25.058680,Home & Garden,Kitchen Appliance,42.36,1,42.36,Overnight,4,Email,5,2024,Tuesday,2
+ORD_000592,CUST_00490,Robert Taylor,54,TN,2024-05-29 11:31:25.058680,Sports,Basketball,197.13,4,788.52,Free,5,Social Media,5,2024,Wednesday,2
+ORD_000645,CUST_00353,Anthony Jackson,63,MA,2024-05-29 11:31:25.058680,Home & Garden,Kitchen Appliance,40.77,1,40.77,Free,2,Referral,5,2024,Wednesday,2
+ORD_000780,CUST_00139,Patricia Hernandez,47,GA,2024-06-03 11:31:25.058680,Food,Organic Fruits,42.79,5,213.95,Free,5,Referral,6,2024,Monday,2
+ORD_000491,CUST_00039,Mark Harris,80,MI,2024-06-04 11:31:25.058680,Beauty,Skincare,32.07,2,64.14,Free,5,Search Engine,6,2024,Tuesday,2
+ORD_000079,CUST_00486,Patricia Hernandez,56,WI,2024-06-04 11:31:25.058680,Books,Cookbook,43.61,3,130.83,Express,5,Email,6,2024,Tuesday,2
+ORD_000269,CUST_00084,Steven Rodriguez,65,NJ,2024-06-05 11:31:25.058680,Books,Cookbook,52.48,2,104.96,Standard,3,Search Engine,6,2024,Wednesday,2
+ORD_000446,CUST_00422,Betty Martin,23,WA,2024-06-06 11:31:25.058680,Clothing,Shoes,148.62,3,445.86,Standard,5,Referral,6,2024,Thursday,2
+ORD_000845,CUST_00163,Nancy White,31,MO,2024-06-08 11:31:25.058680,Clothing,Jacket,127.16,3,381.48,Express,5,Email,6,2024,Saturday,2
+ORD_000842,CUST_00460,David Wilson,41,MI,2024-06-08 11:31:25.058680,Home & Garden,Kitchen Appliance,329.46,2,658.92,Free,5,Email,6,2024,Saturday,2
+ORD_000075,CUST_00444,Patricia Hernandez,31,MA,2024-06-08 11:31:25.058680,Clothing,T-Shirt,24.52,4,98.08,Overnight,4,Search Engine,6,2024,Saturday,2
+ORD_000625,CUST_00227,Jennifer Martinez,18,CA,2024-06-08 11:31:25.058680,Home & Garden,Home Decor,462.4,2,924.8,Overnight,5,Referral,6,2024,Saturday,2
+ORD_000860,CUST_00014,Lisa Anderson,25,MI,2024-06-10 11:31:25.058680,Electronics,Laptop,1476.33,3,4428.99,Free,3,Direct,6,2024,Monday,2
+ORD_000382,CUST_00009,John Smith,77,NY,2024-06-10 11:31:25.058680,Electronics,Smartphone,410.31,2,820.62,Standard,5,Direct,6,2024,Monday,2
+ORD_000488,CUST_00255,Emma Johnson,40,AZ,2024-06-11 11:31:25.058680,Sports,Yoga Mat,28.73,5,143.65,Express,4,Search Engine,6,2024,Tuesday,2
+ORD_000440,CUST_00190,Mark Harris,34,GA,2024-06-11 11:31:25.058680,Books,Fiction Novel,11.35,4,45.4,Free,3,Search Engine,6,2024,Tuesday,2
+ORD_000042,CUST_00478,Daniel Martinez,65,MO,2024-06-12 11:31:25.058680,Electronics,Laptop,529.8,1,529.8,Standard,2,Social Media,6,2024,Wednesday,2
+ORD_000038,CUST_00343,Matthew Anderson,60,MI,2024-06-13 11:31:25.058680,Home & Garden,Kitchen Appliance,360.76,4,1443.04,Express,5,Direct,6,2024,Thursday,2
+ORD_000310,CUST_00270,David Wilson,41,WA,2024-06-15 11:31:25.058680,Food,Beverages,41.28,4,165.12,Standard,5,Direct,6,2024,Saturday,2
+ORD_000356,CUST_00262,Jennifer Martinez,52,NY,2024-06-16 11:31:25.058680,Sports,Running Shoes,232.86,5,1164.3,Overnight,4,Direct,6,2024,Sunday,2
+ORD_000961,CUST_00229,Sarah Davis,23,AZ,2024-06-16 11:31:25.058680,Books,Biography,44.78,5,223.9,Free,1,Search Engine,6,2024,Sunday,2
+ORD_000630,CUST_00146,Jennifer Martinez,72,TX,2024-06-17 11:31:25.058680,Beauty,Nail Polish,12.62,4,50.48,Express,4,Social Media,6,2024,Monday,2
+ORD_000322,CUST_00483,Jennifer Martinez,23,PA,2024-06-18 11:31:25.058680,Books,Textbook,20.57,1,20.57,Express,4,Direct,6,2024,Tuesday,2
+ORD_000697,CUST_00116,Matthew Anderson,65,OH,2024-06-18 11:31:25.058680,Books,Fiction Novel,18.49,4,73.96,Express,4,Social Media,6,2024,Tuesday,2
+ORD_000738,CUST_00396,John Smith,35,FL,2024-06-21 11:31:25.058680,Beauty,Skincare,31.55,2,63.1,Express,5,Email,6,2024,Friday,2
+ORD_000600,CUST_00318,Patricia Hernandez,66,IN,2024-06-23 11:31:25.058680,Books,Self-Help,47.48,4,189.92,Express,3,Search Engine,6,2024,Sunday,2
+ORD_000001,CUST_00328,Jennifer Martinez,26,FL,2024-06-23 11:31:25.058680,Electronics,Camera,593.08,2,1186.16,Express,5,Referral,6,2024,Sunday,2
+ORD_000134,CUST_00012,Steven Rodriguez,76,WI,2024-06-23 11:31:25.058680,Beauty,Hair Care,58.19,1,58.19,Standard,5,Direct,6,2024,Sunday,2
+ORD_000308,CUST_00211,Robert Taylor,19,IN,2024-06-23 11:31:25.058680,Electronics,Smart Watch,1316.69,5,6583.45,Overnight,5,Direct,6,2024,Sunday,2
+ORD_000118,CUST_00261,Jennifer Martinez,77,IN,2024-06-24 11:31:25.058680,Clothing,T-Shirt,51.12,4,204.48,Overnight,5,Search Engine,6,2024,Monday,2
+ORD_000286,CUST_00127,James Lopez,20,AZ,2024-06-24 11:31:25.058680,Home & Garden,Kitchen Appliance,269.15,2,538.3,Standard,5,Referral,6,2024,Monday,2
+ORD_000067,CUST_00133,Mary Rodriguez,58,GA,2024-06-25 11:31:25.058680,Clothing,Hat,37.18,5,185.9,Free,4,Search Engine,6,2024,Tuesday,2
+ORD_000466,CUST_00033,Donald Thompson,30,IL,2024-06-25 11:31:25.058680,Home & Garden,Garden Tools,91.19,3,273.57,Overnight,5,Referral,6,2024,Tuesday,2
+ORD_000257,CUST_00313,Donald Thompson,32,MI,2024-06-27 11:31:25.058680,Clothing,Jeans,187.55,5,937.75,Overnight,5,Search Engine,6,2024,Thursday,2
+ORD_000766,CUST_00073,Helen Garcia,51,WI,2024-06-28 11:31:25.058680,Beauty,Nail Polish,30.41,4,121.64,Standard,5,Email,6,2024,Friday,2
+ORD_000087,CUST_00182,William Garcia,53,CA,2024-06-28 11:31:25.058680,Home & Garden,Garden Tools,268.24,5,1341.2,Overnight,3,Referral,6,2024,Friday,2
+ORD_000146,CUST_00427,John Smith,31,MA,2024-06-28 11:31:25.058680,Sports,Tennis Racket,28.54,1,28.54,Overnight,1,Direct,6,2024,Friday,2
+ORD_000412,CUST_00182,Mary Rodriguez,20,WI,2024-06-28 11:31:25.058680,Clothing,Dress,76.7,4,306.8,Express,4,Referral,6,2024,Friday,2
+ORD_000878,CUST_00271,Patricia Hernandez,80,FL,2024-06-30 11:31:25.058680,Beauty,Makeup,78.26,2,156.52,Standard,5,Social Media,6,2024,Sunday,2
+ORD_000747,CUST_00246,Patricia Hernandez,50,FL,2024-07-01 11:31:25.058680,Food,Snacks,15.23,3,45.69,Express,2,Direct,7,2024,Monday,3
+ORD_000171,CUST_00059,Emma Johnson,51,MI,2024-07-02 11:31:25.058680,Books,Fiction Novel,34.58,5,172.9,Free,4,Email,7,2024,Tuesday,3
+ORD_000189,CUST_00169,Helen Garcia,39,TX,2024-07-02 11:31:25.058680,Sports,Tennis Racket,256.57,3,769.71,Express,1,Referral,7,2024,Tuesday,3
+ORD_000378,CUST_00284,Jennifer Martinez,31,IN,2024-07-03 11:31:25.058680,Sports,Basketball,59.0,1,59.0,Overnight,5,Referral,7,2024,Wednesday,3
+ORD_000095,CUST_00053,Betty Martin,46,NJ,2024-07-03 11:31:25.058680,Electronics,Smart Watch,817.99,4,3271.96,Free,3,Social Media,7,2024,Wednesday,3
+ORD_000243,CUST_00306,Emma Johnson,72,FL,2024-07-04 11:31:25.058680,Food,Frozen Foods,31.29,5,156.45,Standard,5,Direct,7,2024,Thursday,3
+ORD_000702,CUST_00150,John Smith,45,MI,2024-07-04 11:31:25.058680,Books,Textbook,11.83,4,47.32,Express,5,Referral,7,2024,Thursday,3
+ORD_000771,CUST_00415,Michael Brown,26,IN,2024-07-05 11:31:25.058680,Sports,Running Shoes,218.53,4,874.12,Standard,3,Email,7,2024,Friday,3
+ORD_000131,CUST_00131,Matthew Anderson,22,MA,2024-07-06 11:31:25.058680,Electronics,Headphones,941.76,5,4708.8,Express,5,Search Engine,7,2024,Saturday,3
+ORD_000981,CUST_00358,Helen Garcia,40,MA,2024-07-06 11:31:25.058680,Electronics,Laptop,221.59,2,443.18,Free,4,Social Media,7,2024,Saturday,3
+ORD_000937,CUST_00485,Matthew Anderson,26,AZ,2024-07-06 11:31:25.058680,Food,Beverages,27.76,4,111.04,Free,5,Social Media,7,2024,Saturday,3
+ORD_000355,CUST_00017,Barbara Wilson,54,TN,2024-07-07 11:31:25.058680,Clothing,Shoes,62.11,2,124.22,Free,5,Referral,7,2024,Sunday,3
+ORD_000709,CUST_00158,William Garcia,75,IL,2024-07-07 11:31:25.058680,Beauty,Hair Care,10.83,2,21.66,Standard,3,Social Media,7,2024,Sunday,3
+ORD_000245,CUST_00288,Steven Rodriguez,50,MA,2024-07-07 11:31:25.058680,Home & Garden,Bedding,476.45,1,476.45,Free,5,Referral,7,2024,Sunday,3
+ORD_000865,CUST_00326,Matthew Anderson,50,OH,2024-07-08 11:31:25.058680,Home & Garden,Furniture,411.64,3,1234.92,Standard,5,Social Media,7,2024,Monday,3
+ORD_000769,CUST_00181,Matthew Anderson,62,WI,2024-07-08 11:31:25.058680,Food,Beverages,13.15,2,26.3,Standard,5,Search Engine,7,2024,Monday,3
+ORD_000225,CUST_00364,William Garcia,63,PA,2024-07-09 11:31:25.058680,Sports,Basketball,125.35,3,376.05,Express,2,Search Engine,7,2024,Tuesday,3
+ORD_000211,CUST_00367,Donald Thompson,68,OH,2024-07-12 11:31:25.058680,Books,Fiction Novel,49.58,2,99.16,Standard,5,Email,7,2024,Friday,3
+ORD_000089,CUST_00230,Lisa Anderson,62,GA,2024-07-13 11:31:25.058680,Electronics,Smartphone,1051.86,2,2103.72,Free,4,Search Engine,7,2024,Saturday,3
+ORD_000757,CUST_00262,Robert Taylor,75,MO,2024-07-13 11:31:25.058680,Food,Snacks,48.0,1,48.0,Overnight,1,Email,7,2024,Saturday,3
+ORD_000193,CUST_00116,Mark Harris,60,NJ,2024-07-14 11:31:25.058680,Clothing,T-Shirt,150.99,1,150.99,Standard,5,Referral,7,2024,Sunday,3
+ORD_000379,CUST_00261,Betty Martin,49,WA,2024-07-14 11:31:25.058680,Beauty,Hair Care,52.65,1,52.65,Express,4,Email,7,2024,Sunday,3
+ORD_000997,CUST_00030,Helen Garcia,74,MO,2024-07-14 11:31:25.058680,Beauty,Nail Polish,51.94,4,207.76,Free,3,Search Engine,7,2024,Sunday,3
+ORD_000093,CUST_00306,Nancy White,29,MI,2024-07-15 11:31:25.058680,Electronics,Laptop,424.02,2,848.04,Overnight,5,Email,7,2024,Monday,3
+ORD_000968,CUST_00024,Susan Thomas,66,MA,2024-07-16 11:31:25.058680,Books,Cookbook,43.82,3,131.46,Free,5,Referral,7,2024,Tuesday,3
+ORD_000236,CUST_00126,Christopher Lee,62,NY,2024-07-16 11:31:25.058680,Food,Frozen Foods,5.55,4,22.2,Standard,5,Social Media,7,2024,Tuesday,3
+ORD_000480,CUST_00086,William Garcia,64,IN,2024-07-17 11:31:25.058680,Food,Organic Fruits,12.48,3,37.44,Free,5,Referral,7,2024,Wednesday,3
+ORD_000285,CUST_00428,Emma Johnson,52,WA,2024-07-17 11:31:25.058680,Food,Organic Fruits,45.69,4,182.76,Free,4,Social Media,7,2024,Wednesday,3
+ORD_000542,CUST_00152,Matthew Anderson,53,MO,2024-07-17 11:31:25.058680,Beauty,Makeup,38.07,3,114.21,Standard,5,Social Media,7,2024,Wednesday,3
+ORD_000716,CUST_00185,Emma Johnson,75,WA,2024-07-18 11:31:25.058680,Electronics,Smartphone,709.37,3,2128.11,Overnight,4,Email,7,2024,Thursday,3
+ORD_000796,CUST_00496,Betty Martin,58,VA,2024-07-18 11:31:25.058680,Beauty,Makeup,57.86,4,231.44,Standard,5,Direct,7,2024,Thursday,3
+ORD_000311,CUST_00290,Steven Rodriguez,23,WA,2024-07-19 11:31:25.058680,Beauty,Makeup,21.29,1,21.29,Standard,3,Direct,7,2024,Friday,3
+ORD_000964,CUST_00041,Daniel Martinez,61,MI,2024-07-19 11:31:25.058680,Food,Frozen Foods,31.47,2,62.94,Express,4,Social Media,7,2024,Friday,3
+ORD_000925,CUST_00005,Barbara Wilson,37,OH,2024-07-20 11:31:25.058680,Books,Textbook,54.35,1,54.35,Express,5,Social Media,7,2024,Saturday,3
+ORD_000810,CUST_00314,Patricia Hernandez,18,MO,2024-07-20 11:31:25.058680,Electronics,Camera,858.79,3,2576.37,Free,5,Social Media,7,2024,Saturday,3
+ORD_000464,CUST_00236,David Wilson,55,FL,2024-07-21 11:31:25.058680,Clothing,Jacket,64.71,5,323.55,Free,4,Email,7,2024,Sunday,3
+ORD_000972,CUST_00185,Sarah Davis,26,CA,2024-07-21 11:31:25.058680,Beauty,Hair Care,64.51,1,64.51,Express,5,Social Media,7,2024,Sunday,3
+ORD_000334,CUST_00345,Lisa Anderson,60,IL,2024-07-22 11:31:25.058680,Clothing,Hat,60.5,2,121.0,Overnight,3,Direct,7,2024,Monday,3
+ORD_000297,CUST_00112,Mark Harris,77,OH,2024-07-22 11:31:25.058680,Clothing,Dress,48.65,1,48.65,Express,4,Email,7,2024,Monday,3
+ORD_000693,CUST_00451,Helen Garcia,27,OH,2024-07-22 11:31:25.058680,Books,Biography,42.84,4,171.36,Overnight,4,Email,7,2024,Monday,3
+ORD_000396,CUST_00189,Michael Brown,47,VA,2024-07-23 11:31:25.058680,Home & Garden,Bedding,97.84,5,489.2,Express,4,Referral,7,2024,Tuesday,3
+ORD_000091,CUST_00181,Mary Rodriguez,25,OH,2024-07-25 11:31:25.058680,Books,Textbook,27.05,3,81.15,Express,3,Search Engine,7,2024,Thursday,3
+ORD_000471,CUST_00114,Robert Taylor,41,NC,2024-07-26 11:31:25.058680,Clothing,Hat,65.7,4,262.8,Overnight,4,Referral,7,2024,Friday,3
+ORD_000384,CUST_00316,Sarah Davis,80,IL,2024-07-29 11:31:25.058680,Home & Garden,Furniture,387.17,1,387.17,Express,5,Referral,7,2024,Monday,3
+ORD_000385,CUST_00168,John Smith,21,GA,2024-07-29 11:31:25.058680,Sports,Running Shoes,115.78,4,463.12,Express,5,Email,7,2024,Monday,3
+ORD_000624,CUST_00269,Michael Brown,52,GA,2024-07-29 11:31:25.058680,Beauty,Nail Polish,17.45,3,52.35,Free,1,Email,7,2024,Monday,3
+ORD_000395,CUST_00450,Linda Gonzalez,53,MA,2024-07-30 11:31:25.058680,Food,Beverages,25.79,3,77.37,Standard,5,Email,7,2024,Tuesday,3
+ORD_000947,CUST_00425,Daniel Martinez,38,TN,2024-08-01 11:31:25.058680,Home & Garden,Bedding,405.03,4,1620.12,Express,3,Social Media,8,2024,Thursday,3
+ORD_000475,CUST_00250,Mark Harris,46,NC,2024-08-01 11:31:25.058680,Beauty,Makeup,70.92,1,70.92,Standard,4,Social Media,8,2024,Thursday,3
+ORD_000175,CUST_00224,Mary Rodriguez,54,WA,2024-08-01 11:31:25.058680,Books,Fiction Novel,28.73,5,143.65,Free,5,Direct,8,2024,Thursday,3
+ORD_000916,CUST_00401,James Lopez,73,TX,2024-08-02 11:31:25.058680,Electronics,Smartphone,1470.96,5,7354.8,Overnight,5,Direct,8,2024,Friday,3
+ORD_000056,CUST_00486,Barbara Wilson,50,MI,2024-08-02 11:31:25.058680,Home & Garden,Bedding,162.63,1,162.63,Overnight,3,Direct,8,2024,Friday,3
+ORD_000596,CUST_00284,Emma Johnson,75,MD,2024-08-02 11:31:25.058680,Clothing,Jacket,27.46,3,82.38,Express,4,Search Engine,8,2024,Friday,3
+ORD_000516,CUST_00154,Robert Taylor,30,OH,2024-08-02 11:31:25.058680,Beauty,Nail Polish,10.66,5,53.3,Express,4,Referral,8,2024,Friday,3
+ORD_000663,CUST_00004,Sarah Davis,76,MO,2024-08-03 11:31:25.058680,Clothing,Jeans,195.54,1,195.54,Overnight,4,Referral,8,2024,Saturday,3
+ORD_000377,CUST_00374,Betty Martin,35,TX,2024-08-03 11:31:25.058680,Home & Garden,Home Decor,323.16,2,646.32,Express,4,Social Media,8,2024,Saturday,3
+ORD_000684,CUST_00119,Nancy White,29,OH,2024-08-04 11:31:25.058680,Sports,Running Shoes,220.43,4,881.72,Standard,5,Referral,8,2024,Sunday,3
+ORD_000616,CUST_00083,John Smith,56,WA,2024-08-05 11:31:25.058680,Clothing,Dress,180.41,3,541.23,Overnight,3,Search Engine,8,2024,Monday,3
+ORD_000258,CUST_00361,Robert Taylor,53,NC,2024-08-05 11:31:25.058680,Beauty,Hair Care,11.26,4,45.04,Overnight,1,Search Engine,8,2024,Monday,3
+ORD_000393,CUST_00165,Michael Brown,54,VA,2024-08-08 11:31:25.058680,Books,Cookbook,19.08,3,57.24,Standard,5,Email,8,2024,Thursday,3
+ORD_000532,CUST_00125,Barbara Wilson,42,NC,2024-08-09 11:31:25.058680,Electronics,Camera,1164.0,4,4656.0,Standard,4,Referral,8,2024,Friday,3
+ORD_000514,CUST_00199,Patricia Hernandez,44,WI,2024-08-10 11:31:25.058680,Sports,Basketball,261.37,5,1306.85,Free,5,Social Media,8,2024,Saturday,3
+ORD_000940,CUST_00044,Lisa Anderson,63,WA,2024-08-12 11:31:25.058680,Books,Non-Fiction,24.88,4,99.52,Express,4,Direct,8,2024,Monday,3
+ORD_000559,CUST_00452,Helen Garcia,71,NC,2024-08-12 11:31:25.058680,Electronics,Camera,182.66,1,182.66,Overnight,5,Referral,8,2024,Monday,3
+ORD_000660,CUST_00478,Lisa Anderson,66,AZ,2024-08-13 11:31:25.058680,Home & Garden,Bedding,63.77,3,191.31,Free,2,Search Engine,8,2024,Tuesday,3
+ORD_000176,CUST_00149,William Garcia,71,VA,2024-08-13 11:31:25.058680,Books,Fiction Novel,35.16,2,70.32,Free,5,Email,8,2024,Tuesday,3
+ORD_000804,CUST_00173,Barbara Wilson,38,OH,2024-08-13 11:31:25.058680,Food,Frozen Foods,8.04,1,8.04,Express,5,Email,8,2024,Tuesday,3
+ORD_000748,CUST_00419,Barbara Wilson,68,MI,2024-08-14 11:31:25.058680,Food,Organic Fruits,32.16,5,160.8,Standard,5,Referral,8,2024,Wednesday,3
+ORD_000670,CUST_00164,Emma Johnson,27,NY,2024-08-15 11:31:25.058680,Sports,Yoga Mat,40.22,5,201.1,Express,1,Direct,8,2024,Thursday,3
+ORD_000240,CUST_00215,Michael Brown,30,PA,2024-08-16 11:31:25.058680,Food,Snacks,48.62,5,243.1,Overnight,4,Direct,8,2024,Friday,3
+ORD_000953,CUST_00394,Lisa Anderson,61,FL,2024-08-17 11:31:25.058680,Beauty,Skincare,61.69,1,61.69,Overnight,3,Direct,8,2024,Saturday,3
+ORD_000919,CUST_00308,Christopher Lee,69,GA,2024-08-18 11:31:25.058680,Food,Beverages,10.76,5,53.8,Free,4,Direct,8,2024,Sunday,3
+ORD_000530,CUST_00453,Mary Rodriguez,31,WI,2024-08-20 11:31:25.058680,Beauty,Perfume,42.55,3,127.65,Overnight,5,Referral,8,2024,Tuesday,3
+ORD_000049,CUST_00452,Patricia Hernandez,35,PA,2024-08-21 11:31:25.058680,Electronics,Laptop,807.96,4,3231.84,Express,4,Email,8,2024,Wednesday,3
+ORD_000611,CUST_00430,Donald Thompson,41,MO,2024-08-23 11:31:25.058680,Electronics,Headphones,1428.75,3,4286.25,Overnight,3,Referral,8,2024,Friday,3
+ORD_000398,CUST_00120,Michael Brown,72,MI,2024-08-24 11:31:25.058680,Home & Garden,Furniture,33.6,1,33.6,Free,5,Email,8,2024,Saturday,3
+ORD_000819,CUST_00324,William Garcia,62,MD,2024-08-24 11:31:25.058680,Home & Garden,Kitchen Appliance,214.68,2,429.36,Standard,3,Email,8,2024,Saturday,3
+ORD_000073,CUST_00224,Helen Garcia,71,MA,2024-08-25 11:31:25.058680,Electronics,Headphones,463.02,4,1852.08,Express,1,Social Media,8,2024,Sunday,3
+ORD_000903,CUST_00052,Sarah Davis,28,WI,2024-08-25 11:31:25.058680,Beauty,Makeup,33.18,4,132.72,Overnight,5,Search Engine,8,2024,Sunday,3
+ORD_000672,CUST_00403,Emma Johnson,54,NY,2024-08-25 11:31:25.058680,Clothing,Jeans,175.63,1,175.63,Free,5,Referral,8,2024,Sunday,3
+ORD_000139,CUST_00468,Donald Thompson,79,TX,2024-08-27 11:31:25.058680,Books,Textbook,49.91,1,49.91,Free,5,Social Media,8,2024,Tuesday,3
+ORD_000433,CUST_00375,Linda Gonzalez,63,CA,2024-08-27 11:31:25.058680,Sports,Running Shoes,132.21,5,661.05,Free,4,Direct,8,2024,Tuesday,3
+ORD_000166,CUST_00093,Daniel Martinez,29,IL,2024-08-28 11:31:25.058680,Beauty,Perfume,33.63,3,100.89,Standard,5,Referral,8,2024,Wednesday,3
+ORD_000733,CUST_00464,Robert Taylor,67,NJ,2024-08-29 11:31:25.058680,Clothing,Jeans,199.89,4,799.56,Overnight,1,Social Media,8,2024,Thursday,3
+ORD_000688,CUST_00486,Anthony Jackson,23,WA,2024-08-30 11:31:25.058680,Clothing,Jeans,60.74,4,242.96,Express,5,Referral,8,2024,Friday,3
+ORD_000871,CUST_00419,Emma Johnson,19,FL,2024-08-31 11:31:25.058680,Sports,Basketball,251.71,2,503.42,Overnight,5,Social Media,8,2024,Saturday,3
+ORD_000043,CUST_00140,Nancy White,50,TN,2024-09-01 11:31:25.058680,Sports,Yoga Mat,107.08,2,214.16,Overnight,4,Search Engine,9,2024,Sunday,3
+ORD_000229,CUST_00231,Linda Gonzalez,67,IL,2024-09-02 11:31:25.058680,Beauty,Nail Polish,8.82,2,17.64,Express,4,Direct,9,2024,Monday,3
+ORD_000676,CUST_00188,Sarah Davis,67,MI,2024-09-02 11:31:25.058680,Clothing,Dress,175.4,5,877.0,Standard,4,Social Media,9,2024,Monday,3
+ORD_000626,CUST_00418,Linda Gonzalez,52,CA,2024-09-02 11:31:25.058680,Food,Snacks,40.84,3,122.52,Free,4,Direct,9,2024,Monday,3
+ORD_000580,CUST_00248,David Wilson,72,FL,2024-09-02 11:31:25.058680,Home & Garden,Bedding,439.13,4,1756.52,Express,1,Social Media,9,2024,Monday,3
+ORD_000854,CUST_00198,Barbara Wilson,80,MA,2024-09-03 11:31:25.058680,Electronics,Tablet,979.2,3,2937.6,Overnight,3,Referral,9,2024,Tuesday,3
+ORD_000260,CUST_00022,Donald Thompson,65,TN,2024-09-04 11:31:25.058680,Beauty,Skincare,79.08,4,316.32,Overnight,3,Social Media,9,2024,Wednesday,3
+ORD_000231,CUST_00166,Sarah Davis,72,TX,2024-09-04 11:31:25.058680,Beauty,Makeup,16.46,5,82.3,Overnight,5,Search Engine,9,2024,Wednesday,3
+ORD_000428,CUST_00170,Robert Taylor,58,TX,2024-09-05 11:31:25.058680,Electronics,Laptop,347.45,3,1042.35,Express,3,Search Engine,9,2024,Thursday,3
+ORD_000668,CUST_00041,Steven Rodriguez,77,FL,2024-09-06 11:31:25.058680,Electronics,Tablet,1463.45,4,5853.8,Free,5,Social Media,9,2024,Friday,3
+ORD_000341,CUST_00402,Lisa Anderson,46,MA,2024-09-06 11:31:25.058680,Sports,Tennis Racket,248.78,4,995.12,Standard,4,Search Engine,9,2024,Friday,3
+ORD_000898,CUST_00303,Helen Garcia,66,NJ,2024-09-07 11:31:25.058680,Clothing,Dress,22.71,5,113.55,Standard,2,Direct,9,2024,Saturday,3
+ORD_000179,CUST_00272,Patricia Hernandez,24,IL,2024-09-09 11:31:25.058680,Clothing,Dress,19.9,2,39.8,Express,4,Search Engine,9,2024,Monday,3
+ORD_000162,CUST_00169,Anthony Jackson,79,MI,2024-09-12 11:31:25.058680,Electronics,Headphones,1007.29,4,4029.16,Standard,4,Referral,9,2024,Thursday,3
+ORD_000425,CUST_00090,Christopher Lee,42,MI,2024-09-15 11:31:25.058680,Sports,Basketball,160.61,2,321.22,Express,4,Search Engine,9,2024,Sunday,3
+ORD_000864,CUST_00164,Patricia Hernandez,35,VA,2024-09-15 11:31:25.058680,Beauty,Makeup,44.68,2,89.36,Standard,5,Direct,9,2024,Sunday,3
+ORD_000528,CUST_00252,David Wilson,51,GA,2024-09-16 11:31:25.058680,Sports,Basketball,299.42,1,299.42,Overnight,4,Social Media,9,2024,Monday,3
+ORD_000658,CUST_00383,David Wilson,74,FL,2024-09-16 11:31:25.058680,Food,Dairy Products,25.35,4,101.4,Free,5,Social Media,9,2024,Monday,3
+ORD_000521,CUST_00105,James Lopez,57,MO,2024-09-17 11:31:25.058680,Sports,Running Shoes,171.06,4,684.24,Standard,5,Social Media,9,2024,Tuesday,3
+ORD_000128,CUST_00167,Jennifer Martinez,27,GA,2024-09-17 11:31:25.058680,Electronics,Tablet,295.76,3,887.28,Free,4,Referral,9,2024,Tuesday,3
+ORD_000469,CUST_00327,Emma Johnson,72,PA,2024-09-17 11:31:25.058680,Books,Cookbook,10.92,5,54.6,Overnight,5,Referral,9,2024,Tuesday,3
+ORD_000960,CUST_00463,John Smith,50,OH,2024-09-17 11:31:25.058680,Sports,Yoga Mat,129.63,1,129.63,Overnight,4,Direct,9,2024,Tuesday,3
+ORD_000946,CUST_00066,Lisa Anderson,75,NC,2024-09-19 11:31:25.058680,Food,Beverages,9.46,4,37.84,Overnight,4,Referral,9,2024,Thursday,3
+ORD_000327,CUST_00216,Sarah Davis,64,TN,2024-09-19 11:31:25.058680,Books,Fiction Novel,39.34,3,118.02,Express,5,Referral,9,2024,Thursday,3
+ORD_000007,CUST_00283,John Smith,63,TX,2024-09-20 11:31:25.058680,Food,Dairy Products,42.46,5,212.3,Express,3,Email,9,2024,Friday,3
+ORD_000922,CUST_00350,Emma Johnson,70,MI,2024-09-21 11:31:25.058680,Home & Garden,Kitchen Appliance,233.72,4,934.88,Overnight,5,Email,9,2024,Saturday,3
+ORD_000886,CUST_00380,Helen Garcia,30,WI,2024-09-22 11:31:25.058680,Clothing,T-Shirt,100.0,2,200.0,Overnight,5,Direct,9,2024,Sunday,3
+ORD_000649,CUST_00376,Nancy White,38,TX,2024-09-22 11:31:25.058680,Electronics,Smart Watch,292.85,5,1464.25,Express,3,Referral,9,2024,Sunday,3
+ORD_000047,CUST_00221,Barbara Wilson,31,GA,2024-09-23 11:31:25.058680,Electronics,Tablet,1153.14,1,1153.14,Overnight,4,Email,9,2024,Monday,3
+ORD_000138,CUST_00103,Susan Thomas,71,PA,2024-09-24 11:31:25.058680,Food,Dairy Products,28.01,5,140.05,Overnight,4,Search Engine,9,2024,Tuesday,3
+ORD_000879,CUST_00472,William Garcia,46,FL,2024-09-25 11:31:25.058680,Food,Frozen Foods,48.18,5,240.9,Express,4,Social Media,9,2024,Wednesday,3
+ORD_000648,CUST_00152,Nancy White,67,IN,2024-09-25 11:31:25.058680,Home & Garden,Bedding,405.28,4,1621.12,Standard,3,Direct,9,2024,Wednesday,3
+ORD_000832,CUST_00239,Matthew Anderson,53,OH,2024-09-25 11:31:25.058680,Electronics,Tablet,1383.12,2,2766.24,Standard,4,Social Media,9,2024,Wednesday,3
+ORD_000164,CUST_00434,Lisa Anderson,54,GA,2024-09-26 11:31:25.058680,Home & Garden,Bedding,288.32,1,288.32,Overnight,5,Direct,9,2024,Thursday,3
+ORD_000836,CUST_00461,Steven Rodriguez,75,MA,2024-09-26 11:31:25.058680,Books,Self-Help,29.03,1,29.03,Express,5,Email,9,2024,Thursday,3
+ORD_000141,CUST_00136,Steven Rodriguez,70,VA,2024-09-27 11:31:25.058680,Electronics,Headphones,1340.51,3,4021.53,Free,4,Email,9,2024,Friday,3
+ORD_000009,CUST_00326,Michael Brown,60,NC,2024-09-29 11:31:25.058680,Home & Garden,Kitchen Appliance,169.52,3,508.56,Express,4,Email,9,2024,Sunday,3
+ORD_000370,CUST_00336,Mary Rodriguez,43,MI,2024-09-30 11:31:25.058680,Home & Garden,Furniture,233.59,2,467.18,Standard,4,Social Media,9,2024,Monday,3
+ORD_000494,CUST_00490,Anthony Jackson,25,WA,2024-10-01 11:31:25.058680,Home & Garden,Furniture,351.99,3,1055.97,Express,4,Direct,10,2024,Tuesday,4
+ORD_000452,CUST_00026,Robert Taylor,70,MI,2024-10-01 11:31:25.058680,Books,Textbook,19.07,1,19.07,Overnight,4,Search Engine,10,2024,Tuesday,4
+ORD_000846,CUST_00341,Christopher Lee,52,MI,2024-10-01 11:31:25.058680,Home & Garden,Kitchen Appliance,108.05,4,432.2,Express,4,Email,10,2024,Tuesday,4
+ORD_000533,CUST_00371,Nancy White,49,NY,2024-10-03 11:31:25.058680,Electronics,Smart Watch,660.97,5,3304.85,Free,5,Search Engine,10,2024,Thursday,4
+ORD_000319,CUST_00252,Matthew Anderson,61,MD,2024-10-04 11:31:25.058680,Home & Garden,Bedding,277.99,4,1111.96,Express,3,Direct,10,2024,Friday,4
+ORD_000283,CUST_00192,Robert Taylor,61,MO,2024-10-06 11:31:25.058680,Books,Biography,27.53,4,110.12,Standard,4,Social Media,10,2024,Sunday,4
+ORD_000753,CUST_00307,Lisa Anderson,59,NY,2024-10-08 11:31:25.058680,Beauty,Nail Polish,35.37,3,106.11,Free,4,Email,10,2024,Tuesday,4
+ORD_000259,CUST_00063,Anthony Jackson,79,IL,2024-10-08 11:31:25.058680,Beauty,Nail Polish,35.11,4,140.44,Overnight,5,Search Engine,10,2024,Tuesday,4
+ORD_000699,CUST_00208,Donald Thompson,57,MD,2024-10-09 11:31:25.058680,Electronics,Smart Watch,674.79,3,2024.37,Free,3,Referral,10,2024,Wednesday,4
+ORD_000125,CUST_00437,Anthony Jackson,73,MO,2024-10-09 11:31:25.058680,Food,Dairy Products,48.36,3,145.08,Free,5,Email,10,2024,Wednesday,4
+ORD_000253,CUST_00269,Donald Thompson,20,MD,2024-10-09 11:31:25.058680,Beauty,Nail Polish,57.3,2,114.6,Express,3,Email,10,2024,Wednesday,4
+ORD_000071,CUST_00439,John Smith,78,VA,2024-10-09 11:31:25.058680,Food,Dairy Products,48.31,4,193.24,Standard,4,Search Engine,10,2024,Wednesday,4
+ORD_000636,CUST_00093,Helen Garcia,80,GA,2024-10-10 11:31:25.058680,Food,Beverages,36.27,1,36.27,Standard,5,Direct,10,2024,Thursday,4
+ORD_000614,CUST_00397,Michael Brown,47,IL,2024-10-10 11:31:25.058680,Books,Fiction Novel,29.88,5,149.4,Overnight,4,Social Media,10,2024,Thursday,4
+ORD_000374,CUST_00161,Linda Gonzalez,22,IN,2024-10-11 11:31:25.058680,Home & Garden,Kitchen Appliance,207.35,2,414.7,Express,4,Referral,10,2024,Friday,4
+ORD_000890,CUST_00256,Donald Thompson,27,MI,2024-10-11 11:31:25.058680,Electronics,Laptop,419.27,5,2096.35,Overnight,5,Referral,10,2024,Friday,4
+ORD_000763,CUST_00261,Susan Thomas,29,AZ,2024-10-13 11:31:25.058680,Sports,Tennis Racket,156.04,3,468.12,Express,4,Referral,10,2024,Sunday,4
+ORD_000760,CUST_00244,Betty Martin,27,MI,2024-10-13 11:31:25.058680,Clothing,Shoes,60.04,3,180.12,Free,5,Social Media,10,2024,Sunday,4
+ORD_000324,CUST_00048,Lisa Anderson,44,WA,2024-10-14 11:31:25.058680,Sports,Dumbbells,186.21,1,186.21,Overnight,5,Email,10,2024,Monday,4
+ORD_000214,CUST_00456,David Wilson,49,TN,2024-10-15 11:31:25.058680,Beauty,Hair Care,39.79,3,119.37,Express,5,Search Engine,10,2024,Tuesday,4
+ORD_000696,CUST_00365,Jennifer Martinez,26,PA,2024-10-16 11:31:25.058680,Home & Garden,Kitchen Appliance,137.12,4,548.48,Free,2,Social Media,10,2024,Wednesday,4
+ORD_000468,CUST_00152,Jennifer Martinez,39,GA,2024-10-17 11:31:25.058680,Books,Biography,18.58,1,18.58,Express,4,Referral,10,2024,Thursday,4
+ORD_000321,CUST_00365,Emma Johnson,24,TX,2024-10-18 11:31:25.058680,Beauty,Makeup,9.45,3,28.35,Overnight,4,Email,10,2024,Friday,4
+ORD_000742,CUST_00197,Michael Brown,57,VA,2024-10-21 11:31:25.058680,Electronics,Headphones,839.51,2,1679.02,Free,1,Search Engine,10,2024,Monday,4
+ORD_000402,CUST_00150,William Garcia,46,NC,2024-10-22 11:31:25.058680,Food,Beverages,30.93,3,92.79,Overnight,5,Social Media,10,2024,Tuesday,4
+ORD_000401,CUST_00049,William Garcia,45,IL,2024-10-23 11:31:25.058680,Clothing,Hat,145.84,1,145.84,Standard,3,Social Media,10,2024,Wednesday,4
+ORD_000411,CUST_00026,Patricia Hernandez,42,AZ,2024-10-24 11:31:25.058680,Sports,Tennis Racket,244.8,4,979.2,Standard,1,Social Media,10,2024,Thursday,4
+ORD_000200,CUST_00477,Linda Gonzalez,33,WA,2024-10-25 11:31:25.058680,Books,Fiction Novel,47.54,5,237.7,Overnight,5,Email,10,2024,Friday,4
+ORD_000406,CUST_00047,Daniel Martinez,61,MI,2024-10-25 11:31:25.058680,Clothing,Dress,197.2,5,986.0,Standard,5,Search Engine,10,2024,Friday,4
+ORD_000318,CUST_00310,Anthony Jackson,58,NC,2024-10-26 11:31:25.058680,Sports,Basketball,50.01,3,150.03,Standard,4,Direct,10,2024,Saturday,4
+ORD_000917,CUST_00460,Patricia Hernandez,25,MD,2024-10-26 11:31:25.058680,Beauty,Skincare,49.93,2,99.86,Express,5,Referral,10,2024,Saturday,4
+ORD_000266,CUST_00452,Sarah Davis,77,MI,2024-10-26 11:31:25.058680,Clothing,T-Shirt,165.39,4,661.56,Express,5,Email,10,2024,Saturday,4
+ORD_000212,CUST_00162,Michael Brown,34,NY,2024-10-27 11:31:25.058680,Home & Garden,Bedding,68.32,5,341.6,Free,4,Social Media,10,2024,Sunday,4
+ORD_000159,CUST_00212,Helen Garcia,38,AZ,2024-10-28 11:31:25.058680,Food,Frozen Foods,23.4,4,93.6,Standard,3,Search Engine,10,2024,Monday,4
+ORD_000051,CUST_00115,Christopher Lee,73,TX,2024-10-28 11:31:25.058680,Beauty,Makeup,10.26,3,30.78,Overnight,5,Search Engine,10,2024,Monday,4
+ORD_000063,CUST_00368,Robert Taylor,59,CA,2024-10-29 11:31:25.058680,Books,Biography,21.4,2,42.8,Express,4,Email,10,2024,Tuesday,4
+ORD_000584,CUST_00312,Nancy White,63,WI,2024-10-30 11:31:25.058680,Beauty,Hair Care,67.91,5,339.55,Overnight,4,Email,10,2024,Wednesday,4
+ORD_000244,CUST_00069,Emma Johnson,43,NY,2024-11-01 11:31:25.058680,Home & Garden,Garden Tools,46.59,3,139.77,Standard,4,Referral,11,2024,Friday,4
+ORD_000364,CUST_00232,Linda Gonzalez,62,VA,2024-11-01 11:31:25.058680,Beauty,Skincare,18.06,5,90.3,Overnight,5,Direct,11,2024,Friday,4
+ORD_000467,CUST_00392,Helen Garcia,64,CA,2024-11-02 11:31:25.058680,Electronics,Smart Watch,1477.38,3,4432.14,Express,4,Direct,11,2024,Saturday,4
+ORD_000036,CUST_00305,Mary Rodriguez,55,WI,2024-11-02 11:31:25.058680,Beauty,Makeup,63.6,1,63.6,Express,3,Email,11,2024,Saturday,4
+ORD_000590,CUST_00311,Anthony Jackson,34,PA,2024-11-02 11:31:25.058680,Clothing,Jacket,155.79,5,778.95,Standard,4,Direct,11,2024,Saturday,4
+ORD_000538,CUST_00209,Helen Garcia,19,WA,2024-11-03 11:31:25.058680,Books,Cookbook,59.39,4,237.56,Overnight,4,Email,11,2024,Sunday,4
+ORD_000759,CUST_00202,Mark Harris,52,OH,2024-11-04 11:31:25.058680,Home & Garden,Home Decor,332.55,4,1330.2,Free,5,Social Media,11,2024,Monday,4
+ORD_000561,CUST_00129,Susan Thomas,49,TN,2024-11-04 11:31:25.058680,Clothing,Shoes,179.42,3,538.26,Overnight,5,Referral,11,2024,Monday,4
+ORD_000088,CUST_00486,Donald Thompson,62,TN,2024-11-05 11:31:25.058680,Electronics,Laptop,985.5,4,3942.0,Express,3,Direct,11,2024,Tuesday,4
+ORD_000323,CUST_00230,James Lopez,23,VA,2024-11-06 11:31:25.058680,Sports,Basketball,53.53,1,53.53,Standard,5,Referral,11,2024,Wednesday,4
+ORD_000577,CUST_00336,Lisa Anderson,27,AZ,2024-11-07 11:31:25.058680,Beauty,Perfume,58.22,3,174.66,Standard,5,Referral,11,2024,Thursday,4
+ORD_000228,CUST_00368,Anthony Jackson,26,NJ,2024-11-09 11:31:25.058680,Books,Self-Help,15.56,4,62.24,Standard,4,Email,11,2024,Saturday,4
+ORD_000899,CUST_00050,Nancy White,60,GA,2024-11-10 11:31:25.058680,Home & Garden,Garden Tools,365.25,3,1095.75,Standard,2,Social Media,11,2024,Sunday,4
+ORD_000400,CUST_00023,Betty Martin,80,TX,2024-11-11 11:31:25.058680,Clothing,Shoes,143.88,3,431.64,Free,5,Referral,11,2024,Monday,4
+ORD_000994,CUST_00404,Matthew Anderson,78,IN,2024-11-12 11:31:25.058680,Clothing,Jacket,149.67,4,598.68,Free,4,Search Engine,11,2024,Tuesday,4
+ORD_000993,CUST_00088,Anthony Jackson,27,IN,2024-11-13 11:31:25.058680,Home & Garden,Garden Tools,88.4,3,265.2,Express,2,Direct,11,2024,Wednesday,4
+ORD_000448,CUST_00268,John Smith,54,MD,2024-11-13 11:31:25.058680,Books,Fiction Novel,43.4,2,86.8,Express,3,Referral,11,2024,Wednesday,4
+ORD_000932,CUST_00410,Nancy White,43,WA,2024-11-13 11:31:25.058680,Clothing,T-Shirt,47.82,3,143.46,Express,4,Referral,11,2024,Wednesday,4
+ORD_000383,CUST_00260,Betty Martin,23,MO,2024-11-14 11:31:25.058680,Beauty,Nail Polish,10.41,4,41.64,Free,4,Referral,11,2024,Thursday,4
+ORD_000855,CUST_00045,James Lopez,28,AZ,2024-11-14 11:31:25.058680,Beauty,Hair Care,52.61,4,210.44,Overnight,5,Direct,11,2024,Thursday,4
+ORD_000454,CUST_00397,Donald Thompson,30,MA,2024-11-15 11:31:25.058680,Home & Garden,Garden Tools,413.29,5,2066.45,Standard,4,Social Media,11,2024,Friday,4
+ORD_000294,CUST_00469,David Wilson,42,GA,2024-11-15 11:31:25.058680,Sports,Tennis Racket,41.24,5,206.2,Express,3,Search Engine,11,2024,Friday,4
+ORD_000808,CUST_00362,William Garcia,31,IL,2024-11-15 11:31:25.058680,Sports,Dumbbells,113.24,4,452.96,Express,5,Search Engine,11,2024,Friday,4
+ORD_000689,CUST_00492,Donald Thompson,45,MI,2024-11-16 11:31:25.058680,Sports,Yoga Mat,144.69,2,289.38,Express,4,Referral,11,2024,Saturday,4
+ORD_000350,CUST_00356,Donald Thompson,54,WA,2024-11-17 11:31:25.058680,Sports,Tennis Racket,63.22,5,316.1,Express,4,Direct,11,2024,Sunday,4
+ORD_000254,CUST_00098,Mary Rodriguez,62,OH,2024-11-17 11:31:25.058680,Books,Textbook,55.55,2,111.1,Free,5,Direct,11,2024,Sunday,4
+ORD_000487,CUST_00139,Anthony Jackson,36,FL,2024-11-17 11:31:25.058680,Sports,Yoga Mat,225.12,1,225.12,Standard,3,Email,11,2024,Sunday,4
+ORD_000145,CUST_00199,Jennifer Martinez,74,AZ,2024-11-18 11:31:25.058680,Home & Garden,Bedding,161.11,5,805.55,Express,4,Email,11,2024,Monday,4
+ORD_000204,CUST_00155,Christopher Lee,22,FL,2024-11-18 11:31:25.058680,Electronics,Laptop,614.34,5,3071.7,Free,1,Direct,11,2024,Monday,4
+ORD_000430,CUST_00025,Donald Thompson,49,WA,2024-11-18 11:31:25.058680,Books,Cookbook,38.24,2,76.48,Free,2,Search Engine,11,2024,Monday,4
+ORD_000381,CUST_00199,Barbara Wilson,66,TN,2024-11-19 11:31:25.058680,Food,Dairy Products,11.83,3,35.49,Express,4,Email,11,2024,Tuesday,4
+ORD_000083,CUST_00260,Robert Taylor,45,VA,2024-11-19 11:31:25.058680,Home & Garden,Furniture,67.89,4,271.56,Standard,5,Direct,11,2024,Tuesday,4
+ORD_000076,CUST_00173,Daniel Martinez,48,CA,2024-11-20 11:31:25.058680,Books,Textbook,55.41,3,166.23,Standard,3,Referral,11,2024,Wednesday,4
+ORD_000927,CUST_00242,Michael Brown,62,NC,2024-11-21 11:31:25.058680,Books,Textbook,53.07,1,53.07,Express,5,Referral,11,2024,Thursday,4
+ORD_000015,CUST_00079,Betty Martin,42,WA,2024-11-21 11:31:25.058680,Clothing,Hat,124.6,5,623.0,Standard,1,Referral,11,2024,Thursday,4
+ORD_000578,CUST_00130,William Garcia,57,NC,2024-11-22 11:31:25.058680,Food,Dairy Products,32.84,5,164.2,Overnight,5,Direct,11,2024,Friday,4
+ORD_000022,CUST_00085,James Lopez,63,MI,2024-11-22 11:31:25.058680,Sports,Basketball,29.63,2,59.26,Express,5,Direct,11,2024,Friday,4
+ORD_000962,CUST_00315,Mark Harris,50,NJ,2024-11-25 11:31:25.058680,Books,Cookbook,40.98,1,40.98,Standard,4,Direct,11,2024,Monday,4
+ORD_000366,CUST_00408,Helen Garcia,35,NJ,2024-11-28 11:31:25.058680,Books,Non-Fiction,18.21,2,36.42,Free,5,Search Engine,11,2024,Thursday,4
+ORD_000389,CUST_00395,James Lopez,34,MD,2024-11-28 11:31:25.058680,Electronics,Tablet,382.41,3,1147.23,Standard,5,Email,11,2024,Thursday,4
+ORD_000675,CUST_00127,Steven Rodriguez,25,AZ,2024-11-29 11:31:25.058680,Electronics,Tablet,1482.09,3,4446.27,Standard,1,Direct,11,2024,Friday,4
+ORD_000893,CUST_00010,Christopher Lee,46,NJ,2024-11-29 11:31:25.058680,Food,Organic Fruits,34.67,1,34.67,Free,5,Direct,11,2024,Friday,4
+ORD_000691,CUST_00353,Patricia Hernandez,38,TX,2024-11-29 11:31:25.058680,Sports,Yoga Mat,65.79,2,131.58,Express,4,Referral,11,2024,Friday,4
+ORD_000027,CUST_00098,Helen Garcia,44,MA,2024-11-30 11:31:25.058680,Electronics,Camera,1412.27,3,4236.81,Free,5,Email,11,2024,Saturday,4
+ORD_000977,CUST_00171,David Wilson,65,MD,2024-12-01 11:31:25.058680,Electronics,Camera,917.43,4,3669.72,Free,5,Referral,12,2024,Sunday,4
+ORD_000945,CUST_00046,Christopher Lee,25,NJ,2024-12-02 11:31:25.058680,Beauty,Nail Polish,60.31,2,120.62,Overnight,5,Email,12,2024,Monday,4
+ORD_000434,CUST_00483,Mary Rodriguez,24,NJ,2024-12-03 11:31:25.058680,Clothing,Shoes,43.72,2,87.44,Standard,3,Social Media,12,2024,Tuesday,4
+ORD_000640,CUST_00499,Jennifer Martinez,28,NC,2024-12-03 11:31:25.058680,Clothing,Hat,41.36,3,124.08,Standard,4,Referral,12,2024,Tuesday,4
+ORD_000911,CUST_00124,Michael Brown,73,TX,2024-12-04 11:31:25.058680,Beauty,Perfume,22.81,4,91.24,Overnight,3,Social Media,12,2024,Wednesday,4
+ORD_000756,CUST_00292,Robert Taylor,55,CA,2024-12-04 11:31:25.058680,Beauty,Perfume,66.53,3,199.59,Standard,5,Referral,12,2024,Wednesday,4
+ORD_000109,CUST_00470,Susan Thomas,48,VA,2024-12-05 11:31:25.058680,Clothing,Shoes,75.2,4,300.8,Standard,5,Direct,12,2024,Thursday,4
+ORD_000054,CUST_00177,Helen Garcia,42,MD,2024-12-05 11:31:25.058680,Food,Beverages,23.47,5,117.35,Standard,5,Social Media,12,2024,Thursday,4
+ORD_000177,CUST_00224,Jennifer Martinez,51,TX,2024-12-05 11:31:25.058680,Electronics,Laptop,1005.11,5,5025.55,Free,3,Direct,12,2024,Thursday,4
+ORD_000199,CUST_00140,Lisa Anderson,70,MA,2024-12-06 11:31:25.058680,Sports,Yoga Mat,260.36,1,260.36,Express,4,Search Engine,12,2024,Friday,4
+ORD_000806,CUST_00357,Daniel Martinez,26,FL,2024-12-08 11:31:25.058680,Sports,Yoga Mat,266.42,2,532.84,Standard,5,Referral,12,2024,Sunday,4
+ORD_000105,CUST_00384,Donald Thompson,62,MI,2024-12-08 11:31:25.058680,Sports,Dumbbells,21.42,1,21.42,Free,3,Direct,12,2024,Sunday,4
+ORD_000358,CUST_00135,Sarah Davis,31,MD,2024-12-08 11:31:25.058680,Food,Organic Fruits,20.7,1,20.7,Express,5,Search Engine,12,2024,Sunday,4
+ORD_000375,CUST_00005,Christopher Lee,58,IL,2024-12-09 11:31:25.058680,Beauty,Makeup,73.27,3,219.81,Express,5,Direct,12,2024,Monday,4
+ORD_000329,CUST_00431,Susan Thomas,70,WI,2024-12-09 11:31:25.058680,Books,Textbook,24.19,3,72.57,Free,4,Social Media,12,2024,Monday,4
+ORD_000788,CUST_00490,Matthew Anderson,80,OH,2024-12-10 11:31:25.058680,Home & Garden,Kitchen Appliance,127.95,1,127.95,Free,2,Referral,12,2024,Tuesday,4
+ORD_000621,CUST_00118,Emma Johnson,51,PA,2024-12-12 11:31:25.058680,Beauty,Perfume,70.54,2,141.08,Express,5,Email,12,2024,Thursday,4
+ORD_000195,CUST_00211,Patricia Hernandez,66,MA,2024-12-13 11:31:25.058680,Beauty,Makeup,62.04,5,310.2,Overnight,5,Social Media,12,2024,Friday,4
+ORD_000127,CUST_00051,Daniel Martinez,75,CA,2024-12-13 11:31:25.058680,Beauty,Skincare,69.28,2,138.56,Overnight,4,Email,12,2024,Friday,4
+ORD_000217,CUST_00368,Anthony Jackson,20,VA,2024-12-13 11:31:25.058680,Clothing,Hat,129.37,3,388.11,Free,3,Referral,12,2024,Friday,4
+ORD_000929,CUST_00329,Sarah Davis,43,OH,2024-12-13 11:31:25.058680,Clothing,Hat,154.68,2,309.36,Standard,4,Search Engine,12,2024,Friday,4
+ORD_000485,CUST_00025,Sarah Davis,53,NC,2024-12-13 11:31:25.058680,Electronics,Headphones,871.29,4,3485.16,Standard,4,Direct,12,2024,Friday,4
+ORD_000752,CUST_00238,Matthew Anderson,79,WA,2024-12-14 11:31:25.058680,Sports,Running Shoes,27.18,2,54.36,Overnight,4,Email,12,2024,Saturday,4
+ORD_000815,CUST_00264,Mary Rodriguez,44,OH,2024-12-14 11:31:25.058680,Electronics,Laptop,190.18,5,950.9,Overnight,4,Search Engine,12,2024,Saturday,4
+ORD_000459,CUST_00124,Barbara Wilson,55,MO,2024-12-15 11:31:25.058680,Books,Self-Help,24.72,2,49.44,Free,5,Search Engine,12,2024,Sunday,4
+ORD_000272,CUST_00004,William Garcia,37,MD,2024-12-16 11:31:25.058680,Books,Non-Fiction,21.43,3,64.29,Overnight,5,Referral,12,2024,Monday,4
+ORD_000504,CUST_00236,Michael Brown,46,NJ,2024-12-17 11:31:25.058680,Food,Dairy Products,36.15,1,36.15,Free,5,Email,12,2024,Tuesday,4
+ORD_000181,CUST_00387,Linda Gonzalez,73,NJ,2024-12-18 11:31:25.058680,Food,Dairy Products,22.47,5,112.35,Overnight,5,Social Media,12,2024,Wednesday,4
+ORD_000185,CUST_00489,Lisa Anderson,38,WI,2024-12-19 11:31:25.058680,Beauty,Skincare,22.1,5,110.5,Express,2,Direct,12,2024,Thursday,4
+ORD_000345,CUST_00015,Michael Brown,42,CA,2024-12-19 11:31:25.058680,Sports,Yoga Mat,235.46,5,1177.3,Free,3,Social Media,12,2024,Thursday,4
+ORD_000295,CUST_00105,Nancy White,52,OH,2024-12-19 11:31:25.058680,Beauty,Skincare,17.22,3,51.66,Standard,3,Email,12,2024,Thursday,4
+ORD_000606,CUST_00187,Christopher Lee,80,MD,2024-12-20 11:31:25.058680,Books,Textbook,31.31,2,62.62,Express,4,Social Media,12,2024,Friday,4
+ORD_000731,CUST_00255,Steven Rodriguez,51,MI,2024-12-21 11:31:25.058680,Clothing,Dress,87.86,3,263.58,Express,5,Social Media,12,2024,Saturday,4
+ORD_000183,CUST_00260,Christopher Lee,41,MI,2024-12-21 11:31:25.058680,Home & Garden,Home Decor,472.2,1,472.2,Standard,4,Email,12,2024,Saturday,4
+ORD_000224,CUST_00063,Nancy White,23,NJ,2024-12-21 11:31:25.058680,Food,Organic Fruits,49.37,2,98.74,Free,5,Search Engine,12,2024,Saturday,4
+ORD_000407,CUST_00420,Daniel Martinez,24,MA,2024-12-22 11:31:25.058680,Electronics,Headphones,230.76,5,1153.8,Express,5,Email,12,2024,Sunday,4
+ORD_000515,CUST_00141,Sarah Davis,44,WI,2024-12-22 11:31:25.058680,Home & Garden,Garden Tools,176.57,2,353.14,Express,5,Referral,12,2024,Sunday,4
+ORD_000786,CUST_00339,David Wilson,62,NJ,2024-12-23 11:31:25.058680,Electronics,Camera,900.58,3,2701.74,Free,3,Search Engine,12,2024,Monday,4
+ORD_000768,CUST_00274,Helen Garcia,54,NJ,2024-12-23 11:31:25.058680,Electronics,Headphones,649.65,5,3248.25,Free,3,Direct,12,2024,Monday,4
+ORD_000705,CUST_00092,Jennifer Martinez,38,PA,2024-12-24 11:31:25.058680,Sports,Yoga Mat,183.9,1,183.9,Overnight,5,Email,12,2024,Tuesday,4
+ORD_000507,CUST_00187,Donald Thompson,63,VA,2024-12-24 11:31:25.058680,Electronics,Laptop,1418.89,3,4256.67,Free,1,Direct,12,2024,Tuesday,4
+ORD_000631,CUST_00070,Helen Garcia,35,WI,2024-12-25 11:31:25.058680,Electronics,Camera,440.04,5,2200.2,Free,5,Direct,12,2024,Wednesday,4
+ORD_000762,CUST_00044,Mark Harris,57,PA,2024-12-25 11:31:25.058680,Beauty,Hair Care,33.32,5,166.6,Free,3,Direct,12,2024,Wednesday,4
+ORD_000117,CUST_00428,Donald Thompson,42,OH,2024-12-26 11:31:25.058680,Books,Non-Fiction,38.85,5,194.25,Express,4,Referral,12,2024,Thursday,4
+ORD_000474,CUST_00103,John Smith,73,PA,2024-12-27 11:31:25.058680,Books,Self-Help,16.84,2,33.68,Overnight,5,Email,12,2024,Friday,4
+ORD_000820,CUST_00144,Nancy White,66,NJ,2024-12-28 11:31:25.058680,Electronics,Headphones,1489.1,4,5956.4,Express,5,Social Media,12,2024,Saturday,4
+ORD_000795,CUST_00274,Patricia Hernandez,29,MO,2024-12-29 11:31:25.058680,Home & Garden,Furniture,228.39,3,685.17,Express,5,Email,12,2024,Sunday,4
+ORD_000006,CUST_00136,Linda Gonzalez,80,WA,2024-12-29 11:31:25.058680,Electronics,Camera,79.85,5,399.25,Standard,5,Email,12,2024,Sunday,4
+ORD_000256,CUST_00270,Susan Thomas,52,VA,2024-12-29 11:31:25.058680,Home & Garden,Kitchen Appliance,316.37,5,1581.85,Overnight,4,Search Engine,12,2024,Sunday,4
+ORD_000901,CUST_00011,John Smith,35,CA,2024-12-30 11:31:25.058680,Home & Garden,Furniture,479.34,4,1917.36,Free,5,Direct,12,2024,Monday,4
+ORD_000828,CUST_00383,Helen Garcia,29,VA,2025-01-02 11:31:25.058680,Electronics,Headphones,177.08,2,354.16,Free,5,Direct,1,2025,Thursday,1
+ORD_000555,CUST_00376,Linda Gonzalez,43,VA,2025-01-03 11:31:25.058680,Home & Garden,Kitchen Appliance,355.61,5,1778.05,Standard,3,Referral,1,2025,Friday,1
+ORD_000458,CUST_00361,Emma Johnson,58,FL,2025-01-03 11:31:25.058680,Home & Garden,Garden Tools,287.22,5,1436.1,Free,4,Email,1,2025,Friday,1
+ORD_000059,CUST_00403,Betty Martin,61,OH,2025-01-04 11:31:25.058680,Sports,Dumbbells,245.03,4,980.12,Free,3,Referral,1,2025,Saturday,1
+ORD_000299,CUST_00165,Donald Thompson,37,NC,2025-01-05 11:31:25.058680,Home & Garden,Home Decor,342.09,5,1710.45,Overnight,3,Search Engine,1,2025,Sunday,1
+ORD_000268,CUST_00253,Lisa Anderson,69,FL,2025-01-07 11:31:25.058680,Clothing,Shoes,157.26,3,471.78,Express,5,Search Engine,1,2025,Tuesday,1
+ORD_000124,CUST_00446,James Lopez,57,WA,2025-01-08 11:31:25.058680,Clothing,T-Shirt,94.21,3,282.63,Overnight,5,Email,1,2025,Wednesday,1
+ORD_000472,CUST_00151,Christopher Lee,48,OH,2025-01-09 11:31:25.058680,Food,Organic Fruits,34.31,1,34.31,Standard,5,Referral,1,2025,Thursday,1
+ORD_000817,CUST_00193,Robert Taylor,21,AZ,2025-01-10 11:31:25.058680,Clothing,T-Shirt,138.01,5,690.05,Free,5,Social Media,1,2025,Friday,1
+ORD_000983,CUST_00492,Linda Gonzalez,36,TX,2025-01-11 11:31:25.058680,Food,Beverages,30.73,2,61.46,Express,4,Direct,1,2025,Saturday,1
+ORD_000608,CUST_00075,Mary Rodriguez,44,TN,2025-01-12 11:31:25.058680,Beauty,Makeup,57.95,1,57.95,Express,3,Social Media,1,2025,Sunday,1
+ORD_000980,CUST_00284,Jennifer Martinez,57,VA,2025-01-12 11:31:25.058680,Home & Garden,Home Decor,327.18,1,327.18,Free,5,Direct,1,2025,Sunday,1
+ORD_000293,CUST_00193,Nancy White,37,IL,2025-01-12 11:31:25.058680,Food,Dairy Products,33.5,2,67.0,Express,3,Direct,1,2025,Sunday,1
+ORD_000848,CUST_00500,Mary Rodriguez,69,MD,2025-01-13 11:31:25.058680,Home & Garden,Garden Tools,199.58,3,598.74,Express,2,Direct,1,2025,Monday,1
+ORD_000248,CUST_00020,Mark Harris,27,WI,2025-01-13 11:31:25.058680,Beauty,Perfume,41.39,5,206.95,Free,4,Referral,1,2025,Monday,1
+ORD_000462,CUST_00011,Susan Thomas,56,CA,2025-01-13 11:31:25.058680,Food,Organic Fruits,45.25,2,90.5,Express,5,Social Media,1,2025,Monday,1
+ORD_000541,CUST_00203,Mark Harris,26,WA,2025-01-13 11:31:25.058680,Beauty,Skincare,64.62,2,129.24,Express,2,Referral,1,2025,Monday,1
+ORD_000906,CUST_00035,Barbara Wilson,40,TX,2025-01-14 11:31:25.058680,Food,Dairy Products,34.71,4,138.84,Express,5,Search Engine,1,2025,Tuesday,1
+ORD_000622,CUST_00018,Daniel Martinez,53,MA,2025-01-15 11:31:25.058680,Home & Garden,Garden Tools,391.19,4,1564.76,Overnight,5,Social Media,1,2025,Wednesday,1
+ORD_000477,CUST_00325,Nancy White,20,MO,2025-01-16 11:31:25.058680,Books,Biography,18.77,4,75.08,Standard,5,Social Media,1,2025,Thursday,1
+ORD_000275,CUST_00315,Linda Gonzalez,65,WI,2025-01-17 11:31:25.058680,Clothing,Jeans,111.26,2,222.52,Free,5,Search Engine,1,2025,Friday,1
+ORD_000931,CUST_00406,Lisa Anderson,29,MD,2025-01-17 11:31:25.058680,Home & Garden,Home Decor,393.81,2,787.62,Overnight,5,Search Engine,1,2025,Friday,1
+ORD_000330,CUST_00154,Daniel Martinez,79,WA,2025-01-18 11:31:25.058680,Sports,Yoga Mat,200.86,3,602.58,Express,4,Search Engine,1,2025,Saturday,1
+ORD_000849,CUST_00174,Michael Brown,61,MO,2025-01-18 11:31:25.058680,Electronics,Camera,87.43,1,87.43,Express,3,Email,1,2025,Saturday,1
+ORD_000415,CUST_00196,John Smith,40,MD,2025-01-19 11:31:25.058680,Beauty,Perfume,61.1,5,305.5,Free,4,Referral,1,2025,Sunday,1
+ORD_000827,CUST_00123,Robert Taylor,63,MA,2025-01-19 11:31:25.058680,Electronics,Smartphone,431.51,3,1294.53,Express,4,Referral,1,2025,Sunday,1
+ORD_000870,CUST_00060,Nancy White,62,VA,2025-01-19 11:31:25.058680,Clothing,T-Shirt,83.04,3,249.12,Overnight,4,Social Media,1,2025,Sunday,1
+ORD_000726,CUST_00409,Anthony Jackson,75,MO,2025-01-21 11:31:25.058680,Beauty,Makeup,43.8,2,87.6,Free,5,Search Engine,1,2025,Tuesday,1
+ORD_000498,CUST_00015,Matthew Anderson,74,AZ,2025-01-22 11:31:25.058680,Beauty,Makeup,33.99,4,135.96,Standard,2,Direct,1,2025,Wednesday,1
+ORD_000765,CUST_00188,Susan Thomas,55,TN,2025-01-22 11:31:25.058680,Electronics,Smart Watch,1214.39,3,3643.17,Standard,4,Email,1,2025,Wednesday,1
+ORD_000557,CUST_00290,James Lopez,32,TN,2025-01-23 11:31:25.058680,Sports,Yoga Mat,82.67,3,248.01,Standard,4,Social Media,1,2025,Thursday,1
+ORD_000868,CUST_00071,Barbara Wilson,76,PA,2025-01-24 11:31:25.058680,Home & Garden,Garden Tools,87.09,4,348.36,Overnight,5,Email,1,2025,Friday,1
+ORD_000455,CUST_00468,Betty Martin,70,NY,2025-01-24 11:31:25.058680,Books,Cookbook,22.97,5,114.85,Overnight,4,Referral,1,2025,Friday,1
+ORD_000950,CUST_00227,Jennifer Martinez,25,IL,2025-01-24 11:31:25.058680,Beauty,Nail Polish,33.59,4,134.36,Free,5,Email,1,2025,Friday,1
+ORD_000888,CUST_00244,Matthew Anderson,27,MA,2025-01-24 11:31:25.058680,Sports,Tennis Racket,240.33,5,1201.65,Overnight,4,Email,1,2025,Friday,1
+ORD_000652,CUST_00448,Matthew Anderson,20,MD,2025-01-25 11:31:25.058680,Clothing,T-Shirt,24.61,2,49.22,Standard,4,Direct,1,2025,Saturday,1
+ORD_000807,CUST_00193,Helen Garcia,18,PA,2025-01-26 11:31:25.058680,Clothing,T-Shirt,113.6,1,113.6,Standard,4,Email,1,2025,Sunday,1
+ORD_000987,CUST_00117,Patricia Hernandez,68,VA,2025-01-26 11:31:25.058680,Sports,Yoga Mat,96.46,3,289.38,Overnight,4,Email,1,2025,Sunday,1
+ORD_000746,CUST_00404,Barbara Wilson,48,FL,2025-01-27 11:31:25.058680,Home & Garden,Home Decor,137.83,1,137.83,Standard,4,Search Engine,1,2025,Monday,1
+ORD_000978,CUST_00375,William Garcia,50,MD,2025-01-27 11:31:25.058680,Home & Garden,Furniture,499.22,4,1996.88,Free,5,Referral,1,2025,Monday,1
+ORD_000895,CUST_00221,Anthony Jackson,60,MO,2025-01-27 11:31:25.058680,Home & Garden,Home Decor,56.66,1,56.66,Free,4,Referral,1,2025,Monday,1
+ORD_000822,CUST_00045,James Lopez,71,MA,2025-01-28 11:31:25.058680,Food,Dairy Products,28.44,2,56.88,Free,5,Search Engine,1,2025,Tuesday,1
+ORD_000698,CUST_00034,Barbara Wilson,74,GA,2025-01-29 11:31:25.058680,Books,Self-Help,26.85,3,80.55,Free,5,Direct,1,2025,Wednesday,1
+ORD_000363,CUST_00390,Robert Taylor,58,AZ,2025-01-29 11:31:25.058680,Beauty,Hair Care,49.36,2,98.72,Overnight,5,Direct,1,2025,Wednesday,1
+ORD_000399,CUST_00106,Betty Martin,63,NC,2025-01-31 11:31:25.058680,Clothing,Jacket,187.44,1,187.44,Express,4,Email,1,2025,Friday,1
+ORD_000326,CUST_00072,Christopher Lee,28,AZ,2025-02-01 11:31:25.058680,Home & Garden,Garden Tools,66.29,2,132.58,Standard,4,Search Engine,2,2025,Saturday,1
+ORD_000106,CUST_00483,Daniel Martinez,56,NY,2025-02-02 11:31:25.058680,Sports,Basketball,173.65,4,694.6,Standard,5,Direct,2,2025,Sunday,1
+ORD_000882,CUST_00370,Mark Harris,36,MA,2025-02-02 11:31:25.058680,Electronics,Tablet,192.22,1,192.22,Free,4,Referral,2,2025,Sunday,1
+ORD_000936,CUST_00396,Betty Martin,63,OH,2025-02-03 11:31:25.058680,Books,Cookbook,50.89,1,50.89,Express,3,Social Media,2,2025,Monday,1
+ORD_000775,CUST_00305,Sarah Davis,33,MA,2025-02-04 11:31:25.058680,Food,Snacks,6.95,4,27.8,Free,5,Social Media,2,2025,Tuesday,1
+ORD_000122,CUST_00198,Daniel Martinez,50,MD,2025-02-04 11:31:25.058680,Food,Snacks,46.17,1,46.17,Express,4,Search Engine,2,2025,Tuesday,1
+ORD_000963,CUST_00347,Daniel Martinez,36,MA,2025-02-04 11:31:25.058680,Beauty,Makeup,65.18,5,325.9,Standard,2,Direct,2,2025,Tuesday,1
+ORD_000904,CUST_00187,Betty Martin,36,NC,2025-02-05 11:31:25.058680,Books,Non-Fiction,43.07,1,43.07,Express,3,Email,2,2025,Wednesday,1
+ORD_000803,CUST_00419,Anthony Jackson,22,OH,2025-02-06 11:31:25.058680,Electronics,Smartphone,150.66,5,753.3,Express,4,Direct,2,2025,Thursday,1
+ORD_000241,CUST_00264,Daniel Martinez,78,WA,2025-02-06 11:31:25.058680,Books,Textbook,41.47,1,41.47,Standard,5,Referral,2,2025,Thursday,1
+ORD_000235,CUST_00214,Matthew Anderson,59,MI,2025-02-06 11:31:25.058680,Beauty,Skincare,24.1,5,120.5,Overnight,5,Direct,2,2025,Thursday,1
+ORD_000413,CUST_00316,John Smith,21,TX,2025-02-07 11:31:25.058680,Beauty,Perfume,46.69,4,186.76,Free,5,Search Engine,2,2025,Friday,1
+ORD_000597,CUST_00094,Mary Rodriguez,65,GA,2025-02-07 11:31:25.058680,Beauty,Makeup,32.9,2,65.8,Express,5,Search Engine,2,2025,Friday,1
+ORD_000634,CUST_00112,John Smith,62,NY,2025-02-07 11:31:25.058680,Books,Textbook,29.62,3,88.86,Free,4,Search Engine,2,2025,Friday,1
+ORD_000512,CUST_00338,Emma Johnson,53,AZ,2025-02-07 11:31:25.058680,Sports,Yoga Mat,278.83,1,278.83,Standard,5,Referral,2,2025,Friday,1
+ORD_000887,CUST_00063,Nancy White,66,WA,2025-02-08 11:31:25.058680,Food,Frozen Foods,45.14,3,135.42,Overnight,5,Search Engine,2,2025,Saturday,1
+ORD_000174,CUST_00067,Nancy White,22,WA,2025-02-09 11:31:25.058680,Sports,Yoga Mat,197.83,5,989.15,Overnight,1,Email,2,2025,Sunday,1
+ORD_000673,CUST_00205,Mary Rodriguez,66,IL,2025-02-10 11:31:25.058680,Electronics,Headphones,1126.92,4,4507.68,Express,4,Direct,2,2025,Monday,1
+ORD_000274,CUST_00158,Robert Taylor,58,MI,2025-02-11 11:31:25.058680,Books,Cookbook,15.68,3,47.04,Standard,5,Search Engine,2,2025,Tuesday,1
+ORD_000444,CUST_00463,Christopher Lee,25,MA,2025-02-11 11:31:25.058680,Beauty,Skincare,55.0,5,275.0,Express,3,Social Media,2,2025,Tuesday,1
+ORD_000944,CUST_00298,Matthew Anderson,74,MA,2025-02-12 11:31:25.058680,Home & Garden,Kitchen Appliance,29.43,4,117.72,Overnight,3,Social Media,2,2025,Wednesday,1
+ORD_000591,CUST_00260,David Wilson,78,FL,2025-02-12 11:31:25.058680,Sports,Running Shoes,289.64,3,868.92,Overnight,4,Referral,2,2025,Wednesday,1
+ORD_000892,CUST_00151,Linda Gonzalez,69,MO,2025-02-13 11:31:25.058680,Books,Biography,33.07,3,99.21,Overnight,5,Referral,2,2025,Thursday,1
+ORD_000659,CUST_00406,Susan Thomas,52,WI,2025-02-13 11:31:25.058680,Sports,Tennis Racket,167.39,3,502.17,Express,5,Direct,2,2025,Thursday,1
+ORD_000877,CUST_00400,Helen Garcia,24,MD,2025-02-14 11:31:25.058680,Sports,Yoga Mat,23.39,5,116.95,Standard,3,Email,2,2025,Friday,1
+ORD_000163,CUST_00160,Lisa Anderson,60,TN,2025-02-16 11:31:25.058680,Electronics,Smart Watch,1434.55,2,2869.1,Express,5,Social Media,2,2025,Sunday,1
+ORD_000586,CUST_00147,Steven Rodriguez,57,PA,2025-02-19 11:31:25.058680,Electronics,Smart Watch,944.54,5,4722.7,Express,5,Email,2,2025,Wednesday,1
+ORD_000338,CUST_00006,John Smith,46,VA,2025-02-19 11:31:25.058680,Home & Garden,Kitchen Appliance,219.94,5,1099.7,Express,5,Direct,2,2025,Wednesday,1
+ORD_000153,CUST_00244,David Wilson,46,IN,2025-02-22 11:31:25.058680,Food,Beverages,37.67,5,188.35,Standard,5,Social Media,2,2025,Saturday,1
+ORD_000874,CUST_00101,Lisa Anderson,48,FL,2025-02-22 11:31:25.058680,Electronics,Camera,77.83,5,389.15,Standard,4,Search Engine,2,2025,Saturday,1
+ORD_000112,CUST_00060,Betty Martin,44,NY,2025-02-23 11:31:25.058680,Food,Frozen Foods,9.22,1,9.22,Free,4,Social Media,2,2025,Sunday,1
+ORD_000534,CUST_00460,William Garcia,28,MO,2025-02-23 11:31:25.058680,Clothing,Dress,59.17,1,59.17,Standard,3,Referral,2,2025,Sunday,1
+ORD_000238,CUST_00500,David Wilson,38,GA,2025-02-24 11:31:25.058680,Clothing,Dress,112.62,5,563.1,Standard,5,Direct,2,2025,Monday,1
+ORD_000831,CUST_00451,Betty Martin,25,WA,2025-02-24 11:31:25.058680,Beauty,Skincare,51.24,3,153.72,Standard,4,Search Engine,2,2025,Monday,1
+ORD_000205,CUST_00306,Steven Rodriguez,63,IL,2025-02-24 11:31:25.058680,Electronics,Camera,1362.8,5,6814.0,Express,2,Search Engine,2,2025,Monday,1
+ORD_000023,CUST_00344,Jennifer Martinez,33,GA,2025-02-26 11:31:25.058680,Home & Garden,Home Decor,147.92,4,591.68,Standard,5,Email,2,2025,Wednesday,1
+ORD_000656,CUST_00428,Lisa Anderson,64,GA,2025-02-28 11:31:25.058680,Electronics,Laptop,166.17,1,166.17,Standard,5,Referral,2,2025,Friday,1
+ORD_000447,CUST_00204,Jennifer Martinez,68,WI,2025-03-01 11:31:25.058680,Home & Garden,Garden Tools,419.35,4,1677.4,Standard,4,Referral,3,2025,Saturday,1
+ORD_000838,CUST_00255,Michael Brown,44,MO,2025-03-02 11:31:25.058680,Food,Snacks,40.55,1,40.55,Overnight,4,Social Media,3,2025,Sunday,1
+ORD_000700,CUST_00275,Anthony Jackson,47,NY,2025-03-02 11:31:25.058680,Beauty,Skincare,52.43,1,52.43,Free,5,Social Media,3,2025,Sunday,1
+ORD_000084,CUST_00363,Sarah Davis,47,AZ,2025-03-03 11:31:25.058680,Books,Non-Fiction,26.04,3,78.12,Free,3,Referral,3,2025,Monday,1
+ORD_000519,CUST_00450,William Garcia,42,IL,2025-03-04 11:31:25.058680,Books,Fiction Novel,26.99,1,26.99,Standard,5,Email,3,2025,Tuesday,1
+ORD_000187,CUST_00127,Christopher Lee,41,VA,2025-03-05 11:31:25.058680,Books,Biography,14.72,5,73.6,Express,5,Search Engine,3,2025,Wednesday,1
+ORD_000292,CUST_00254,Steven Rodriguez,44,IL,2025-03-06 11:31:25.058680,Home & Garden,Home Decor,258.99,3,776.97,Free,4,Search Engine,3,2025,Thursday,1
+ORD_000918,CUST_00478,Patricia Hernandez,74,TX,2025-03-06 11:31:25.058680,Sports,Basketball,247.3,3,741.9,Free,5,Social Media,3,2025,Thursday,1
+ORD_000423,CUST_00361,Nancy White,41,WA,2025-03-07 11:31:25.058680,Clothing,T-Shirt,42.5,3,127.5,Standard,4,Referral,3,2025,Friday,1
+ORD_000851,CUST_00312,Sarah Davis,30,CA,2025-03-08 11:31:25.058680,Clothing,Shoes,193.68,2,387.36,Overnight,4,Email,3,2025,Saturday,1
+ORD_000835,CUST_00177,Robert Taylor,63,MO,2025-03-08 11:31:25.058680,Books,Self-Help,15.82,1,15.82,Free,5,Referral,3,2025,Saturday,1
+ORD_000347,CUST_00235,William Garcia,57,WA,2025-03-09 11:31:25.058680,Home & Garden,Home Decor,266.11,3,798.33,Free,3,Referral,3,2025,Sunday,1
+ORD_000473,CUST_00062,Nancy White,21,IL,2025-03-11 11:31:25.058680,Beauty,Hair Care,22.86,3,68.58,Free,1,Social Media,3,2025,Tuesday,1
+ORD_000478,CUST_00375,Matthew Anderson,61,CA,2025-03-12 11:31:25.058680,Electronics,Tablet,657.22,2,1314.44,Standard,4,Social Media,3,2025,Wednesday,1
+ORD_000262,CUST_00123,Steven Rodriguez,21,FL,2025-03-12 11:31:25.058680,Electronics,Camera,1456.38,2,2912.76,Express,5,Direct,3,2025,Wednesday,1
+ORD_000779,CUST_00350,Daniel Martinez,57,NC,2025-03-13 11:31:25.058680,Electronics,Smartphone,935.92,3,2807.76,Free,4,Search Engine,3,2025,Thursday,1
+ORD_000777,CUST_00205,Anthony Jackson,61,WA,2025-03-14 11:31:25.058680,Home & Garden,Home Decor,414.11,2,828.22,Free,5,Direct,3,2025,Friday,1
+ORD_000360,CUST_00413,Lisa Anderson,38,MI,2025-03-14 11:31:25.058680,Sports,Dumbbells,54.8,3,164.4,Express,5,Search Engine,3,2025,Friday,1
+ORD_000021,CUST_00044,Steven Rodriguez,60,TN,2025-03-14 11:31:25.058680,Books,Fiction Novel,16.1,2,32.2,Express,4,Referral,3,2025,Friday,1
+ORD_000609,CUST_00458,Mary Rodriguez,37,NC,2025-03-15 11:31:25.058680,Beauty,Nail Polish,13.93,3,41.79,Free,5,Referral,3,2025,Saturday,1
+ORD_000970,CUST_00447,Nancy White,43,FL,2025-03-16 11:31:25.058680,Electronics,Headphones,772.47,1,772.47,Standard,2,Email,3,2025,Sunday,1
+ORD_000404,CUST_00239,James Lopez,46,MI,2025-03-17 11:31:25.058680,Books,Fiction Novel,56.72,3,170.16,Express,5,Direct,3,2025,Monday,1
+ORD_000276,CUST_00213,Mary Rodriguez,61,WI,2025-03-19 11:31:25.058680,Sports,Tennis Racket,165.65,2,331.3,Express,5,Email,3,2025,Wednesday,1
+ORD_000814,CUST_00023,Sarah Davis,68,CA,2025-03-19 11:31:25.058680,Beauty,Skincare,22.47,2,44.94,Express,4,Direct,3,2025,Wednesday,1
+ORD_000680,CUST_00012,Nancy White,52,IN,2025-03-19 11:31:25.058680,Clothing,Hat,66.21,2,132.42,Express,4,Search Engine,3,2025,Wednesday,1
+ORD_001000,CUST_00452,David Wilson,64,IL,2025-03-19 11:31:25.058680,Electronics,Smartphone,132.73,3,398.19,Free,4,Referral,3,2025,Wednesday,1
+ORD_000072,CUST_00386,Steven Rodriguez,49,GA,2025-03-20 11:31:25.058680,Food,Frozen Foods,27.38,5,136.9,Express,4,Search Engine,3,2025,Thursday,1
+ORD_000798,CUST_00123,John Smith,52,MA,2025-03-22 11:31:25.058680,Books,Fiction Novel,46.22,3,138.66,Free,4,Email,3,2025,Saturday,1
+ORD_000793,CUST_00433,Donald Thompson,42,TN,2025-03-22 11:31:25.058680,Food,Organic Fruits,49.45,2,98.9,Standard,3,Email,3,2025,Saturday,1
+ORD_000420,CUST_00073,Linda Gonzalez,49,NY,2025-03-24 11:31:25.058680,Clothing,Jacket,122.41,3,367.23,Express,5,Email,3,2025,Monday,1
+ORD_000830,CUST_00219,James Lopez,68,TX,2025-03-24 11:31:25.058680,Home & Garden,Bedding,213.57,5,1067.85,Express,4,Referral,3,2025,Monday,1
+ORD_000866,CUST_00392,Helen Garcia,70,MI,2025-03-25 11:31:25.058680,Sports,Yoga Mat,105.75,3,317.25,Overnight,5,Search Engine,3,2025,Tuesday,1
+ORD_000207,CUST_00500,Mary Rodriguez,42,TN,2025-03-26 11:31:25.058680,Electronics,Smart Watch,1428.38,5,7141.9,Standard,4,Email,3,2025,Wednesday,1
+ORD_000046,CUST_00039,William Garcia,55,MO,2025-03-27 11:31:25.058680,Beauty,Makeup,16.61,1,16.61,Overnight,5,Social Media,3,2025,Thursday,1
+ORD_000397,CUST_00498,Michael Brown,18,AZ,2025-03-28 11:31:25.058680,Food,Snacks,27.76,2,55.52,Express,5,Email,3,2025,Friday,1
+ORD_000928,CUST_00034,Lisa Anderson,62,CA,2025-03-29 11:31:25.058680,Books,Self-Help,55.95,3,167.85,Free,4,Email,3,2025,Saturday,1
+ORD_000957,CUST_00409,Sarah Davis,23,WA,2025-03-29 11:31:25.058680,Beauty,Skincare,79.74,5,398.7,Free,4,Search Engine,3,2025,Saturday,1
+ORD_000066,CUST_00418,Anthony Jackson,65,TN,2025-03-30 11:31:25.058680,Sports,Tennis Racket,136.88,4,547.52,Express,3,Direct,3,2025,Sunday,1
+ORD_000058,CUST_00316,Matthew Anderson,36,OH,2025-03-30 11:31:25.058680,Home & Garden,Home Decor,325.87,1,325.87,Overnight,5,Direct,3,2025,Sunday,1
+ORD_000619,CUST_00053,Helen Garcia,67,WA,2025-03-30 11:31:25.058680,Electronics,Headphones,1303.32,1,1303.32,Standard,4,Referral,3,2025,Sunday,1
+ORD_000841,CUST_00249,Sarah Davis,37,MD,2025-03-30 11:31:25.058680,Beauty,Nail Polish,32.92,4,131.68,Free,5,Social Media,3,2025,Sunday,1
+ORD_000203,CUST_00010,Robert Taylor,25,MI,2025-03-30 11:31:25.058680,Clothing,Jeans,74.21,5,371.05,Free,5,Social Media,3,2025,Sunday,1
+ORD_000030,CUST_00448,Donald Thompson,59,MO,2025-04-01 11:31:25.058680,Electronics,Headphones,115.58,1,115.58,Standard,4,Email,4,2025,Tuesday,2
+ORD_000707,CUST_00314,Patricia Hernandez,67,PA,2025-04-01 11:31:25.058680,Clothing,Jacket,64.9,4,259.6,Standard,2,Search Engine,4,2025,Tuesday,2
+ORD_000120,CUST_00276,Donald Thompson,47,NJ,2025-04-03 11:31:25.058680,Home & Garden,Garden Tools,331.6,5,1658.0,Free,3,Social Media,4,2025,Thursday,2
+ORD_000523,CUST_00199,Linda Gonzalez,65,NC,2025-04-03 11:31:25.058680,Food,Beverages,44.87,1,44.87,Standard,5,Social Media,4,2025,Thursday,2
+ORD_000090,CUST_00340,Donald Thompson,45,MO,2025-04-04 11:31:25.058680,Home & Garden,Home Decor,469.95,5,2349.75,Overnight,3,Search Engine,4,2025,Friday,2
+ORD_000435,CUST_00499,Donald Thompson,60,MI,2025-04-05 11:31:25.058680,Books,Cookbook,53.09,5,265.45,Overnight,5,Search Engine,4,2025,Saturday,2
+ORD_000647,CUST_00375,Daniel Martinez,51,IL,2025-04-05 11:31:25.058680,Home & Garden,Bedding,294.58,2,589.16,Standard,5,Direct,4,2025,Saturday,2
+ORD_000057,CUST_00168,Robert Taylor,44,WA,2025-04-05 11:31:25.058680,Beauty,Perfume,74.94,2,149.88,Express,5,Social Media,4,2025,Saturday,2
+ORD_000198,CUST_00329,Betty Martin,36,TX,2025-04-05 11:31:25.058680,Food,Beverages,20.34,1,20.34,Standard,5,Social Media,4,2025,Saturday,2
+ORD_000291,CUST_00212,Sarah Davis,58,AZ,2025-04-08 11:31:25.058680,Home & Garden,Furniture,243.09,5,1215.45,Express,5,Referral,4,2025,Tuesday,2
+ORD_000579,CUST_00387,David Wilson,41,MO,2025-04-08 11:31:25.058680,Books,Self-Help,17.93,4,71.72,Express,5,Referral,4,2025,Tuesday,2
+ORD_000644,CUST_00065,Steven Rodriguez,64,OH,2025-04-09 11:31:25.058680,Clothing,Dress,31.26,3,93.78,Free,4,Email,4,2025,Wednesday,2
+ORD_000465,CUST_00262,Daniel Martinez,37,FL,2025-04-12 11:31:25.058680,Food,Beverages,33.51,5,167.55,Overnight,4,Direct,4,2025,Saturday,2
+ORD_000013,CUST_00136,Betty Martin,65,MD,2025-04-12 11:31:25.058680,Clothing,Hat,99.37,5,496.85,Overnight,5,Direct,4,2025,Saturday,2
+ORD_000628,CUST_00281,Matthew Anderson,33,PA,2025-04-12 11:31:25.058680,Clothing,Jacket,141.83,4,567.32,Free,4,Direct,4,2025,Saturday,2
+ORD_000518,CUST_00364,Mary Rodriguez,61,MO,2025-04-13 11:31:25.058680,Food,Beverages,8.46,4,33.84,Free,5,Search Engine,4,2025,Sunday,2
+ORD_000353,CUST_00070,Steven Rodriguez,44,TN,2025-04-13 11:31:25.058680,Food,Frozen Foods,7.85,5,39.25,Free,5,Direct,4,2025,Sunday,2
+ORD_000261,CUST_00104,Helen Garcia,24,WI,2025-04-13 11:31:25.058680,Sports,Dumbbells,186.36,3,559.08,Express,4,Referral,4,2025,Sunday,2
+ORD_000449,CUST_00389,Anthony Jackson,73,MO,2025-04-14 11:31:25.058680,Electronics,Smartphone,475.06,1,475.06,Overnight,5,Search Engine,4,2025,Monday,2
+ORD_000337,CUST_00086,Robert Taylor,79,AZ,2025-04-14 11:31:25.058680,Sports,Running Shoes,42.47,4,169.88,Overnight,4,Email,4,2025,Monday,2
+ORD_000862,CUST_00382,James Lopez,58,TN,2025-04-17 11:31:25.058680,Sports,Tennis Racket,104.92,4,419.68,Overnight,3,Email,4,2025,Thursday,2
+ORD_000367,CUST_00173,Lisa Anderson,75,NY,2025-04-17 11:31:25.058680,Sports,Yoga Mat,206.26,4,825.04,Overnight,4,Email,4,2025,Thursday,2
+ORD_000935,CUST_00046,Barbara Wilson,63,IN,2025-04-18 11:31:25.058680,Home & Garden,Kitchen Appliance,87.57,1,87.57,Standard,5,Direct,4,2025,Friday,2
+ORD_000545,CUST_00100,William Garcia,59,MO,2025-04-18 11:31:25.058680,Clothing,Hat,198.37,1,198.37,Free,3,Email,4,2025,Friday,2
+ORD_000858,CUST_00090,Mary Rodriguez,29,WA,2025-04-19 11:31:25.058680,Books,Cookbook,12.91,2,25.82,Express,5,Search Engine,4,2025,Saturday,2
+ORD_000952,CUST_00299,Donald Thompson,76,TX,2025-04-22 11:31:25.058680,Electronics,Smart Watch,1153.44,2,2306.88,Free,1,Social Media,4,2025,Tuesday,2
+ORD_000902,CUST_00302,Patricia Hernandez,54,FL,2025-04-22 11:31:25.058680,Home & Garden,Home Decor,192.79,4,771.16,Overnight,4,Direct,4,2025,Tuesday,2
+ORD_000325,CUST_00372,Patricia Hernandez,61,WA,2025-04-23 11:31:25.058680,Sports,Yoga Mat,240.97,5,1204.85,Express,4,Social Media,4,2025,Wednesday,2
+ORD_000436,CUST_00122,Steven Rodriguez,27,NY,2025-04-23 11:31:25.058680,Electronics,Headphones,591.3,5,2956.5,Free,4,Search Engine,4,2025,Wednesday,2
+ORD_000443,CUST_00215,Nancy White,37,TX,2025-04-24 11:31:25.058680,Sports,Tennis Racket,243.98,2,487.96,Free,3,Direct,4,2025,Thursday,2
+ORD_000715,CUST_00345,Mark Harris,79,MA,2025-04-24 11:31:25.058680,Sports,Basketball,198.95,5,994.75,Express,5,Referral,4,2025,Thursday,2
+ORD_000824,CUST_00457,Steven Rodriguez,80,NY,2025-04-25 11:31:25.058680,Sports,Yoga Mat,55.76,1,55.76,Free,5,Email,4,2025,Friday,2
+ORD_000740,CUST_00073,Jennifer Martinez,22,MI,2025-04-25 11:31:25.058680,Beauty,Perfume,65.44,2,130.88,Express,4,Referral,4,2025,Friday,2
+ORD_000265,CUST_00465,Anthony Jackson,76,PA,2025-04-25 11:31:25.058680,Electronics,Camera,131.74,2,263.48,Standard,5,Direct,4,2025,Friday,2
+ORD_000792,CUST_00078,William Garcia,48,AZ,2025-04-26 11:31:25.058680,Home & Garden,Home Decor,307.38,1,307.38,Free,4,Direct,4,2025,Saturday,2
+ORD_000331,CUST_00150,Emma Johnson,42,NC,2025-04-27 11:31:25.058680,Beauty,Hair Care,33.64,2,67.28,Overnight,5,Direct,4,2025,Sunday,2
+ORD_000671,CUST_00498,Sarah Davis,32,AZ,2025-04-27 11:31:25.058680,Food,Dairy Products,16.6,5,83.0,Standard,4,Search Engine,4,2025,Sunday,2
+ORD_000026,CUST_00277,Susan Thomas,68,TN,2025-04-28 11:31:25.058680,Beauty,Nail Polish,77.81,4,311.24,Express,5,Direct,4,2025,Monday,2
+ORD_000108,CUST_00487,James Lopez,48,IN,2025-04-28 11:31:25.058680,Food,Beverages,37.05,1,37.05,Express,3,Direct,4,2025,Monday,2
+ORD_000755,CUST_00273,Steven Rodriguez,31,NJ,2025-04-29 11:31:25.058680,Books,Self-Help,40.4,4,161.6,Express,5,Search Engine,4,2025,Tuesday,2
+ORD_000346,CUST_00106,Susan Thomas,41,NJ,2025-04-29 11:31:25.058680,Food,Organic Fruits,19.57,1,19.57,Express,4,Social Media,4,2025,Tuesday,2
+ORD_000431,CUST_00280,Susan Thomas,46,TX,2025-04-29 11:31:25.058680,Electronics,Headphones,1174.52,2,2349.04,Express,4,Email,4,2025,Tuesday,2
+ORD_000576,CUST_00364,Lisa Anderson,51,CA,2025-04-29 11:31:25.058680,Food,Organic Fruits,36.88,5,184.4,Standard,5,Direct,4,2025,Tuesday,2
+ORD_000252,CUST_00496,James Lopez,55,TN,2025-04-29 11:31:25.058680,Food,Dairy Products,18.93,2,37.86,Standard,5,Social Media,4,2025,Tuesday,2
+ORD_000553,CUST_00324,Barbara Wilson,76,NY,2025-04-30 11:31:25.058680,Food,Dairy Products,49.77,4,199.08,Express,3,Referral,4,2025,Wednesday,2
+ORD_000053,CUST_00450,Betty Martin,24,WI,2025-05-02 11:31:25.058680,Home & Garden,Kitchen Appliance,456.09,3,1368.27,Standard,3,Direct,5,2025,Friday,2
+ORD_000589,CUST_00282,Mark Harris,79,NC,2025-05-04 11:31:25.058680,Beauty,Nail Polish,64.15,3,192.45,Overnight,3,Social Media,5,2025,Sunday,2
+ORD_000409,CUST_00191,Emma Johnson,76,TX,2025-05-04 11:31:25.058680,Beauty,Skincare,50.57,5,252.85,Overnight,4,Email,5,2025,Sunday,2
+ORD_000251,CUST_00170,Nancy White,56,TN,2025-05-05 11:31:25.058680,Electronics,Headphones,1062.33,3,3186.99,Standard,4,Search Engine,5,2025,Monday,2
+ORD_000037,CUST_00318,Matthew Anderson,77,NC,2025-05-05 11:31:25.058680,Books,Cookbook,10.28,5,51.4,Overnight,5,Social Media,5,2025,Monday,2
+ORD_000242,CUST_00235,Nancy White,21,MI,2025-05-05 11:31:25.058680,Clothing,Jeans,99.09,3,297.27,Standard,5,Direct,5,2025,Monday,2
+ORD_000403,CUST_00039,William Garcia,24,PA,2025-05-06 11:31:25.058680,Clothing,Jeans,93.46,1,93.46,Express,5,Direct,5,2025,Tuesday,2
+ORD_000417,CUST_00415,Matthew Anderson,24,GA,2025-05-06 11:31:25.058680,Sports,Dumbbells,59.44,2,118.88,Express,3,Social Media,5,2025,Tuesday,2
+ORD_000859,CUST_00284,Emma Johnson,53,MA,2025-05-07 11:31:25.058680,Electronics,Tablet,133.78,3,401.34,Free,5,Social Media,5,2025,Wednesday,2
+ORD_000617,CUST_00455,Michael Brown,44,PA,2025-05-09 11:31:25.058680,Food,Beverages,14.59,5,72.95,Free,1,Social Media,5,2025,Friday,2
+ORD_000119,CUST_00421,Emma Johnson,73,IL,2025-05-09 11:31:25.058680,Home & Garden,Garden Tools,158.37,5,791.85,Free,1,Direct,5,2025,Friday,2
+ORD_000099,CUST_00231,Barbara Wilson,54,WI,2025-05-10 11:31:25.058680,Books,Textbook,46.3,4,185.2,Overnight,5,Email,5,2025,Saturday,2
+ORD_000773,CUST_00380,Jennifer Martinez,41,PA,2025-05-13 11:31:25.058680,Sports,Yoga Mat,289.62,2,579.24,Free,4,Search Engine,5,2025,Tuesday,2
+ORD_000419,CUST_00122,Sarah Davis,78,MD,2025-05-13 11:31:25.058680,Home & Garden,Garden Tools,459.55,1,459.55,Overnight,4,Referral,5,2025,Tuesday,2
+ORD_000565,CUST_00125,Donald Thompson,58,IN,2025-05-14 11:31:25.058680,Clothing,Shoes,83.95,2,167.9,Express,4,Email,5,2025,Wednesday,2
+ORD_000332,CUST_00187,William Garcia,61,MO,2025-05-14 11:31:25.058680,Sports,Yoga Mat,189.62,5,948.1,Express,3,Email,5,2025,Wednesday,2
+ORD_000074,CUST_00319,Helen Garcia,23,AZ,2025-05-14 11:31:25.058680,Electronics,Headphones,933.87,5,4669.35,Standard,4,Social Media,5,2025,Wednesday,2
+ORD_000098,CUST_00286,Matthew Anderson,67,IN,2025-05-18 11:31:25.058680,Books,Self-Help,26.95,5,134.75,Express,4,Direct,5,2025,Sunday,2
+ORD_000543,CUST_00064,Betty Martin,37,OH,2025-05-18 11:31:25.058680,Electronics,Smart Watch,1419.86,4,5679.44,Standard,4,Search Engine,5,2025,Sunday,2
+ORD_000157,CUST_00281,Daniel Martinez,47,IN,2025-05-19 11:31:25.058680,Home & Garden,Home Decor,37.04,5,185.2,Overnight,5,Referral,5,2025,Monday,2
+ORD_000575,CUST_00466,Daniel Martinez,34,OH,2025-05-20 11:31:25.058680,Electronics,Tablet,1283.34,5,6416.7,Free,5,Email,5,2025,Tuesday,2
+ORD_000335,CUST_00405,Anthony Jackson,52,IN,2025-05-20 11:31:25.058680,Electronics,Headphones,320.52,4,1282.08,Free,4,Direct,5,2025,Tuesday,2
+ORD_000019,CUST_00489,Helen Garcia,19,FL,2025-05-21 11:31:25.058680,Sports,Running Shoes,105.29,3,315.87,Free,2,Search Engine,5,2025,Wednesday,2
+ORD_000784,CUST_00481,David Wilson,23,WI,2025-05-21 11:31:25.058680,Beauty,Makeup,56.06,1,56.06,Standard,2,Social Media,5,2025,Wednesday,2
+ORD_000982,CUST_00260,Christopher Lee,74,MI,2025-05-24 11:31:25.058680,Sports,Dumbbells,255.14,4,1020.56,Express,4,Direct,5,2025,Saturday,2
+ORD_000563,CUST_00077,Mark Harris,44,NJ,2025-05-24 11:31:25.058680,Clothing,Dress,136.22,1,136.22,Express,4,Email,5,2025,Saturday,2
+ORD_000296,CUST_00138,Anthony Jackson,30,MD,2025-05-25 11:31:25.058680,Beauty,Nail Polish,18.0,1,18.0,Standard,5,Referral,5,2025,Sunday,2
+ORD_000220,CUST_00197,Patricia Hernandez,78,VA,2025-05-27 11:31:25.058680,Sports,Running Shoes,217.75,2,435.5,Free,2,Search Engine,5,2025,Tuesday,2
+ORD_000984,CUST_00067,Linda Gonzalez,68,AZ,2025-05-28 11:31:25.058680,Clothing,Jeans,49.13,4,196.52,Standard,4,Direct,5,2025,Wednesday,2
+ORD_000135,CUST_00427,Christopher Lee,58,OH,2025-05-29 11:31:25.058680,Home & Garden,Kitchen Appliance,195.76,3,587.28,Express,4,Referral,5,2025,Thursday,2
+ORD_000170,CUST_00227,Linda Gonzalez,35,OH,2025-05-29 11:31:25.058680,Books,Biography,33.71,4,134.84,Free,2,Referral,5,2025,Thursday,2
+ORD_000062,CUST_00013,Helen Garcia,44,MD,2025-06-02 11:31:25.058680,Clothing,Jacket,73.83,1,73.83,Free,3,Social Media,6,2025,Monday,2
+ORD_000041,CUST_00427,Sarah Davis,60,MO,2025-06-03 11:31:25.058680,Beauty,Perfume,70.14,5,350.7,Standard,5,Search Engine,6,2025,Tuesday,2
+ORD_000386,CUST_00474,Donald Thompson,37,PA,2025-06-03 11:31:25.058680,Electronics,Headphones,210.42,5,1052.1,Standard,5,Email,6,2025,Tuesday,2
+ORD_000501,CUST_00077,David Wilson,59,PA,2025-06-04 11:31:25.058680,Food,Dairy Products,13.33,1,13.33,Standard,4,Referral,6,2025,Wednesday,2
+ORD_000165,CUST_00433,Christopher Lee,56,NC,2025-06-05 11:31:25.058680,Food,Dairy Products,23.88,5,119.4,Standard,3,Email,6,2025,Thursday,2
+ORD_000599,CUST_00472,Barbara Wilson,72,TN,2025-06-05 11:31:25.058680,Beauty,Hair Care,78.09,1,78.09,Standard,5,Search Engine,6,2025,Thursday,2
+ORD_000184,CUST_00331,Susan Thomas,47,MD,2025-06-06 11:31:25.058680,Food,Organic Fruits,48.25,5,241.25,Free,5,Referral,6,2025,Friday,2
+ORD_000745,CUST_00119,James Lopez,43,PA,2025-06-08 11:31:25.058680,Clothing,Jeans,86.88,3,260.64,Overnight,4,Search Engine,6,2025,Sunday,2
+ORD_000694,CUST_00068,Nancy White,56,GA,2025-06-08 11:31:25.058680,Electronics,Smart Watch,1171.54,3,3514.62,Express,3,Social Media,6,2025,Sunday,2
+ORD_000939,CUST_00015,Helen Garcia,41,MD,2025-06-09 11:31:25.058680,Home & Garden,Kitchen Appliance,305.42,4,1221.68,Express,4,Direct,6,2025,Monday,2
+ORD_000620,CUST_00392,Susan Thomas,59,WA,2025-06-09 11:31:25.058680,Electronics,Tablet,1453.88,2,2907.76,Standard,3,Search Engine,6,2025,Monday,2
+ORD_000348,CUST_00059,Sarah Davis,76,WI,2025-06-09 11:31:25.058680,Home & Garden,Home Decor,79.55,2,159.1,Overnight,5,Referral,6,2025,Monday,2
+ORD_000598,CUST_00106,Susan Thomas,67,FL,2025-06-10 11:31:25.058680,Clothing,Jeans,23.46,3,70.38,Express,5,Email,6,2025,Tuesday,2
+ORD_000506,CUST_00001,Donald Thompson,59,MA,2025-06-10 11:31:25.058680,Electronics,Smart Watch,370.75,3,1112.25,Express,5,Search Engine,6,2025,Tuesday,2
+ORD_000811,CUST_00099,James Lopez,47,OH,2025-06-10 11:31:25.058680,Sports,Running Shoes,150.26,3,450.78,Express,2,Search Engine,6,2025,Tuesday,2
+ORD_000999,CUST_00330,Lisa Anderson,74,WA,2025-06-10 11:31:25.058680,Sports,Basketball,287.85,4,1151.4,Overnight,2,Social Media,6,2025,Tuesday,2
+ORD_000142,CUST_00346,Nancy White,76,WI,2025-06-11 11:31:25.058680,Books,Fiction Novel,28.78,5,143.9,Overnight,2,Social Media,6,2025,Wednesday,2
+ORD_000352,CUST_00096,Patricia Hernandez,78,CA,2025-06-11 11:31:25.058680,Food,Frozen Foods,20.15,1,20.15,Overnight,3,Direct,6,2025,Wednesday,2
+ORD_000048,CUST_00182,Steven Rodriguez,73,PA,2025-06-12 11:31:25.058680,Sports,Tennis Racket,235.87,2,471.74,Express,4,Social Media,6,2025,Thursday,2
+ORD_000484,CUST_00449,Michael Brown,60,FL,2025-06-15 11:31:25.058680,Home & Garden,Bedding,366.55,1,366.55,Standard,4,Email,6,2025,Sunday,2
+ORD_000677,CUST_00180,Barbara Wilson,20,GA,2025-06-15 11:31:25.058680,Food,Frozen Foods,24.74,2,49.48,Free,5,Social Media,6,2025,Sunday,2
+ORD_000905,CUST_00153,Anthony Jackson,55,NJ,2025-06-16 11:31:25.058680,Books,Non-Fiction,18.71,1,18.71,Standard,2,Search Engine,6,2025,Monday,2
+ORD_000113,CUST_00266,James Lopez,31,NC,2025-06-17 11:31:25.058680,Sports,Tennis Racket,94.26,4,377.04,Standard,3,Referral,6,2025,Tuesday,2
+ORD_000687,CUST_00257,Matthew Anderson,74,CA,2025-06-17 11:31:25.058680,Food,Organic Fruits,43.45,3,130.35,Free,4,Referral,6,2025,Tuesday,2
+ORD_000910,CUST_00437,Anthony Jackson,41,MA,2025-06-18 11:31:25.058680,Books,Self-Help,41.23,1,41.23,Express,4,Social Media,6,2025,Wednesday,2
+ORD_000552,CUST_00457,John Smith,75,CA,2025-06-18 11:31:25.058680,Clothing,Dress,178.5,1,178.5,Standard,5,Referral,6,2025,Wednesday,2
+ORD_000729,CUST_00431,Barbara Wilson,54,WI,2025-06-18 11:31:25.058680,Home & Garden,Home Decor,352.53,5,1762.65,Express,5,Direct,6,2025,Wednesday,2
+ORD_000136,CUST_00129,Donald Thompson,37,MA,2025-06-20 11:31:25.058680,Food,Snacks,41.42,1,41.42,Standard,5,Email,6,2025,Friday,2
+ORD_000344,CUST_00491,Patricia Hernandez,58,AZ,2025-06-21 11:31:25.058680,Clothing,Jacket,120.75,2,241.5,Express,4,Direct,6,2025,Saturday,2
+ORD_000182,CUST_00226,Mary Rodriguez,55,NY,2025-06-23 11:31:25.058680,Books,Biography,32.91,3,98.73,Overnight,4,Search Engine,6,2025,Monday,2
+ORD_000615,CUST_00328,Linda Gonzalez,72,TX,2025-06-23 11:31:25.058680,Home & Garden,Home Decor,492.39,5,2461.95,Free,4,Email,6,2025,Monday,2
+ORD_000511,CUST_00056,Christopher Lee,67,MA,2025-06-25 11:31:25.058680,Books,Fiction Novel,44.87,5,224.35,Standard,4,Direct,6,2025,Wednesday,2
+ORD_000167,CUST_00337,Lisa Anderson,65,IN,2025-06-25 11:31:25.058680,Electronics,Laptop,70.87,1,70.87,Standard,3,Social Media,6,2025,Wednesday,2
+ORD_000706,CUST_00047,William Garcia,51,WA,2025-06-26 11:31:25.058680,Beauty,Hair Care,22.82,3,68.46,Standard,3,Referral,6,2025,Thursday,2
+ORD_000754,CUST_00112,Anthony Jackson,60,IL,2025-06-28 11:31:25.058680,Clothing,Shoes,122.33,1,122.33,Express,4,Direct,6,2025,Saturday,2
+ORD_000312,CUST_00194,Jennifer Martinez,23,TN,2025-06-29 11:31:25.058680,Books,Fiction Novel,28.52,1,28.52,Express,4,Direct,6,2025,Sunday,2
+ORD_000821,CUST_00454,Emma Johnson,54,MO,2025-06-30 11:31:25.058680,Sports,Yoga Mat,171.19,5,855.95,Express,5,Social Media,6,2025,Monday,2
+ORD_000639,CUST_00267,Christopher Lee,41,NY,2025-06-30 11:31:25.058680,Home & Garden,Home Decor,139.97,3,419.91,Express,5,Social Media,6,2025,Monday,2
+ORD_000585,CUST_00485,Betty Martin,18,OH,2025-07-02 11:31:25.058680,Food,Snacks,5.29,4,21.16,Free,4,Referral,7,2025,Wednesday,3
+ORD_000667,CUST_00420,Daniel Martinez,64,MD,2025-07-04 11:31:25.058680,Electronics,Smart Watch,381.26,3,1143.78,Standard,5,Direct,7,2025,Friday,3
+ORD_000414,CUST_00197,Mark Harris,58,MO,2025-07-05 11:31:25.058680,Books,Non-Fiction,27.32,5,136.6,Express,4,Email,7,2025,Saturday,3
+ORD_000926,CUST_00469,Steven Rodriguez,35,TX,2025-07-06 11:31:25.058680,Beauty,Perfume,28.59,4,114.36,Standard,5,Direct,7,2025,Sunday,3
+ORD_000840,CUST_00447,James Lopez,55,NJ,2025-07-07 11:31:25.058680,Clothing,Shoes,47.1,3,141.3,Free,5,Search Engine,7,2025,Monday,3
+ORD_000839,CUST_00243,Michael Brown,30,TX,2025-07-07 11:31:25.058680,Books,Biography,14.05,1,14.05,Overnight,4,Email,7,2025,Monday,3
+ORD_000912,CUST_00434,Patricia Hernandez,61,WI,2025-07-08 11:31:25.058680,Home & Garden,Garden Tools,317.13,2,634.26,Overnight,5,Social Media,7,2025,Tuesday,3
+ORD_000914,CUST_00249,Patricia Hernandez,28,NC,2025-07-09 11:31:25.058680,Books,Biography,12.1,1,12.1,Express,5,Social Media,7,2025,Wednesday,3
+ORD_000933,CUST_00115,James Lopez,76,TX,2025-07-09 11:31:25.058680,Electronics,Smart Watch,1477.77,5,7388.85,Express,5,Direct,7,2025,Wednesday,3
+ORD_000536,CUST_00276,Steven Rodriguez,19,MA,2025-07-09 11:31:25.058680,Beauty,Hair Care,29.33,1,29.33,Express,3,Search Engine,7,2025,Wednesday,3
+ORD_000833,CUST_00172,Donald Thompson,66,GA,2025-07-11 11:31:25.058680,Sports,Running Shoes,297.8,4,1191.2,Express,5,Search Engine,7,2025,Friday,3
+ORD_000003,CUST_00014,Christopher Lee,32,MA,2025-07-12 11:31:25.058680,Clothing,Hat,43.86,5,219.3,Free,3,Referral,7,2025,Saturday,3
+ORD_000077,CUST_00027,Christopher Lee,66,CA,2025-07-12 11:31:25.058680,Home & Garden,Kitchen Appliance,93.83,1,93.83,Standard,4,Social Media,7,2025,Saturday,3
+ORD_000264,CUST_00209,Mary Rodriguez,38,MI,2025-07-13 11:31:25.058680,Books,Biography,30.74,2,61.48,Overnight,4,Email,7,2025,Sunday,3
+ORD_000674,CUST_00287,Emma Johnson,53,WI,2025-07-14 11:31:25.058680,Books,Biography,27.3,5,136.5,Express,4,Referral,7,2025,Monday,3
+ORD_000713,CUST_00026,Nancy White,27,NY,2025-07-15 11:31:25.058680,Clothing,T-Shirt,197.53,3,592.59,Standard,5,Referral,7,2025,Tuesday,3
+ORD_000357,CUST_00280,Patricia Hernandez,73,NY,2025-07-16 11:31:25.058680,Books,Fiction Novel,33.58,2,67.16,Overnight,4,Direct,7,2025,Wednesday,3
+ORD_000560,CUST_00279,Matthew Anderson,55,TX,2025-07-16 11:31:25.058680,Clothing,Jacket,64.14,4,256.56,Overnight,3,Referral,7,2025,Wednesday,3
+ORD_000554,CUST_00134,Sarah Davis,43,GA,2025-07-16 11:31:25.058680,Sports,Tennis Racket,130.95,2,261.9,Overnight,5,Referral,7,2025,Wednesday,3
+ORD_000450,CUST_00450,James Lopez,20,PA,2025-07-17 11:31:25.058680,Home & Garden,Home Decor,31.18,4,124.72,Free,2,Search Engine,7,2025,Thursday,3
+ORD_000158,CUST_00221,John Smith,45,MA,2025-07-17 11:31:25.058680,Food,Organic Fruits,42.62,5,213.1,Express,5,Social Media,7,2025,Thursday,3
+ORD_000303,CUST_00427,John Smith,66,TN,2025-07-17 11:31:25.058680,Books,Self-Help,16.03,3,48.09,Overnight,4,Direct,7,2025,Thursday,3
+ORD_000180,CUST_00102,Linda Gonzalez,78,TN,2025-07-18 11:31:25.058680,Sports,Yoga Mat,283.26,1,283.26,Express,4,Direct,7,2025,Friday,3
+ORD_000190,CUST_00340,Donald Thompson,56,TX,2025-07-18 11:31:25.058680,Home & Garden,Garden Tools,411.87,4,1647.48,Express,4,Search Engine,7,2025,Friday,3
+ORD_000213,CUST_00147,Jennifer Martinez,25,VA,2025-07-18 11:31:25.058680,Food,Organic Fruits,7.59,3,22.77,Overnight,4,Direct,7,2025,Friday,3
+ORD_000657,CUST_00198,Donald Thompson,53,MO,2025-07-19 11:31:25.058680,Clothing,Shoes,116.3,2,232.6,Express,5,Direct,7,2025,Saturday,3
+ORD_000955,CUST_00322,Daniel Martinez,80,NY,2025-07-20 11:31:25.058680,Home & Garden,Bedding,180.29,1,180.29,Overnight,3,Referral,7,2025,Sunday,3
+ORD_000915,CUST_00015,Jennifer Martinez,59,NY,2025-07-21 11:31:25.058680,Food,Beverages,40.94,5,204.7,Express,4,Direct,7,2025,Monday,3
+ORD_000154,CUST_00485,Daniel Martinez,47,CA,2025-07-21 11:31:25.058680,Electronics,Camera,798.64,5,3993.2,Overnight,4,Email,7,2025,Monday,3
+ORD_000060,CUST_00243,Robert Taylor,50,WI,2025-07-21 11:31:25.058680,Food,Snacks,45.17,1,45.17,Overnight,4,Search Engine,7,2025,Monday,3
+ORD_000233,CUST_00483,Donald Thompson,71,MD,2025-07-21 11:31:25.058680,Clothing,Jeans,193.0,5,965.0,Overnight,4,Email,7,2025,Monday,3
+ORD_000548,CUST_00249,Lisa Anderson,54,MD,2025-07-22 11:31:25.058680,Home & Garden,Bedding,134.57,3,403.71,Express,3,Search Engine,7,2025,Tuesday,3
+ORD_000307,CUST_00327,Matthew Anderson,18,MO,2025-07-22 11:31:25.058680,Sports,Tennis Racket,195.81,4,783.24,Standard,2,Referral,7,2025,Tuesday,3
+ORD_000572,CUST_00386,James Lopez,75,AZ,2025-07-22 11:31:25.058680,Electronics,Headphones,1033.12,2,2066.24,Standard,4,Referral,7,2025,Tuesday,3
+ORD_000891,CUST_00320,Steven Rodriguez,68,MA,2025-07-23 11:31:25.058680,Food,Organic Fruits,6.73,5,33.65,Free,5,Social Media,7,2025,Wednesday,3
+ORD_000437,CUST_00002,Anthony Jackson,30,FL,2025-07-24 11:31:25.058680,Electronics,Tablet,983.8,5,4919.0,Free,4,Email,7,2025,Thursday,3
+ORD_000033,CUST_00217,Robert Taylor,30,MI,2025-07-24 11:31:25.058680,Beauty,Nail Polish,28.23,4,112.92,Express,4,Social Media,7,2025,Thursday,3
+ORD_000103,CUST_00404,Lisa Anderson,25,MO,2025-07-24 11:31:25.058680,Beauty,Nail Polish,51.66,2,103.32,Free,1,Social Media,7,2025,Thursday,3
+ORD_000567,CUST_00497,Linda Gonzalez,31,MA,2025-07-24 11:31:25.058680,Beauty,Skincare,13.84,3,41.52,Standard,3,Referral,7,2025,Thursday,3
+ORD_000683,CUST_00035,Helen Garcia,19,MI,2025-07-25 11:31:25.058680,Beauty,Perfume,60.78,3,182.34,Standard,3,Direct,7,2025,Friday,3
+ORD_000923,CUST_00331,Mark Harris,34,MO,2025-07-25 11:31:25.058680,Sports,Running Shoes,284.06,1,284.06,Express,3,Direct,7,2025,Friday,3
+ORD_000907,CUST_00259,Patricia Hernandez,30,AZ,2025-07-26 11:31:25.058680,Home & Garden,Home Decor,150.9,5,754.5,Overnight,1,Direct,7,2025,Saturday,3
+ORD_000853,CUST_00309,Mary Rodriguez,27,AZ,2025-07-29 11:31:25.058680,Sports,Running Shoes,143.06,3,429.18,Free,3,Search Engine,7,2025,Tuesday,3
+ORD_000441,CUST_00289,Robert Taylor,60,VA,2025-07-30 11:31:25.058680,Clothing,Hat,57.75,1,57.75,Standard,5,Referral,7,2025,Wednesday,3
+ORD_000305,CUST_00269,Susan Thomas,44,IL,2025-07-31 11:31:25.058680,Food,Organic Fruits,27.65,1,27.65,Standard,5,Social Media,7,2025,Thursday,3
+ORD_000490,CUST_00344,Mark Harris,78,TX,2025-08-01 11:31:25.058680,Electronics,Smart Watch,769.73,4,3078.92,Express,4,Referral,8,2025,Friday,3
+ORD_000535,CUST_00004,Mark Harris,71,FL,2025-08-02 11:31:25.058680,Electronics,Laptop,564.2,2,1128.4,Free,4,Social Media,8,2025,Saturday,3
+ORD_000743,CUST_00171,Anthony Jackson,80,MA,2025-08-02 11:31:25.058680,Clothing,Hat,75.05,5,375.25,Standard,4,Referral,8,2025,Saturday,3
+ORD_000942,CUST_00242,Barbara Wilson,18,NC,2025-08-02 11:31:25.058680,Home & Garden,Bedding,327.24,5,1636.2,Standard,5,Referral,8,2025,Saturday,3
+ORD_000852,CUST_00276,Mary Rodriguez,30,TN,2025-08-03 11:31:25.058680,Books,Cookbook,25.59,1,25.59,Free,4,Search Engine,8,2025,Sunday,3
+ORD_000943,CUST_00318,Mark Harris,79,MO,2025-08-03 11:31:25.058680,Home & Garden,Home Decor,101.03,3,303.09,Express,4,Email,8,2025,Sunday,3
+ORD_000908,CUST_00129,Nancy White,74,CA,2025-08-03 11:31:25.058680,Sports,Tennis Racket,43.01,5,215.05,Express,5,Referral,8,2025,Sunday,3
+ORD_000280,CUST_00289,David Wilson,43,NC,2025-08-04 11:31:25.058680,Sports,Tennis Racket,231.44,3,694.32,Standard,5,Email,8,2025,Monday,3
+ORD_000517,CUST_00366,Helen Garcia,50,MO,2025-08-04 11:31:25.058680,Beauty,Perfume,24.56,2,49.12,Express,3,Search Engine,8,2025,Monday,3
+ORD_000061,CUST_00048,Nancy White,69,OH,2025-08-04 11:31:25.058680,Food,Snacks,41.33,3,123.99,Express,5,Social Media,8,2025,Monday,3
+ORD_000603,CUST_00162,Michael Brown,55,FL,2025-08-06 11:31:25.058680,Electronics,Smartphone,758.53,2,1517.06,Free,5,Search Engine,8,2025,Wednesday,3
+ORD_000140,CUST_00387,Nancy White,23,WA,2025-08-06 11:31:25.058680,Clothing,Hat,144.86,4,579.44,Overnight,5,Email,8,2025,Wednesday,3
+ORD_000734,CUST_00394,Betty Martin,64,NY,2025-08-08 11:31:25.058680,Electronics,Smart Watch,1466.9,2,2933.8,Express,4,Direct,8,2025,Friday,3
+ORD_000897,CUST_00303,Donald Thompson,38,NY,2025-08-08 11:31:25.058680,Books,Self-Help,35.61,3,106.83,Overnight,5,Email,8,2025,Friday,3
+ORD_000938,CUST_00308,James Lopez,29,AZ,2025-08-09 11:31:25.058680,Food,Beverages,37.98,2,75.96,Free,4,Social Media,8,2025,Saturday,3
+ORD_000594,CUST_00035,Mark Harris,44,VA,2025-08-09 11:31:25.058680,Beauty,Makeup,57.53,2,115.06,Overnight,2,Referral,8,2025,Saturday,3
+ORD_000316,CUST_00124,Barbara Wilson,42,IL,2025-08-09 11:31:25.058680,Food,Frozen Foods,37.1,5,185.5,Overnight,5,Email,8,2025,Saturday,3
+ORD_000781,CUST_00395,Steven Rodriguez,53,CA,2025-08-09 11:31:25.058680,Sports,Dumbbells,118.96,2,237.92,Overnight,3,Email,8,2025,Saturday,3
+ORD_000361,CUST_00294,Patricia Hernandez,79,AZ,2025-08-11 11:31:25.058680,Food,Dairy Products,47.23,1,47.23,Express,3,Email,8,2025,Monday,3
+ORD_000188,CUST_00199,Mary Rodriguez,68,NJ,2025-08-11 11:31:25.058680,Food,Beverages,8.2,5,41.0,Standard,4,Email,8,2025,Monday,3
+ORD_000550,CUST_00142,Lisa Anderson,47,MA,2025-08-11 11:31:25.058680,Home & Garden,Kitchen Appliance,395.3,3,1185.9,Free,4,Search Engine,8,2025,Monday,3
+ORD_000884,CUST_00439,James Lopez,18,TN,2025-08-11 11:31:25.058680,Food,Frozen Foods,38.18,3,114.54,Express,4,Email,8,2025,Monday,3
+ORD_000052,CUST_00180,Sarah Davis,78,CA,2025-08-11 11:31:25.058680,Sports,Tennis Racket,108.02,5,540.1,Overnight,4,Email,8,2025,Monday,3
+ORD_000834,CUST_00181,Mary Rodriguez,21,TX,2025-08-12 11:31:25.058680,Home & Garden,Bedding,124.04,4,496.16,Overnight,5,Search Engine,8,2025,Tuesday,3
+ORD_000263,CUST_00170,Susan Thomas,79,MO,2025-08-13 11:31:25.058680,Books,Fiction Novel,51.92,2,103.84,Standard,4,Social Media,8,2025,Wednesday,3
+ORD_000593,CUST_00388,Helen Garcia,48,FL,2025-08-13 11:31:25.058680,Food,Frozen Foods,9.61,4,38.44,Standard,5,Search Engine,8,2025,Wednesday,3
+ORD_000638,CUST_00341,Robert Taylor,28,NY,2025-08-13 11:31:25.058680,Books,Biography,34.03,3,102.09,Overnight,3,Referral,8,2025,Wednesday,3
+ORD_000451,CUST_00207,Helen Garcia,43,NJ,2025-08-13 11:31:25.058680,Sports,Basketball,78.21,4,312.84,Standard,1,Social Media,8,2025,Wednesday,3
+ORD_000794,CUST_00291,Steven Rodriguez,21,TX,2025-08-14 11:31:25.058680,Home & Garden,Garden Tools,355.19,3,1065.57,Free,4,Search Engine,8,2025,Thursday,3
+ORD_000650,CUST_00420,Helen Garcia,57,MI,2025-08-15 11:31:25.058680,Clothing,Shoes,132.74,4,530.96,Express,5,Search Engine,8,2025,Friday,3
+ORD_000686,CUST_00382,Lisa Anderson,58,MI,2025-08-16 11:31:25.058680,Electronics,Tablet,1458.52,3,4375.56,Overnight,3,Social Media,8,2025,Saturday,3
+ORD_000126,CUST_00317,James Lopez,65,TX,2025-08-16 11:31:25.058680,Clothing,Hat,69.47,3,208.41,Express,4,Direct,8,2025,Saturday,3
+ORD_000556,CUST_00006,Daniel Martinez,46,PA,2025-08-16 11:31:25.058680,Clothing,Shoes,165.93,2,331.86,Express,3,Social Media,8,2025,Saturday,3
+ORD_000314,CUST_00244,Linda Gonzalez,29,NJ,2025-08-16 11:31:25.058680,Electronics,Smartphone,720.68,3,2162.04,Standard,5,Email,8,2025,Saturday,3
+ORD_000767,CUST_00126,Matthew Anderson,57,NY,2025-08-16 11:31:25.058680,Beauty,Skincare,59.56,5,297.8,Overnight,4,Search Engine,8,2025,Saturday,3
+ORD_000812,CUST_00028,Steven Rodriguez,29,PA,2025-08-17 11:31:25.058680,Electronics,Laptop,865.33,4,3461.32,Free,5,Email,8,2025,Sunday,3
+ORD_000453,CUST_00144,Robert Taylor,26,MI,2025-08-17 11:31:25.058680,Books,Cookbook,31.07,1,31.07,Express,5,Direct,8,2025,Sunday,3
+ORD_000924,CUST_00159,Michael Brown,72,MA,2025-08-17 11:31:25.058680,Beauty,Perfume,16.75,1,16.75,Express,3,Direct,8,2025,Sunday,3
+ORD_000728,CUST_00275,Mary Rodriguez,22,IL,2025-08-17 11:31:25.058680,Clothing,Shoes,20.62,3,61.86,Overnight,5,Search Engine,8,2025,Sunday,3
+ORD_000155,CUST_00246,William Garcia,63,MA,2025-08-18 11:31:25.058680,Books,Biography,49.76,1,49.76,Free,4,Email,8,2025,Monday,3
+ORD_000486,CUST_00360,Sarah Davis,44,FL,2025-08-18 11:31:25.058680,Clothing,Hat,137.78,1,137.78,Overnight,5,Referral,8,2025,Monday,3
+ORD_000540,CUST_00476,Jennifer Martinez,36,MA,2025-08-18 11:31:25.058680,Electronics,Tablet,366.47,3,1099.41,Standard,5,Direct,8,2025,Monday,3
+ORD_000160,CUST_00341,Lisa Anderson,23,TX,2025-08-19 11:31:25.058680,Home & Garden,Kitchen Appliance,99.31,4,397.24,Standard,4,Email,8,2025,Tuesday,3
+ORD_000695,CUST_00352,Linda Gonzalez,50,WI,2025-08-20 11:31:25.058680,Home & Garden,Furniture,485.66,4,1942.64,Express,4,Direct,8,2025,Wednesday,3
+ORD_000872,CUST_00066,Linda Gonzalez,26,OH,2025-08-20 11:31:25.058680,Beauty,Makeup,63.39,2,126.78,Overnight,1,Social Media,8,2025,Wednesday,3
+ORD_000460,CUST_00177,William Garcia,19,WA,2025-08-21 11:31:25.058680,Food,Beverages,39.36,1,39.36,Overnight,3,Email,8,2025,Thursday,3
+ORD_000495,CUST_00493,William Garcia,59,PA,2025-08-22 11:31:25.058680,Home & Garden,Home Decor,142.04,4,568.16,Free,5,Email,8,2025,Friday,3
+ORD_000132,CUST_00301,Sarah Davis,72,MI,2025-08-22 11:31:25.058680,Beauty,Hair Care,18.09,3,54.27,Free,4,Social Media,8,2025,Friday,3
+ORD_000339,CUST_00238,Mark Harris,40,CA,2025-08-23 11:31:25.058680,Beauty,Nail Polish,16.07,5,80.35,Express,4,Direct,8,2025,Saturday,3
+ORD_000971,CUST_00088,James Lopez,37,WI,2025-08-24 11:31:25.058680,Books,Biography,12.93,4,51.72,Free,4,Referral,8,2025,Sunday,3
+ORD_000513,CUST_00248,Helen Garcia,64,IL,2025-08-24 11:31:25.058680,Sports,Yoga Mat,284.39,5,1421.95,Express,4,Email,8,2025,Sunday,3
+ORD_000273,CUST_00006,William Garcia,60,FL,2025-08-25 11:31:25.058680,Beauty,Perfume,52.51,2,105.02,Standard,4,Direct,8,2025,Monday,3
+ORD_000844,CUST_00094,Helen Garcia,33,FL,2025-08-25 11:31:25.058680,Clothing,Hat,185.71,2,371.42,Express,4,Email,8,2025,Monday,3
+ORD_000069,CUST_00071,Michael Brown,22,AZ,2025-08-26 11:31:25.058680,Clothing,Jacket,110.98,2,221.96,Express,5,Direct,8,2025,Tuesday,3
+ORD_000750,CUST_00197,William Garcia,68,AZ,2025-08-26 11:31:25.058680,Home & Garden,Kitchen Appliance,205.4,5,1027.0,Free,5,Referral,8,2025,Tuesday,3
+ORD_000351,CUST_00096,Steven Rodriguez,49,MI,2025-08-26 11:31:25.058680,Beauty,Nail Polish,46.35,2,92.7,Express,2,Social Media,8,2025,Tuesday,3
+ORD_000681,CUST_00281,Donald Thompson,55,IN,2025-08-27 11:31:25.058680,Sports,Yoga Mat,275.46,1,275.46,Free,3,Email,8,2025,Wednesday,3
+ORD_000064,CUST_00399,Susan Thomas,21,MO,2025-08-28 11:31:25.058680,Clothing,Jeans,166.33,5,831.65,Free,5,Social Media,8,2025,Thursday,3
+ORD_000210,CUST_00426,Helen Garcia,69,IL,2025-08-28 11:31:25.058680,Beauty,Hair Care,56.42,4,225.68,Express,5,Email,8,2025,Thursday,3
+ORD_000298,CUST_00383,Patricia Hernandez,43,GA,2025-08-28 11:31:25.058680,Books,Non-Fiction,54.84,5,274.2,Express,4,Referral,8,2025,Thursday,3
+ORD_000573,CUST_00216,Daniel Martinez,32,TN,2025-08-30 11:31:25.058680,Food,Organic Fruits,17.02,5,85.1,Free,5,Direct,8,2025,Saturday,3
+ORD_000114,CUST_00068,Steven Rodriguez,19,WI,2025-08-31 11:31:25.058680,Home & Garden,Home Decor,487.18,4,1948.72,Standard,4,Social Media,8,2025,Sunday,3
+ORD_000921,CUST_00029,Emma Johnson,52,AZ,2025-09-01 11:31:25.058680,Sports,Dumbbells,124.21,1,124.21,Overnight,4,Direct,9,2025,Monday,3
+ORD_000143,CUST_00332,Jennifer Martinez,25,IL,2025-09-02 11:31:25.058680,Beauty,Hair Care,49.64,3,148.92,Free,1,Email,9,2025,Tuesday,3
+ORD_000362,CUST_00142,Anthony Jackson,27,NJ,2025-09-03 11:31:25.058680,Beauty,Makeup,12.79,2,25.58,Express,5,Social Media,9,2025,Wednesday,3
+ORD_000336,CUST_00279,Anthony Jackson,24,GA,2025-09-03 11:31:25.058680,Food,Beverages,12.8,5,64.0,Standard,5,Search Engine,9,2025,Wednesday,3
+ORD_000653,CUST_00337,John Smith,21,VA,2025-09-03 11:31:25.058680,Sports,Basketball,218.54,5,1092.7,Overnight,5,Social Media,9,2025,Wednesday,3
+ORD_000426,CUST_00066,Barbara Wilson,72,MD,2025-09-03 11:31:25.058680,Beauty,Skincare,12.83,5,64.15,Free,5,Email,9,2025,Wednesday,3
+ORD_000949,CUST_00019,Barbara Wilson,25,TN,2025-09-07 11:31:25.058680,Home & Garden,Kitchen Appliance,317.59,4,1270.36,Free,3,Email,9,2025,Sunday,3
+ORD_000730,CUST_00096,David Wilson,35,AZ,2025-09-07 11:31:25.058680,Electronics,Tablet,362.73,3,1088.19,Standard,5,Email,9,2025,Sunday,3
+ORD_000719,CUST_00045,Donald Thompson,56,NJ,2025-09-08 11:31:25.058680,Beauty,Nail Polish,30.17,3,90.51,Free,5,Search Engine,9,2025,Monday,3
+ORD_000102,CUST_00150,Matthew Anderson,22,GA,2025-09-08 11:31:25.058680,Clothing,Dress,44.9,3,134.7,Free,5,Search Engine,9,2025,Monday,3
+ORD_000655,CUST_00286,Lisa Anderson,51,NY,2025-09-10 11:31:25.058680,Books,Textbook,26.97,1,26.97,Overnight,5,Email,9,2025,Wednesday,3
+ORD_000250,CUST_00425,James Lopez,48,CA,2025-09-10 11:31:25.058680,Sports,Tennis Racket,292.83,5,1464.15,Overnight,5,Search Engine,9,2025,Wednesday,3
+ORD_000721,CUST_00414,Susan Thomas,18,FL,2025-09-10 11:31:25.058680,Sports,Yoga Mat,291.58,3,874.74,Express,2,Email,9,2025,Wednesday,3
+ORD_000456,CUST_00406,Robert Taylor,26,IN,2025-09-11 11:31:25.058680,Electronics,Tablet,905.93,5,4529.65,Free,4,Referral,9,2025,Thursday,3
+ORD_000463,CUST_00130,Patricia Hernandez,75,WA,2025-09-14 11:31:25.058680,Food,Beverages,24.13,3,72.39,Free,1,Search Engine,9,2025,Sunday,3
+ORD_000315,CUST_00493,Robert Taylor,37,PA,2025-09-14 11:31:25.058680,Sports,Yoga Mat,30.27,4,121.08,Standard,4,Referral,9,2025,Sunday,3
